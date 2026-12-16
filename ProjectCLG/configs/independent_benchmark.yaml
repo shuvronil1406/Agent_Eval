@@ -1,9 +1,9 @@
 # Independent Interactive Cognitive-Age Benchmark — experiment configuration.
 # NOT ChildAgentEval. Never edit run parameters in source — change them here.
 
-run_id: independent_benchmark_v1
+run_id: independent_benchmark_glm53_flash_v1
 
-model: qwen/qwen3.5-27b
+model: z-ai/glm-5.3-flash
 temperature: 0
 max_output_tokens: 256
 

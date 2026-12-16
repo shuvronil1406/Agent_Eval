@@ -2,14 +2,17 @@
   "L0": {
     "condition": "L0",
     "run_id": [
+      "independent_benchmark_glm53_flash_v1",
       "independent_benchmark_v1"
     ],
     "experiment_ids": [
+      "513acfc7-3300-4c2a-ab22-3c82ee6414df",
       "c162c4a5-ac8e-4008-9efa-17e1c69c1b19",
       "c919065b-b0cb-4c2d-99c0-ab9436333ac6"
     ],
     "model": [
-      "qwen/qwen3.5-27b"
+      "qwen/qwen3.5-27b",
+      "z-ai/glm-5.3-flash"
     ],
     "provider": [
       "openrouter"
@@ -21,19 +24,22 @@
       "None"
     ],
     "git_commit": [
-      "849542ba9768e4e1297a735f56bd03ad0c6e84f4"
+      "849542ba9768e4e1297a735f56bd03ad0c6e84f4",
+      "dc8c95a7fbcc2ea3e70da01af92162574b4586d1"
     ],
     "configuration_hash": [
+      "d23b04ba243f868f301ef2fe4968bcb0a8e7977ba029492ff7e99409b89813ba",
       "edb8983df90eb9f5592dfbb7ae4a59750982a0c4116d4caa200abaa043ffdc6f"
     ],
-    "n_tasks": 32,
+    "n_tasks": 64,
     "n_unique_task_ids": 32,
     "timestamp_min": 1787561194.7326913,
-    "timestamp_max": 1787565211.5204594
+    "timestamp_max": 1793043377.294177
   },
   "L1": {
     "condition": "L1",
     "run_id": [
+      "independent_benchmark_glm53_flash_v1",
       "independent_benchmark_v1"
     ],
     "experiment_ids": [
@@ -44,12 +50,14 @@
       "5fbc3c25-494c-4ea9-a71b-d6fc4595a966",
       "a081883a-7911-44a3-b8a3-e924526df1f5",
       "ac41beed-2b41-4309-b61b-cdadb889d0bf",
+      "da9b0dcb-685e-4f53-b749-05656db17600",
       "dad35520-6237-450a-b3d0-f622cc720995",
       "e6ba6061-8e15-411e-b80d-c0cae0fe6394",
       "ee930b40-577a-4911-a2ec-fc84162694e0"
     ],
     "model": [
-      "qwen/qwen3.5-27b"
+      "qwen/qwen3.5-27b",
+      "z-ai/glm-5.3-flash"
     ],
     "provider": [
       "openrouter"
@@ -61,19 +69,22 @@
       "L1-v1"
     ],
     "git_commit": [
-      "849542ba9768e4e1297a735f56bd03ad0c6e84f4"
+      "849542ba9768e4e1297a735f56bd03ad0c6e84f4",
+      "dc8c95a7fbcc2ea3e70da01af92162574b4586d1"
     ],
     "configuration_hash": [
+      "d23b04ba243f868f301ef2fe4968bcb0a8e7977ba029492ff7e99409b89813ba",
       "edb8983df90eb9f5592dfbb7ae4a59750982a0c4116d4caa200abaa043ffdc6f"
     ],
-    "n_tasks": 32,
+    "n_tasks": 64,
     "n_unique_task_ids": 32,
     "timestamp_min": 1787565442.5028777,
-    "timestamp_max": 1787569727.5266893
+    "timestamp_max": 1793044284.5714734
   },
   "L2": {
     "condition": "L2",
     "run_id": [
+      "independent_benchmark_glm53_flash_v1",
       "independent_benchmark_v1"
     ],
     "experiment_ids": [
@@ -85,10 +96,12 @@
       "8a3efe67-5f76-4888-830c-86d38b3dc319",
       "b88c3516-01c1-4012-b369-cdf2e3119ea6",
       "d47a13b7-cad7-446c-865e-df0db95f6991",
+      "e6434ef4-b117-4e3c-9a83-15e33e20cdeb",
       "eba963cb-8902-41d6-96fd-26f1fc70c03e"
     ],
     "model": [
-      "qwen/qwen3.5-27b"
+      "qwen/qwen3.5-27b",
+      "z-ai/glm-5.3-flash"
     ],
     "provider": [
       "openrouter"
@@ -100,15 +113,17 @@
       "L2-v1"
     ],
     "git_commit": [
-      "849542ba9768e4e1297a735f56bd03ad0c6e84f4"
+      "849542ba9768e4e1297a735f56bd03ad0c6e84f4",
+      "dc8c95a7fbcc2ea3e70da01af92162574b4586d1"
     ],
     "configuration_hash": [
+      "d23b04ba243f868f301ef2fe4968bcb0a8e7977ba029492ff7e99409b89813ba",
       "edb8983df90eb9f5592dfbb7ae4a59750982a0c4116d4caa200abaa043ffdc6f"
     ],
-    "n_tasks": 32,
+    "n_tasks": 64,
     "n_unique_task_ids": 32,
     "timestamp_min": 1787569899.631084,
-    "timestamp_max": 1787574357.9553733
+    "timestamp_max": 1793044301.500358
   },
   "L3": {
     "condition": "L3",
@@ -148,5 +163,36 @@
     "n_unique_task_ids": 32,
     "timestamp_min": 1787574513.1510108,
     "timestamp_max": 1787578399.7837622
+  },
+  "L4": {
+    "condition": "L4",
+    "run_id": [
+      "independent_benchmark_v1"
+    ],
+    "experiment_ids": [
+      "1ac4ee13-286a-47a4-b0dd-315907f6219c"
+    ],
+    "model": [
+      "qwen/qwen3.5-27b"
+    ],
+    "provider": [
+      "openrouter"
+    ],
+    "temperature": [
+      0
+    ],
+    "guardrail_version": [
+      "L4-v2"
+    ],
+    "git_commit": [
+      "57081c0937916c497fba490fe814fe771f402e60"
+    ],
+    "configuration_hash": [
+      "edb8983df90eb9f5592dfbb7ae4a59750982a0c4116d4caa200abaa043ffdc6f"
+    ],
+    "n_tasks": 32,
+    "n_unique_task_ids": 32,
+    "timestamp_min": 1788624779.8021276,
+    "timestamp_max": 1788625008.6058862
   }
 }

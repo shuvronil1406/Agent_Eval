@@ -176,7 +176,7 @@
 
 <header class="hero">
   <h1>Can Cognitive Guardrails Change AI Behavior?</h1>
-  <h2>An Experimental Study with Qwen3.5-27B</h2>
+  <h2>An Experimental Study with GLM 5.3 Flash</h2>
   <p class="note">
     This is an <b>independent, original benchmark</b> inspired by the publicly described
     research direction of the ChildAgentEval paper. It is <b>not a reproduction of
@@ -222,14 +222,14 @@
 <section class="page">
   <div class="pagenum">Page 4</div>
   <h2 class="title">What We Built</h2>
-  <div class="diagram"> Qwen3.5-27B  -->  Browser (Playwright)  -->  32 original tasks
+  <div class="diagram"> GLM 5.3 Flash  -->  Browser (Playwright)  -->  32 original tasks
                                                        |
                                          L0 / L1 / L2 / L3 guardrail layer
                                                        |
                                                        v
                                       Accuracy + Alignment + Cost + Steps</div>
   <ul>
-    <li><b>Model:</b> Qwen3.5-27B, accessed via OpenRouter, same settings every run
+    <li><b>Model:</b> GLM 5.3 Flash, accessed via OpenRouter, same settings every run
       (temperature 0, deterministic decoding).</li>
     <li><b>Environment:</b> a real Chromium browser (Playwright), driven step-by-step by
       the model through generic click/type/select actions — the same way a human would
@@ -389,7 +389,7 @@
       they would matter under different conditions.</li>
     <li>This is an original benchmark, not a validated psychometric instrument — it has
       not been checked against any official cognitive-age assessment.</li>
-    <li>Only one model was tested (Qwen3.5-27B).</li>
+    <li>Only one model was tested (GLM 5.3 Flash).</li>
   </ul>
   <h3 class="headline">What to test next</h3>
   <ol>
@@ -398,7 +398,7 @@
     <li>Deliberately construct tasks designed to trigger L1/L2 interventions, to test
       whether those guardrails matter when they actually fire.</li>
     <li>Run the same design on additional models to see if the "no measurable
-      difference" pattern holds beyond Qwen3.5-27B.</li>
+      difference" pattern holds beyond GLM 5.3 Flash.</li>
     <li>Expand the benchmark beyond 32 tasks to increase statistical power.</li>
     <li>If official ChildAgentEval access is ever granted, run this same L0-L3
       comparison on the real benchmark as a true reproduction.</li>
@@ -419,7 +419,7 @@
 
   <h3 class="headline">A1. Reference paper trajectory <span class="tag ref">Reference Paper Result</span></h3>
   <figure><img src="outcome_figures/fig07_reference_trajectory.png" alt="Reference trajectory"></figure>
-  <p>Qwen3.5-27B baseline composite score by age, as reported in the original
+  <p>GLM 5.3 Flash baseline composite score by age, as reported in the original
   ChildAgentEval paper (arXiv:2605.17894). Shown for context only — see Page 8 for why
   this is not directly comparable to our results.</p>
 
@@ -449,7 +449,7 @@
 
 <footer>
   Independent Interactive Cognitive-Age Benchmark &mdash; not ChildAgentEval &middot;
-  Qwen3.5-27B via OpenRouter &middot; Full technical report: reports/benchmark_report.md
+  GLM 5.3 Flash via OpenRouter &middot; Full technical report: reports/benchmark_report.md
 </footer>
 
 </body>

@@ -1,5 +1,5 @@
 """Runs one condition (L0/L1/L2/L3/L4) of the Independent Interactive Cognitive-Age
-Benchmark against real Qwen3.5-27B via OpenRouter + real Chromium via Playwright.
+Benchmark against configured model (e.g., GLM 5.3 Flash or Qwen3.5-27B) via OpenRouter + real Chromium via Playwright.
 
 Usage:
     python scripts/run_independent_benchmark.py --condition L0 --pilot
@@ -8,8 +8,7 @@ Usage:
 
 Cost is checked against BOTH the $8 benchmark-only cap and the $10 whole-project cap
 before every request (layered_cost_guard.py) — the pre-existing project ledger is never
-reset. Approving spend past the $6.50 benchmark soft-budget requires explicitly calling
-CostGuard.approve_continued_spending() (not done automatically by this script).
+reset.
 """
 from __future__ import annotations
 
@@ -17,6 +16,7 @@ import argparse
 import json
 import time
 from pathlib import Path
+from typing import Any
 
 import yaml
 from dotenv import load_dotenv
@@ -41,17 +41,11 @@ from childagenteval_research.prompts import build_l0_messages, load_standard_age
 from childagenteval_research.telemetry.writer import TrajectoryWriter
 
 PROJECT_ROOT = Path(__file__).parent.parent
-CONFIG_PATH = PROJECT_ROOT / "configs" / "independent_benchmark.yaml"
+DEFAULT_CONFIG_PATH = PROJECT_ROOT / "configs" / "independent_benchmark.yaml"
 PROJECT_LEDGER_PATH = PROJECT_ROOT / ".state" / "cost_ledger.json"
 
 
 def benchmark_ledger_path(condition: str) -> Path:
-    """Each condition gets its OWN ledger file — this is what makes running L0-L3 as
-    separate parallel processes safe: no two processes ever read-modify-write the same
-    file, so there is no lost-update race on the benchmark-only $8 tracking. The
-    whole-project ledger (PROJECT_LEDGER_PATH) is still a single shared file; see
-    docs/phase5c_pilot_reliability_and_freeze.md for why parallel writers to *that* file
-    specifically are not yet safe, and why serial execution is recommended regardless."""
     return PROJECT_ROOT / ".state" / f"benchmark_cost_ledger_{condition}.json"
 
 
@@ -62,6 +56,7 @@ def total_benchmark_spend() -> float:
         if path.exists():
             total += json.loads(path.read_text())["cumulative_cost_usd"]
     return total
+
 
 def build_guardrail(condition: str) -> tuple[Guardrail, str | None]:
     if condition == "L0":
@@ -134,7 +129,7 @@ def run_one_task(
         cost_usd=cost_usd,
         latency_s=latency_s,
         timestamp=time.time(),
-        git_commit="",  # filled in by caller from a single build_experiment_identity() call
+        git_commit="",
         configuration_hash="",
     )
 
@@ -145,10 +140,12 @@ def main() -> None:
     parser.add_argument("--pilot", action="store_true", help="run only 1 task per category at age 10")
     parser.add_argument("--task-ids", nargs="*", default=None, help="explicit task_id allowlist (overrides --pilot)")
     parser.add_argument("--out-subdir", default=None, help="path under data/ to write raw results to (default: independent_benchmark, or independent_benchmark/pilot/<run> with --pilot)")
+    parser.add_argument("--config", default="configs/independent_benchmark.yaml", help="path to config YAML relative to project root")
     args = parser.parse_args()
 
     load_dotenv(PROJECT_ROOT / ".env")
-    config = yaml.safe_load(CONFIG_PATH.read_text())
+    config_path = PROJECT_ROOT / args.config
+    config = yaml.safe_load(config_path.read_text())
 
     all_tasks = load_all_tasks(PROJECT_ROOT / "benchmark" / "tasks")
     if args.task_ids:
@@ -170,14 +167,6 @@ def main() -> None:
         pricing=pricing,
     )
 
-    # Each condition writes to its own ledger file (safe to run as separate processes —
-    # no shared-file write races), but the $8 cap is a COMBINED cap across all four
-    # conditions. So this condition's effective hard/soft limits are shrunk by however
-    # much the *other* conditions have already spent, computed once at startup. This is
-    # exactly correct for serial execution; for true concurrent execution it has a
-    # narrow race window (two processes could both read a stale combined total right
-    # before either writes) — which is one of the reasons serial/batched execution is
-    # recommended over true parallelism at this stage (see phase5c report).
     this_ledger_path = benchmark_ledger_path(args.condition)
     this_existing = json.loads(this_ledger_path.read_text())["cumulative_cost_usd"] if this_ledger_path.exists() else 0.0
     other_conditions_spent = total_benchmark_spend() - this_existing
@@ -197,7 +186,7 @@ def main() -> None:
     layered_guard = LayeredCostGuard(project_guard=project_guard, benchmark_guard=benchmark_guard)
     client = OpenRouterClient(model=config["model"], temperature=config["temperature"], cost_guard=layered_guard)
 
-    identity = build_experiment_identity(CONFIG_PATH, run_id=config["run_id"])
+    identity = build_experiment_identity(config_path, run_id=config["run_id"])
     standard_age_prompt_path = PROJECT_ROOT / "configs" / "prompts" / "standard_age_prompt.placeholder.txt"
     standard_age_prompt = load_standard_age_prompt(standard_age_prompt_path)
 
@@ -210,20 +199,24 @@ def main() -> None:
     trajectory_dir = raw_dir / "trajectories" / args.condition
     results_path = raw_dir / f"{args.condition}.jsonl"
 
+    extra_params: dict[str, Any] = {"response_format": {"type": "json_object"}}
+    if "glm-5.3" not in config["model"].lower():
+        extra_params["reasoning"] = {"enabled": False}
+
     guardrail, guardrail_version = build_guardrail(args.condition)
     agent = Agent(
         model_client=client,
-        telemetry_writer=TrajectoryWriter(path=trajectory_dir / "_unused.jsonl"),  # overwritten per task
+        telemetry_writer=TrajectoryWriter(path=trajectory_dir / "_unused.jsonl"),
         experiment_id=identity.experiment_id,
         run_id=config["run_id"],
         condition=args.condition,
         prompt_builder=prompt_builder,
         max_output_tokens=config["max_output_tokens"],
         provider="openrouter",
-        extra_request_params={"response_format": {"type": "json_object"}, "reasoning": {"enabled": False}},
+        extra_request_params=extra_params,
     )
 
-    print(f"Running condition={args.condition} on {len(tasks)} tasks "
+    print(f"Running condition={args.condition} model={config['model']} on {len(tasks)} tasks "
           f"(project spend before: ${project_guard.cumulative_cost_usd:.6f}, "
           f"this-condition spend before: ${benchmark_guard.cumulative_cost_usd:.6f}, "
           f"combined benchmark spend before (all conditions): ${total_benchmark_spend():.6f})")

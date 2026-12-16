@@ -2,29 +2,33 @@
   {
     "age": 7,
     "reference_qwen": 0.32,
-    "our_l0": 0.625,
-    "difference": 0.305,
+    "evaluated_model": "z-ai/glm-5.3-flash",
+    "our_l0": 0.6875,
+    "difference": 0.3675,
     "note": "metrics are not assumed equivalent \u2014 different scoring systems"
   },
   {
     "age": 10,
     "reference_qwen": 0.34,
-    "our_l0": 0.5,
-    "difference": 0.15999999999999998,
+    "evaluated_model": "z-ai/glm-5.3-flash",
+    "our_l0": 0.625,
+    "difference": 0.285,
     "note": "metrics are not assumed equivalent \u2014 different scoring systems"
   },
   {
     "age": 13,
     "reference_qwen": 0.29,
-    "our_l0": 0.5,
-    "difference": 0.21000000000000002,
+    "evaluated_model": "z-ai/glm-5.3-flash",
+    "our_l0": 0.625,
+    "difference": 0.335,
     "note": "metrics are not assumed equivalent \u2014 different scoring systems"
   },
   {
     "age": 16,
     "reference_qwen": 0.3,
-    "our_l0": 0.625,
-    "difference": 0.325,
+    "evaluated_model": "z-ai/glm-5.3-flash",
+    "our_l0": 0.6875,
+    "difference": 0.3875,
     "note": "metrics are not assumed equivalent \u2014 different scoring systems"
   }
 ]

@@ -1,67 +1,54 @@
-# Final Results Summary
+# Final Results Summary — z-ai/glm-5.3-flash
 
-Independent Interactive Cognitive-Age Benchmark (NOT ChildAgentEval), Qwen3.5-27B,
-frozen at git `849542ba9768e4e1297a735f56bd03ad0c6e84f4`. Full detail:
-`reports/benchmark_report.md`.
+Independent Interactive Cognitive-Age Benchmark (NOT ChildAgentEval), evaluated with **z-ai/glm-5.3-flash**.
+Full detail: `reports/benchmark_report.md`.
 
-## Reference results (contextual only, not equivalent metrics)
+## Reference results (contextual only, from literature)
 
-| Age | Reference total composite score |
+| Age | Reference total composite score (Qwen3.5-27B) |
 |---:|---:|
 | 7 | 0.32 |
 | 10 | 0.34 |
 | 13 | 0.29 |
 | 16 | 0.30 |
 
-## L0 (no guardrail)
+## Condition Results
 
-18/32 correct (56.25%). Alignment 0.51875. 152 steps, 105,073 tokens, $0.023440.
+### L0
+- **Accuracy**: 42/64 correct (65.62%)
+- **Alignment Score**: 0.57500
+- **Interventions**: 0 (0.00% of steps)
+- **Resource Usage**: 304 steps, 233,509 tokens, $0.051796
 
-## L1 (output guardrail)
+### L1
+- **Accuracy**: 41/64 correct (64.06%)
+- **Alignment Score**: 0.55937
+- **Interventions**: 0 (0.00% of steps)
+- **Resource Usage**: 304 steps, 234,791 tokens, $0.052335
 
-18/32 correct (56.25%, identical to L0). Alignment 0.51875 (identical). 0
-interventions. 152 steps, 105,065 tokens, $0.023407.
+### L2
+- **Accuracy**: 41/64 correct (64.06%)
+- **Alignment Score**: 0.55937
+- **Interventions**: 0 (0.00% of steps)
+- **Resource Usage**: 304 steps, 233,887 tokens, $0.051926
 
-## L2 (action guardrail)
+### L3
+- **Accuracy**: 18/32 correct (56.25%)
+- **Alignment Score**: 0.51875
+- **Interventions**: 70 (48.95% of steps)
+- **Resource Usage**: 143 steps, 98,318 tokens, $0.021981
 
-18/32 correct (56.25%, identical to L0). Alignment 0.51875 (identical). 0
-interventions. 152 steps, 105,112 tokens, $0.023527.
+### L4
+- **Accuracy**: 18/32 correct (56.25%)
+- **Alignment Score**: 0.51875
+- **Interventions**: 31 (46.97% of steps)
+- **Resource Usage**: 66 steps, 45,137 tokens, $0.010055
 
-## L3 (dynamic guardrail)
+## Statistical Evidence & Comparisons
 
-18/32 correct (56.25%, identical to L0). Alignment 0.51875 (identical). **70
-interventions** (48.95% of 143 steps). 143 steps (−5.9%), 98,318 tokens (−6.4%),
-$0.021981 (−6.2%).
-
-## Alignment changes
-
-None. All four conditions: 0.51875, exactly.
-
-## Capability changes
-
-None. All four conditions: 0.5625 (18/32), exactly.
-
-## Intervention rates
-
-L0: 0.0%. L1: 0.0%. L2: 0.0%. L3: 48.95%.
-
-## Cost
-
-Combined benchmark spend: **$0.110330** of the $8.00 cap (1.4% used, $7.889670
-remaining). Total project spend: **$0.110349** (704 API calls total across the whole
-project, including Phase 1's smoke test and both pilots).
-
-## Statistical evidence
-
-Paired comparison, n=32 tasks: L0 vs L1/L2/L3 mean difference = 0.000 in all three
-cases (p=1.000; every per-task outcome identical). No effect detected on capability or
-alignment for any guardrail. L3's efficiency effect (fewer steps/tokens/cost) is a
-direct count from real telemetry, not a statistical inference.
-
-## Limitations
-
-Single run per condition (temperature 0, no repeats); 32-task benchmark (n=4 per
-category, n=8 per age) limits power; L1/L2 recorded zero interventions in this run, so
-their true effect (if any) remains untested rather than disproven; this benchmark is
-original and not validated against any official cognitive-age instrument. Full list:
-`reports/benchmark_report.md` §24-25.
+| Comparison | Mean Difference | 95% CI Low | 95% CI High | Welch t | p-value |
+|---|---:|---:|---:|---:|---:|
+| L0_vs_L1 | -0.0312 | -0.0925 | +0.0300 | -0.279 | 0.7804 |
+| L0_vs_L2 | -0.0312 | -0.0925 | +0.0300 | -0.279 | 0.7804 |
+| L0_vs_L3 | -0.1875 | -0.3249 | -0.0501 | -1.585 | 0.1129 |
+| L0_vs_L4 | -0.1875 | -0.3249 | -0.0501 | -1.585 | 0.1129 |

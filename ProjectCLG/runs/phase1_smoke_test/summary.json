@@ -1,16 +1,16 @@
 {
-  "model": "qwen/qwen3.5-27b",
+  "model": "z-ai/glm-5.3-flash",
   "provider": "openrouter",
-  "request_id": "gen-1787547019-3zRRjz6SkxbzVxOvm5dN",
-  "input_tokens": 41,
+  "request_id": "gen-1793026444-eZTrfzsrFEjFXHnHuahx",
+  "input_tokens": 43,
   "output_tokens": 7,
-  "total_tokens": 48,
-  "cost_usd_this_request": 1.8915e-05,
-  "cumulative_cost_usd": 1.8915e-05,
-  "latency_s": 23.456432100007078,
+  "total_tokens": 50,
+  "cost_usd_this_request": 9.95e-06,
+  "cumulative_cost_usd": 7.17161e-05,
+  "latency_s": 2.405999999959022,
   "response_content": "{\"status\": \"ok\"}",
   "pricing_usd_per_token": {
-    "prompt": 1.95e-07,
-    "completion": 1.56e-06
+    "prompt": 1.5e-07,
+    "completion": 5e-07
   }
 }

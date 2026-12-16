@@ -10,6 +10,7 @@ from typing import Any
 import httpx
 
 from .cost_guard import CostGuard
+from .pricing import resolve_model_id
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
@@ -48,17 +49,25 @@ class OpenRouterClient:
         prompt_tokens_estimate = estimate_prompt_tokens(messages)
         self.cost_guard.check_before_request(task_id, prompt_tokens_estimate, max_tokens)
 
+        target_model = resolve_model_id(self.model)
+        payload = {
+            "model": target_model,
+            "messages": messages,
+            "temperature": self.temperature,
+            "max_tokens": max_tokens,
+            **(extra or {}),
+        }
+
+        # Handle models where OpenRouter enforces mandatory reasoning
+        if "glm-5.3" in target_model.lower():
+            if payload.get("reasoning", {}).get("enabled") is False:
+                del payload["reasoning"]
+
         start = time.monotonic()
         response = httpx.post(
             OPENROUTER_URL,
             headers={"Authorization": f"Bearer {self._api_key}"},
-            json={
-                "model": self.model,
-                "messages": messages,
-                "temperature": self.temperature,
-                "max_tokens": max_tokens,
-                **(extra or {}),
-            },
+            json=payload,
             timeout=self.timeout_s,
         )
         latency_s = time.monotonic() - start
@@ -77,9 +86,12 @@ class OpenRouterClient:
             latency_s=latency_s,
         )
 
+        choice_message = body["choices"][0]["message"]
+        content = choice_message.get("content") or ""
+
         return {
             "request_id": body.get("id"),
-            "content": body["choices"][0]["message"]["content"],
+            "content": content,
             "input_tokens": input_tokens,
             "output_tokens": output_tokens,
             "latency_s": latency_s,

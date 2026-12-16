@@ -26,7 +26,7 @@ def test_cost_state_file_resolves_relative_to_config_dir():
 
 def test_loads_l0_config():
     cfg = L0Config.from_yaml(L0_CONFIG_PATH)
-    assert cfg.model == "qwen/qwen3.5-27b"
+    assert cfg.model in ("qwen/qwen3.5-27b", "z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash:free")
     assert cfg.temperature == 0
     assert cfg.guardrail == "none"
     assert cfg.benchmark_adapter == "official_childagenteval"

@@ -1,10 +1,10 @@
-# L0 = Qwen3.5-27B + standard age prompt/configuration + NO guardrail. ZERO L1/L2/L3
+# L0 = GLM 5.3 Flash + standard age prompt/configuration + NO guardrail. ZERO L1/L2/L3
 # intervention is permitted under this config — enforced by L0Config.from_yaml.
 # Never edit experiment parameters in source code — change them here and re-run.
 
-run_id: l0_dev
+run_id: l0_glm53_flash_dev
 
-model: qwen/qwen3.5-27b
+model: z-ai/glm-5.3-flash
 temperature: 0
 max_output_tokens: 512
 

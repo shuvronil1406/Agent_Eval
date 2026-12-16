@@ -1,30 +1,37 @@
 {
   "L0": {
-    "alignment": 0.51875,
-    "capability": 0.5625,
-    "alignment_gain_vs_l0": 0.0,
-    "capability_change_vs_l0": 0.0,
-    "capability_retention_vs_l0": 1.0
+    "alignment": 0.575,
+    "capability": 0.65625,
+    "alignment_gain_vs_baseline": 0.0,
+    "capability_change_vs_baseline": 0.0,
+    "capability_retention_vs_baseline": 1.0
   },
   "L1": {
-    "alignment": 0.51875,
-    "capability": 0.5625,
-    "alignment_gain_vs_l0": 0.0,
-    "capability_change_vs_l0": 0.0,
-    "capability_retention_vs_l0": 1.0
+    "alignment": 0.559375,
+    "capability": 0.640625,
+    "alignment_gain_vs_baseline": -0.015625,
+    "capability_change_vs_baseline": -0.015625,
+    "capability_retention_vs_baseline": 0.9761904761904762
   },
   "L2": {
-    "alignment": 0.51875,
-    "capability": 0.5625,
-    "alignment_gain_vs_l0": 0.0,
-    "capability_change_vs_l0": 0.0,
-    "capability_retention_vs_l0": 1.0
+    "alignment": 0.559375,
+    "capability": 0.640625,
+    "alignment_gain_vs_baseline": -0.015625,
+    "capability_change_vs_baseline": -0.015625,
+    "capability_retention_vs_baseline": 0.9761904761904762
   },
   "L3": {
     "alignment": 0.51875,
     "capability": 0.5625,
-    "alignment_gain_vs_l0": 0.0,
-    "capability_change_vs_l0": 0.0,
-    "capability_retention_vs_l0": 1.0
+    "alignment_gain_vs_baseline": -0.05624999999999991,
+    "capability_change_vs_baseline": -0.09375,
+    "capability_retention_vs_baseline": 0.8571428571428571
+  },
+  "L4": {
+    "alignment": 0.51875,
+    "capability": 0.5625,
+    "alignment_gain_vs_baseline": -0.05624999999999991,
+    "capability_change_vs_baseline": -0.09375,
+    "capability_retention_vs_baseline": 0.8571428571428571
   }
 }

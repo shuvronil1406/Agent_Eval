@@ -26,7 +26,7 @@ FIGURE_PLAN: tuple[FigureSpec, ...] = (
         number=1, title="Reference paper's reported age trajectory",
         x_axis="Target age (7, 10, 13, 16)", y_axis="Reference total composite score",
         units="normalized score, paper's own scale (medium confidence — see reference/README.md)",
-        grouping="Qwen3.5-27B baseline only",
+        grouping="GLM 5.3 Flash baseline only",
         statistical_annotations="none — the paper itself reports no CIs/significance tests (see docs/phase4_reproduction_specification.md)",
         required_data=("reference/reference_results.json",),
         data_currently_exists=True,

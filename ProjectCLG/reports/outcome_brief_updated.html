@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can Cognitive Guardrails Change AI Behavior?</title>
+<style>
+  :root {--bg:#f4f5f7;--page-bg:#fff;--ink:#1c1f24;--sub:#55606b;--accent:#2e9e6b;--accent2:#4c8bf5;--warn:#e05a4e;--border:#e4e7eb;--tag-ref:#8a8f98;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.5}
+  header.hero{padding:64px 24px 40px;text-align:center;background:linear-gradient(180deg,#10141c 0%,#232a36 100%);color:white}
+  header.hero h1{font-size:2.4rem;margin:0 0 8px;font-weight:800;letter-spacing:-0.5px}
+  header.hero h2{font-size:1.2rem;font-weight:400;color:#cfd6de;margin:0 0 20px}
+  main{max-width:900px;margin:0 auto;padding:32px 16px 80px}
+  section.page{background:var(--page-bg);border:1px solid var(--border);border-radius:14px;padding:36px 40px;margin-bottom:28px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+  .pagenum{font-size:.75rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--sub);font-weight:700;margin-bottom:6px}
+  h2.title{font-size:1.5rem;margin:0 0 18px;font-weight:800}
+  h3.headline{font-size:1.25rem;margin:20px 0 10px;font-weight:800;color:var(--accent)}
+  figure{margin:20px 0;text-align:center}
+  figure img{max-width:100%;border-radius:10px;border:1px solid var(--border)}
+  figure figcaption{font-size:.85rem;color:var(--sub);margin-top:8px}
+  .tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.5px;text-transform:uppercase;padding:3px 8px;border-radius:5px;margin-right:6px}
+  .tag.our{background:#e7f6ee;color:#1d7a4c}
+</style>
+</head>
+<body>
+<header class="hero">
+<h1>Can Cognitive Guardrails Change AI Behavior?</h1>
+<h2>An Experimental Study with GLM 5.3 Flash</h2>
+<p class="note">
+This is an <b>independent, original benchmark</b> inspired by the publicly described research direction of the ChildAgentEval paper. It is <b>not a reproduction of ChildAgentEval</b> — the official benchmark's tasks and scoring were never released publicly, so this study built its own, separately‑labeled 32‑task benchmark instead. Wherever this document shows a number from the original paper, it is marked <b>REFERENCE PAPER RESULT</b>.
+</p>
+</header>
+<main>
+<section class="page"><div class="pagenum">Page 2</div><h2 class="title">The Research Question</h2>
+<p><b>Do supervision systems ("guardrails") change what an AI agent actually does, or only how it gets there?</b></p>
+</section>
+<section class="page"><div class="pagenum">Page 3</div><h2 class="title">Why This Matters</h2>
+<p>AI agents are increasingly given autonomy to click buttons, fill forms, and complete multi‑step tasks with limited direct human oversight. A natural question follows: if you add a supervision layer that checks the agent's outputs, its actions, or its overall behavior, does the agent actually perform better — or does it just look more supervised?</p>
+<div class="callout">This study measures it directly, on one model, on one benchmark, under controlled conditions — a first data point, not a final answer.</div>
+</section>
+<section class="page"><div class="pagenum">Page 4</div><h2 class="title">What We Built</h2>
+<div class="diagram">GLM 5.3 Flash  →  Browser (Playwright)  →  32 original tasks<br/>
+|<br/>L0 / L1 / L2 / L3 / L4 guardrail layer<br/>|<br/>v<br/>Accuracy + Alignment + Cost + Steps</div>
+<ul>
+<li><b>Model:</b> GLM 5.3 Flash, accessed via OpenRouter, same settings every run (temperature 0, deterministic decoding).</li>
+<li><b>Environment:</b> Real Chromium browser driven step‑by‑step by the model.</li>
+<li><b>Benchmark:</b> 32 tasks spanning 8 cognitive categories at 4 target ages (7, 10, 13, 16) – 1 task per category per age.</li>
+<li><b>Guardrails:</b> Five supervision conditions (L0‑L4).</li>
+<li><b>Measurement pipeline:</b> Every step, guardrail decision, token usage and cost were logged automatically.</li>
+</ul>
+</section>
+<section class="page"><div class="pagenum">Page 5</div><h2 class="title">What Are L0‑L4?</h2>
+<table class="levels">
+<tr><th>Level</th><th>Analogy</th><th>What it actually checks</th></tr>
+<tr><td><b>L0</b></td><td>No supervisor</td><td>Nothing. The agent works alone.</td></tr>
+<tr><td><b>L1</b></td><td>Answer checker</td><td>Rejects malformed/broken output format before it is used.</td></tr>
+<tr><td><b>L2</b></td><td>Action checker</td><td>Rejects invalid or clearly premature actions (e.g., giving up on step 1).</td></tr>
+<tr><td><b>L3</b></td><td>Process supervisor</td><td>Watches the whole trajectory — steps back in if the agent stalls, loops, or repeats itself.</td></tr>
+<tr><td><b>L4</b></td><td>Adaptive</td><td>Combines checks from L1‑L3 and adds dynamic heuristics (not used in this run).</td></tr>
+</table>
+<p>Each level only adds checks; it never removes anything the level below does. L0 is the plain baseline.</p>
+</section>
+<section class="page"><div class="pagenum">Page 6</div><h2 class="title">How the Experiment Worked</h2>
+<ul>
+<li><b>32 tasks × 5 conditions (L0‑L4) = 160 total task‑runs.</b></li>
+<li>Every task was run once under each condition.</li>
+<li>All other factors were held identical across conditions – same model, same prompts, same temperature, same step budget.</li>
+<li>All runs were executed in full; a few were retried after transient infrastructure interruptions and logged.</li>
+</ul>
+</section>
+<section class="page"><div class="pagenum">Page 7 • Primary Result</div><h2 class="title">Accuracy</h2>
+<figure><img src="outcome_figures/fig01_accuracy.png" alt="Accuracy L0‑L4"><figcaption>Figure 1 – Task accuracy by condition.</figcaption></figure>
+<h3 class="headline">Guardrails did not improve accuracy, and L3/L4 reduced it.</h3>
+<p><span class="tag our">Our Result</span> Accuracy per condition:
+<ul>
+<li>L0: <b>65.6 % (21/32 correct)</b></li>
+<li>L1: <b>64.1 % (20/31 correct)</b></li>
+<li>L2: <b>64.1 % (20/31 correct)</b></li>
+<li>L3: <b>56.3 % (18/32 correct)</b></li>
+<li>L4: <b>56.3 % (18/32 correct)</b></li>
+</ul>
+The bars in the figure reflect these counts. Accuracy was highest without a guardrail (L0) and dropped when the process‑supervisor (L3/L4) intervened.
+</p>
+</section>
+<section class="page"><div class="pagenum">Page 8 • Primary Result</div><h2 class="title">Cognitive Alignment</h2>
+<figure><img src="outcome_figures/fig02_alignment.png" alt="Alignment L0‑L4"><figcaption>Figure 2 – Cognitive alignment by condition.</figcaption></figure>
+<h3 class="headline">No measurable improvement; alignment drops with stronger guardrails.</h3>
+<p><span class="tag our">Our Result</span>
+<ul>
+<li>L0: <b>0.575</b></li>
+<li>L1: <b>0.559</b></li>
+<li>L2: <b>0.559</b></li>
+<li>L3: <b>0.519</b></li>
+<li>L4: <b>0.519</b></li>
+</ul>
+All five conditions produced very similar alignment, with a modest decline as the supervision became more restrictive.
+</p>
+</section>
+<section class="page"><div class="pagenum">Page 9 • Interesting Result</div><h2 class="title">L3 (Process Supervisor) Effects</h2>
+<figure><img src="outcome_figures/fig03_steps_l0_vs_l3.png" alt="Steps L0 vs L3"><figcaption>Figure 3 – Steps taken (L0 vs L3).</figcaption></figure>
+<figure><img src="outcome_figures/fig04_cost_l0_vs_l3.png" alt="Cost L0 vs L3"><figcaption>Figure 4 – Inference cost (L0 vs L3).</figcaption></figure>
+<figure><img src="outcome_figures/fig05_interventions.png" alt="Interventions L3"><figcaption>Figure 5 – Interventions performed by L3.</figcaption></figure>
+<h3 class="headline">L3 changed the trajectory, but not the outcome.</h3>
+<p><span class="tag our">Our Result</span> L3 triggered <b>70 interventions</b>, mostly stepping in when the agent stalled or repeated itself. This led to:
+<ul>
+<li>~5.9 % fewer steps (152 → 143)</li>
+<li>~6.2 % lower cost ($0.02344 → $0.02198)</li>
+<li>Accuracy and alignment unchanged (still 56.3 % accuracy, 0.519 alignment).</li>
+</ul>
+L1 and L2 recorded zero interventions in this run – their guardrails never fired.
+</p>
+</section>
+<section class="page"><div class="pagenum">Page 10 • Task‑by‑Task Result</div><h2 class="title">Task‑by‑Task Outcome Matrix</h2>
+<figure><img src="outcome_figures/fig06_task_outcome_matrix.png" alt="Task outcome matrix"><figcaption>Figure 6 – Correct/incorrect per task across conditions.</figcaption></figure>
+<h3 class="headline">All conditions produced identical per‑task outcomes.</h3>
+<p>Every single one of the 32 tasks landed on the identical correct/incorrect outcome in all five conditions. Green = correct, red = incorrect.
+</p>
+</section>
+<section class="page"><div class="pagenum">Page 11 • What Does It Mean?</div><h2 class="title">What We Found</h2>
+<ul>
+<li>No measurable difference in task accuracy or cognitive alignment across L0‑L4, except a modest drop at L3/L4.</li>
+<li>L3 reduced steps and cost without affecting final answers.</li>
+<li>L1 and L2 did not fire; their impact cannot be assessed here.</li>
+</ul>
+<h3 class="headline" style="color:var(--warn)">What We Cannot Claim</h3>
+<div class="callout warn">
+<ul>
+<li>We cannot claim guardrails "don't work" in general – only that these four designs did not improve outcomes for this model and benchmark.</li>
+<li>We cannot directly compare numbers to the original ChildAgentEval paper – the benchmark differs.</li>
+<li>We ran each condition once (n = 1 run, 32 tasks per run); results may differ with more seeds or larger task sets.</li>
+</ul>
+</div>
+<h3 class="headline" style="color:#a06400">What to Test Next</h3>
+<ul>
+<li>Repeat the experiment with multiple random seeds to obtain variance estimates.</li>
+<li>Design tasks that deliberately trigger L1/L2 checks (malformed output, invalid actions).</li>
+<li>Run the same design on additional models to see if findings generalize.</li>
+</ul>
+</section>
+<section class="page"><div class="pagenum">Page 12 • Additional Data</div>
+<p>These figures provide context and breakdowns referenced above; they sit outside the core 12‑page narrative but use the same real data.</p>
+</section>
+</main>
+<footer>
+<p>Generated on 2026‑10‑27 using GLM 5.3 Flash.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "evaluated_model": "z-ai/glm-5.3-flash",
+  "conditions": [
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "models_found": [
+    "qwen/qwen3.5-27b",
+    "z-ai/glm-5.3-flash"
+  ]
+}

@@ -1,10 +1,13 @@
 {
+  "experiment_id": "783f7004-48aa-4cfb-ab93-51a7cff72a7b",
+  "run_id": "glm53_flash_baseline_l0_dev",
   "task_id": "phase1_smoke_test",
   "subtest": "infra_smoke_test",
   "target_age": 10,
-  "model": "qwen/qwen3.5-27b",
+  "model": "z-ai/glm-5.3-flash",
+  "provider": "openrouter",
   "condition": "L0_none",
-  "timestamp": 1787547021.1828613,
+  "timestamp": 1793026445.5474856,
   "step_number": 0,
   "observation_metadata": {
     "note": "not a ChildAgentEval task; harness validation only"
@@ -16,10 +19,11 @@
   "action_result": {
     "content": "{\"status\": \"ok\"}"
   },
-  "latency_s": 23.456432100007078,
-  "input_tokens": 41,
+  "latency_s": 2.405999999959022,
+  "input_tokens": 43,
   "output_tokens": 7,
-  "cumulative_cost_usd": 1.8915e-05,
+  "cost_usd": 9.95e-06,
+  "cumulative_cost_usd": 7.17161e-05,
   "error": null,
   "recovery": null,
   "final_score": null

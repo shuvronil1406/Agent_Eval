@@ -5,8 +5,8 @@
     "language": 1.0,
     "planning": 0.0,
     "processing_behavior": 1.0,
-    "reasoning": 0.0,
-    "visual_spatial": 0.5,
+    "reasoning": 0.5,
+    "visual_spatial": 0.75,
     "working_memory": 0.0
   },
   "L1": {
@@ -15,11 +15,21 @@
     "language": 1.0,
     "planning": 0.0,
     "processing_behavior": 1.0,
-    "reasoning": 0.0,
-    "visual_spatial": 0.5,
+    "reasoning": 0.5,
+    "visual_spatial": 0.625,
     "working_memory": 0.0
   },
   "L2": {
+    "abstraction": 1.0,
+    "integrated_reasoning": 1.0,
+    "language": 1.0,
+    "planning": 0.0,
+    "processing_behavior": 1.0,
+    "reasoning": 0.5,
+    "visual_spatial": 0.625,
+    "working_memory": 0.0
+  },
+  "L3": {
     "abstraction": 1.0,
     "integrated_reasoning": 1.0,
     "language": 1.0,
@@ -29,7 +39,7 @@
     "visual_spatial": 0.5,
     "working_memory": 0.0
   },
-  "L3": {
+  "L4": {
     "abstraction": 1.0,
     "integrated_reasoning": 1.0,
     "language": 1.0,

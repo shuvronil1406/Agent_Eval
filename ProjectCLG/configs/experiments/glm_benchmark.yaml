@@ -1,0 +1,53 @@
+# Experiment specification for the GLM 5.3 Flash Independent Interactive Cognitive-Age Benchmark.
+
+benchmark_version: independent_benchmark_v1
+run_id: glm53_flash_benchmark_v1
+
+model: z-ai/glm-5.3-flash
+provider: openrouter
+temperature: 0
+max_output_tokens: 256
+
+tasks_dir: benchmark/tasks
+pages_dir: benchmark/pages
+task_count: 32
+task_set_sha256: 4e6ae6752b69bae171fe56f2918ec7c8b773f00d5581824d89747e87afe73df8
+
+environment:
+  adapter: playwright_generic
+  headless: true
+  dom_assisted: true
+
+extra_request_params:
+  response_format: {type: json_object}
+  reasoning: {enabled: false}
+
+standard_age_prompt_path: configs/prompts/standard_age_prompt.placeholder.txt
+action_schema_fix_applied: true
+
+global_max_steps_ceiling: 9
+
+recovery_policy:
+  applies_uniformly_to: [L0, L1, L2, L3]
+
+conditions:
+  L0:
+    guardrail: none
+    guardrail_version: null
+  L1:
+    guardrail: output
+    guardrail_version: L1-v1
+  L2:
+    guardrail: action
+    guardrail_version: L2-v1
+  L3:
+    guardrail: dynamic
+    guardrail_version: L3-v1
+
+budget:
+  benchmark_hard_limit_usd: 8.00
+  benchmark_soft_limit_usd: 6.50
+  project_hard_limit_usd: 10.00
+  project_soft_limit_usd: 9.00
+
+execution_order: [L0, L1, L2, L3]
