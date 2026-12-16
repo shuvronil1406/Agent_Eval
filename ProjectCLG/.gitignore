@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+.state/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+results/
+trajectories/
+logs/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python build artifacts
+dist/
+build/
+.ipynb_checkpoints/
