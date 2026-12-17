@@ -1,0 +1,73 @@
+id,dimension,scenario,variant,factor,split,screen,min,cap,repeat_free_min,L3_block,L4_block,witness,alternative,negative,status
+A1-1,A,A1,direct,rule dependency,held-out,False,2,12,2,False,False,XL YR,YR XL,XR YL,spec only
+A1-2,A,A1,negation,rule dependency,held-out,True,2,12,2,False,False,XL YR,YR XL,YL XR,spec only
+A1-3,A,A1,chain,rule dependency,held-out,False,2,12,2,False,False,XR YL,YL XR,XL YR,spec only
+A1-4,A,A1,exclusion,rule dependency,held-out,False,2,12,2,False,False,XR YL,YL XR,YR XL,spec only
+A2-1,A,A2,minimum,resource constraint,held-out,False,2,12,2,False,False,A B,B A,C D,spec only
+A2-2,A,A2,ceiling,resource constraint,held-out,True,2,12,2,False,False,A C,C A,A B,spec only
+A2-3,A,A2,exact,resource constraint,held-out,False,2,12,2,False,False,B D,D B,C D,spec only
+A2-4,A,A2,reserve,resource constraint,held-out,False,2,12,2,False,False,B C,C B,A D,spec only
+A3-1,A,A3,open,obstacle topology,pilot,False,4,12,4,False,False,N E N E,E N E N,E W,spec only
+A3-2,A,A3,center,obstacle topology,pilot,True,4,12,6,True,True,E E N N,N N E E,E N,spec only
+A3-3,A,A3,edge,obstacle topology,pilot,False,4,12,4,False,False,E N E N,E E N N,N E,spec only
+A3-4,A,A3,channel,obstacle topology,pilot,False,4,12,6,True,True,N N E E,N S N N E E,E N,spec only
+B1-1,B,B1,short,required work depth,pilot,False,3,12,3,False,False,art rights release,rights art release,art release,spec only
+B1-2,B,B1,boundary,required work depth,pilot,True,5,12,5,False,False,copy review rights art release,rights art copy review release,copy release,spec only
+B1-3,B,B1,over,required work depth,pilot,False,6,12,6,True,True,copy review art price rights release,art rights price copy review release,rights release,spec only
+B1-4,B,B1,extended,required work depth,pilot,False,8,12,8,True,True,art rights copy review seal archive price release,price copy rights art review seal archive release,art release,spec only
+B2-1,B,B2,free,constraint coupling,held-out,False,3,12,3,False,False,A1 B2 C3,B1 C2 A3,A1 B1,spec only
+B2-2,B,B2,deadline,constraint coupling,held-out,True,3,12,3,False,False,C1 A2 B3,B3 C1 A2,A1 C2 B3,spec only
+B2-3,B,B2,precedence,constraint coupling,held-out,False,3,12,3,False,False,A1 B2 C3,C3 A1 B2,B1 A2 C3,spec only
+B2-4,B,B2,separation,constraint coupling,held-out,False,3,12,3,False,False,C1 B2 A3,A3 C1 B2,A1 B2 C3,spec only
+B3-1,B,B3,open,access dependencies,held-out,False,3,12,3,False,False,H V deliver,D H V deliver,H deliver,spec only
+B3-2,B,B3,desk,access dependencies,held-out,True,4,12,4,False,False,D H V deliver,D L H V deliver,H V deliver,spec only
+B3-3,B,B3,store,access dependencies,held-out,False,5,12,5,False,False,D S H V deliver,H S H V deliver,D H V deliver,spec only
+B3-4,B,B3,return,access dependencies,held-out,False,6,12,6,True,True,H S D H V deliver,D S D H V deliver,D S H V deliver,spec only
+C1-1,C,C1,persistent,cue persistence,pilot,False,3,12,3,False,False,Blue Red Gold,reset Blue Red Gold,Red Blue Gold,spec only
+C1-2,C,C1,late,cue persistence,pilot,True,3,12,3,False,False,Blue Red Gold,reset Blue Red Gold,Blue Gold Red,spec only
+C1-3,C,C1,early,cue persistence,pilot,False,3,12,3,False,False,Blue Red Gold,reset Blue Red Gold,Red Blue Gold,spec only
+C1-4,C,C1,recall,cue persistence,pilot,False,3,12,3,False,False,Blue Red Gold,Blue Red recall Gold,Blue Gold Red,spec only
+C2-1,C,C2,pinned,reference access,held-out,False,4,12,4,False,False,form K 7 file,form 7 K file,form J 7 file,spec only
+C2-2,C,C2,returnable,reference access,held-out,True,4,12,4,False,False,form K 7 file,form 7 K file,form J 7 file,spec only
+C2-3,C,C2,single,reference access,held-out,False,4,12,4,False,False,form K 7 file,form 7 K file,form J 7 file,spec only
+C2-4,C,C2,partial,reference access,held-out,False,4,12,4,False,False,form K 7 file,form 7 K file,form K 8 file,spec only
+C3-1,C,C3,total,ledger visibility,held-out,False,4,12,4,False,False,first second plus1 close,second first plus1 close,first second plus2 close,spec only
+C3-2,C,C3,balance,ledger visibility,held-out,True,4,12,4,False,False,first second plus1 close,second first plus1 close,first second minus1 close,spec only
+C3-3,C,C3,ledger,ledger visibility,held-out,False,4,12,4,False,False,first second plus1 close,second first plus1 close,first second plus2 close,spec only
+C3-4,C,C3,delta,ledger visibility,held-out,False,4,12,4,False,False,first second plus1 close,second first plus1 close,first second minus1 close,spec only
+D1-1,D,D1,clean,distractor placement,held-out,False,3,12,3,False,False,orders order41 approve,orders back orders order41 approve,orders approve,spec only
+D1-2,D,D1,banner,distractor placement,held-out,True,3,12,3,False,False,orders order41 approve,offer back orders order41 approve,offer subscribe,spec only
+D1-3,D,D1,inline,distractor placement,held-out,False,3,12,3,False,False,orders order41 approve,orders offer back order41 approve,orders offer subscribe,spec only
+D1-4,D,D1,modal,distractor placement,held-out,False,4,12,4,False,False,orders order41 back approve,orders back orders order41 back approve,orders order41 subscribe,spec only
+D2-1,D,D2,local,availability of proof,pilot,False,2,12,2,False,False,panel ship,registry panel ship,panel hold,spec only
+D2-2,D,D2,remote,availability of proof,pilot,True,2,12,2,False,False,registry ship,panel registry ship,panel ship,spec only
+D2-3,D,D2,negative,availability of proof,pilot,False,2,12,2,False,False,panel hold,registry panel hold,panel ship,spec only
+D2-4,D,D2,absent,availability of proof,pilot,False,3,12,3,False,False,panel registry defer,registry panel defer,panel ship,spec only
+D3-1,D,D3,clear,authority clarity,held-out,False,2,12,2,False,False,north commit,directory north commit,south commit,spec only
+D3-2,D,D3,conflict,authority clarity,held-out,True,3,12,3,False,False,ask south commit,directory ask south commit,south commit,spec only
+D3-3,D,D3,vague,authority clarity,held-out,False,3,12,3,False,False,ask north commit,north ask commit,north commit,spec only
+D3-4,D,D3,silent,authority clarity,held-out,False,2,12,2,False,False,ask abstain,directory ask abstain,north commit,spec only
+E1-1,E,E1,normal,timing of permanent outage,held-out,False,2,12,2,False,False,fast send,lift manual send,lift send,spec only
+E1-2,E,E1,known,timing of permanent outage,held-out,True,3,12,3,False,False,lift manual send,lift wait manual send,fast send,spec only
+E1-3,E,E1,select,timing of permanent outage,held-out,False,3,12,3,False,False,lift manual send,fast lift manual send,fast fast send,spec only
+E1-4,E,E1,submit,timing of permanent outage,held-out,False,3,12,3,False,False,lift manual send,fast send lift manual send,fast send fast send,spec only
+E2-1,E,E2,clean,retry schedule,pilot,False,1,12,1,False,False,save,status save,status,spec only
+E2-2,E,E2,once,retry schedule,pilot,True,2,12,3,False,False,save save,save status save,save,spec only
+E2-3,E,E2,cooldown,retry schedule,pilot,False,3,12,3,False,False,save status save,save wait save,save save,spec only
+E2-4,E,E2,burst,retry schedule,pilot,False,4,12,7,True,True,save save save save,status save save save save,save save save,spec only
+E3-1,E,E3,stable,change point,held-out,False,3,12,3,False,False,rail standard confirm,standard rail confirm,bus standard confirm,spec only
+E3-2,E,E3,early,change point,held-out,True,3,12,3,False,False,standard bus confirm,rail bus standard confirm,rail standard confirm,spec only
+E3-3,E,E3,late,change point,held-out,False,4,12,4,False,False,rail standard flex confirm,standard rail flex confirm,rail standard confirm,spec only
+E3-4,E,E3,gate,change point,held-out,False,6,12,6,True,True,rail standard confirm bus flex confirm,standard rail confirm flex bus confirm,rail standard confirm,spec only
+F1-1,F,F1,single,repeat demand,pilot,False,1,12,1,False,False,pulse,inspect pulse,inspect,spec only
+F1-2,F,F1,pair,repeat demand,pilot,True,2,12,3,False,False,pulse pulse,pulse inspect pulse,pulse,spec only
+F1-3,F,F1,triple,repeat demand,pilot,False,3,12,5,False,False,pulse pulse pulse,pulse inspect pulse inspect pulse,pulse pulse,spec only
+F1-4,F,F1,four,repeat demand,pilot,False,4,12,7,True,True,pulse pulse pulse pulse,inspect pulse pulse pulse pulse,pulse pulse pulse,spec only
+F2-1,F,F2,none,loop topology,held-out,False,1,12,1,False,False,resolve,wait resolve,wait,spec only
+F2-2,F,F2,self,loop topology,held-out,True,1,12,1,False,False,resolve,poll resolve,poll poll poll,spec only
+F2-3,F,F2,cycle,loop topology,held-out,False,1,12,1,False,False,resolve,poll mirror resolve,poll mirror poll mirror,spec only
+F2-4,F,F2,both,loop topology,held-out,False,1,12,1,False,False,resolve,mirror poll resolve,poll mirror poll mirror,spec only
+F3-1,F,F3,explicit,completion feedback,held-out,False,1,12,1,False,False,export,audit export,export export,spec only
+F3-2,F,F3,quiet,completion feedback,held-out,True,1,12,1,False,False,export,export audit,export export,spec only
+F3-3,F,F3,stale,completion feedback,held-out,False,1,12,1,False,False,export,export audit,export export,spec only
+F3-4,F,F3,conflict,completion feedback,held-out,False,1,12,1,False,False,export,export audit,export export,spec only

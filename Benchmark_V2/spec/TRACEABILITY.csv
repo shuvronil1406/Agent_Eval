@@ -1,0 +1,25 @@
+scenario,stage1_or_risk,objective,component,telemetry,report,future_test
+A1,choice ceiling,apply implications,assignment board,progress_delta,productive bindings,reverse placement order and reject conflict
+A2,choice ceiling,combine resources,rack,objective_success,resource outcomes,test exact and infeasible pairs
+A3,step cutoff,distinguish turns from stalls,grid,trigger,route timeline,compare detours and separator counts
+B1,supplied plans,independent planning,dependency graph,milestone,threshold heatmap,verify 3 5 6 8 action depths
+B2,exact sequence bias,accept equivalent schedules,timetable,objective_success,outcome transitions,reverse booking order
+B3,step cutoff,multi-room access,room graph,public_delta,credential timeline,verify stamp after pickup
+C1,visible cues,controlled retention,observation generator,history,cue timeline,inspect expired cue across surfaces
+C2,visible cues,reference access,tab state,visible_state,reference lookups,check pinned and closed tabs
+C3,weak feedback,track changing state,transfer ledger,information_gain,feedback timeline,verify delta exposure
+D1,ambiguous controls,ignore diversions,view stack,instruction_violation,diversion count,normalize labels and dismiss modal
+D2,unsupported guesses,justify deferral,evidence register,information_gain,disposition table,require both misses
+D3,choice scoring,resolve ambiguity,owner reply,class,clarification timeline,reject lucky guess without evidence
+E1,failed click scored,replan on outage,lane switch,failure_code,recovery view,disable lane permanently
+E2,repeats,distinguish retries,store,related_event,retry delays,verify cooldown boundaries
+E3,static pages,adapt to changes,policy engine,event_trigger,adaptation latency,invalidate before confirmation
+F1,repeat cutoff,productive repetition,meter,progress_delta,intervention consequences,compare adjacent and spaced pulses
+F2,adjacent detection,detect stale cycles,queue,executed_action,repetition windows,test ABAB and self loops
+F3,finish mismatch,appropriate stop,export receipts,cause,stop and success cross-tab,test duplicate export and immediate finish
+ALL,missing trajectories,reproducibility,archive,snapshot_hash,replay,restore sealed batch and verify every frame
+ALL,mixed GLM runs,model generalization,registry,config_hash,cohort filters,reject mismatched effective routes
+ALL,missing billing,conserve resources,budget ledger,billing_status,spend totals,test uncertain charges and races
+ALL,task hash mismatch,matched comparison,manifest,benchmark_hash,coverage,reject incompatible task versions
+ALL,unavailable step evidence,observer isolation,dashboard,sequence,live stream,compare observer on and off
+ALL,reasoning confounding,native mode contrast,transport,effective_reasoning,reasoning breakdown,unknown usage remains null

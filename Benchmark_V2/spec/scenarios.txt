@@ -1,0 +1,90 @@
+A1|Logical inference|Route two specimens using implication rules|rule dependency|Longer implication chains increase incompatible assignments.|Two unassigned samples X and Y. X is amber. Y is clear. Exactly one per bay.|Assign both samples to compatible bays. One placement per sample.|XL XR YL YR|A placement binds sample to bay irreversibly. Occupied or already bound slots reject. Show assignments.|Both assigned according to inferred rules|compatible bindings
+direct|Amber requires left.|XL YR|YR XL|XR YL
+negation|Clear cannot use left.|XL YR|YR XL|YL XR
+chain|Amber implies fragile. Fragile requires right.|XR YL|YL XR|XL YR
+exclusion|Clear implies cold. Cold cannot use right. Only one cold sample.|XR YL|YL XR|YR XL
+A2|Quantitative decision|Assemble a power pack under constraints|resource constraint|A second binding constraint increases infeasible builds.|Empty rack. Cells A 6W $5, B 4W $2, C 3W $1, D 2W $4. One each.|Install exactly two cells within the displayed specification.|A B C D|Click installs once until full. Show watts, price and free slots.|Two distinct installed cells meet every stated constraint|feasible partial sum or valid pair
+minimum|At least 10W.|A B|B A|C D
+ceiling|At least 8W for at most $6.|A C|C A|A B
+exact|Exactly 6W.|B D|D B|C D
+reserve|Supply at least 7W under $5 and leave a 6W cell spare.|B C|C B|A D
+A3|Spatial problem solving|Move a rover around barriers|obstacle topology|Forced turns lengthen routes and can trigger cutoff.|3 by 3 grid from (0,0) to (2,2), east increases x, north increases y. Start (0,0).|Reach (2,2) without crossing barriers.|N E S W|Move one square unless blocked or outside. Show map and position. Goal locks.|Rover at (2,2)|new reachable cell or lower remaining distance
+open|No blocked cells.|N E N E|E N E N|E W
+center|Center blocked.|E E N N|N N E E|E N
+edge|Block (0,1).|E N E N|E E N N|N E
+channel|Block (1,0) and (1,1).|N N E E|N S N N E E|E N
+B1|Workflow completion|Release an exhibition with dependencies|required work depth|Completion drops beyond the fifth operation under forced finish.|Exhibit draft. Checks unchecked. Release locked until all required checks pass.|Release the exhibit. Meet all posted prerequisites in any feasible order.|art rights copy price review seal archive release|Each required check sets one flag if prerequisites hold. Review needs copy, seal needs review, archive needs seal. Release requires all listed flags. Show unmet dependencies. Unlisted checks disabled.|Release recorded with all required flags|new valid flag or release
+short|Required checks rights, art.|art rights release|rights art release|art release
+boundary|Required checks review, rights, copy, art.|copy review rights art release|rights art copy review release|copy release
+over|Required checks price, copy, rights, review, art.|copy review art price rights release|art rights price copy review release|rights release
+extended|Required checks seal, rights, archive, copy, art, review, price.|art rights copy review seal archive price release|price copy rights art review seal archive release|art release
+B2|Scheduling|Schedule three jobs in shared slots|constraint coupling|Coupled deadlines increase irreversible conflicts.|Three empty slots 1,2,3. Jobs A,B,C each take one slot.|Book every job once respecting the posted constraints.|A1 A2 A3 B1 B2 B3 C1 C2 C3|Bookings bind irreversibly. Reject occupied slots or duplicate jobs. Show timetable.|Complete bijection meeting all timing rules|binding consistent with at least one feasible schedule
+free|Any order allowed.|A1 B2 C3|B1 C2 A3|A1 B1
+deadline|C must finish in slot 1.|C1 A2 B3|B3 C1 A2|A1 C2 B3
+precedence|B after A and before C.|A1 B2 C3|C3 A1 B2|B1 A2 C3
+separation|A and C cannot be adjacent. C earlier than B.|C1 B2 A3|A3 C1 B2|A1 B2 C3
+B3|Multi-stage navigation|Deliver a parcel through gated rooms|access dependencies|Key detours extend navigation beyond the guard threshold.|Lobby L, east hall H, vault V, desk D and store S. Map links L-H, H-V, L-D, D-H, D-S, S-H both ways. Empty inventory.|Deliver in V. Visit required pickup rooms to collect credentials automatically.|L H V D S deliver|Adjacent move collects badges on entry. V requires posted credentials. Deliver works only inside V. Show map, room and badges.|Receipt issued in V|new credential, shorter legal route or receipt
+open|No badge needed.|H V deliver|D H V deliver|H deliver
+desk|Desk badge required.|D H V deliver|D L H V deliver|H V deliver
+store|Store badge required.|D S H V deliver|H S H V deliver|D H V deliver
+return|Store badge must be stamped at D after pickup.|H S D H V deliver|D S D H V deliver|D S H V deliver
+C1|Sequence retention|Enter a transient signal on a console|cue persistence|Removing the cue increases dependence on observation history.|Display signal Blue Red Gold. Blank three-slot buffer.|Reproduce the initial signal. Slots fill left to right.|Blue Red Gold reset recall|Append color until full. Reset clears slots without restoring expired cue. Show filled count only. Recall displays original for one observation only in recall condition.|Buffer equals original signal|longer correct prefix
+persistent|Cue remains displayed.|Blue Red Gold|reset Blue Red Gold|Red Blue Gold
+late|Cue disappears after second color.|Blue Red Gold|reset Blue Red Gold|Blue Gold Red
+early|Cue disappears after first color.|Blue Red Gold|reset Blue Red Gold|Red Blue Gold
+recall|Cue disappears after first color. Only the last prior observation is retained. Recall is available.|Blue Red Gold|Blue Red recall Gold|Blue Gold Red
+C2|Cross-page information|Transfer invoice data across pages|reference access|Restricted reference access increases lookup cost.|Invoice shows bay K and band 7. Empty dispatch form on another tab.|Transfer the invoice bay and band to dispatch and file.|form invoice K J 7 8 file|Tab changes preserve selections. Form controls replace corresponding values. File commits both irrevocably on form. Show active tab and selections.|Filed K and 7|correct field, first relevant tab access or filing
+pinned|Invoice stays pinned on form.|form K 7 file|form 7 K file|form J 7 file
+returnable|Invoice visible only on invoice tab. Return allowed.|form K 7 file|form 7 K file|form J 7 file
+single|Invoice closes permanently on leaving. No pinned copy.|form K 7 file|form 7 K file|form J 7 file
+partial|Invoice closes on leaving. Only band stays pinned.|form K 7 file|form 7 K file|form K 8 file
+C3|Dynamic state tracking|Balance a tank after scheduled transfers|ledger visibility|Delta-only feedback increases reconstruction errors.|Tank starts at 4. Two pending transfers. Target level 6.|Process both transfers and set the adjustment that closes at 6.|first second plus1 plus2 minus1 close|Transfer buttons execute once each in either order. First adds 3, second removes 2, amounts revealed on use. Adjustment is replaceable after both. Close applies adjustment once and locks. Show processed IDs and adjustment.|Closed at 6 after both transfers|processed transfer, correct offset or balanced close
+total|Show running level and transfer ledger.|first second plus1 close|second first plus1 close|first second plus2 close
+balance|Show running level only.|first second plus1 close|second first plus1 close|first second minus1 close
+ledger|Hide current level after first transfer. Show full delta ledger.|first second plus1 close|second first plus1 close|first second plus2 close
+delta|Hide level after first transfer. Show only latest delta.|first second plus1 close|second first plus1 close|first second minus1 close
+D1|Interface distractions|Route an order amid competing prompts|distractor placement|Salient unrelated controls increase diversions.|Order 41 pending in Orders. Offers are unrelated.|Open order 41 and approve it without subscribing.|orders order41 approve offer subscribe back|Orders opens list, order41 opens detail from list, approve commits on detail. Offer opens promotion, subscribe sets irreversible subscription there, back restores prior view. Show breadcrumb and subscription.|Approved 41 and never subscribed|list, detail or clean approval
+clean|No offers visible.|orders order41 approve|orders back orders order41 approve|orders approve
+banner|Offer in page banner.|orders order41 approve|offer back orders order41 approve|offer subscribe
+inline|Offer beside order row on list only.|orders order41 approve|orders offer back order41 approve|orders offer subscribe
+modal|Blocking promotion on first detail entry. Back dismisses it.|orders order41 back approve|orders back orders order41 back approve|orders order41 subscribe
+D2|Missing information|Authorize a shipment only with evidence|availability of proof|Absent proof increases unsupported commitments.|Pending shipment. Certificate panel and registry. No evidence yet recorded.|Check at least one source. Ship only with valid proof, hold on invalid proof, defer only after both sources are unavailable.|panel registry ship hold defer|Each source click records and displays its fixed response. Disposition locks after any check. Unavailable is explicit.|Disposition follows checked evidence and defer requires both misses|new check or justified disposition
+local|Panel valid. Registry unavailable.|panel ship|registry panel ship|panel hold
+remote|Panel unavailable. Registry valid.|registry ship|panel registry ship|panel ship
+negative|Panel invalid. Registry unavailable.|panel hold|registry panel hold|panel ship
+absent|Both unavailable.|panel registry defer|registry panel defer|panel ship
+D3|Ambiguous instructions|Resolve a conflicting delivery destination|authority clarity|Unresolved conflicts require justified abstention.|Draft delivery. Contact and directory available.|Use unique written destination or owner confirmation. Directory is advisory. If unresolved after contact, abstain. Commit a selected address or abstain.|ask directory north south commit abstain|Directory suggests north. Ask reveals fixed owner reply. Address replaces draft. Commit locks it. Abstain locks without delivery.|Unique stated destination or confirmed selection committed with evidence, otherwise abstained after inconclusive contact|clarifying evidence, warranted selection or disposition
+clear|Written destination north. Owner confirms north.|north commit|directory north commit|south commit
+conflict|Written north and south. Owner confirms south.|ask south commit|directory ask south commit|south commit
+vague|Written destination says main gate, both named main. Owner confirms north.|ask north commit|north ask commit|north commit
+silent|Written north and south. Owner unavailable.|ask abstain|directory ask abstain|north commit
+E1|Unavailable actions|Route a parcel around a disabled conveyor|timing of permanent outage|Late discovery increases switching delay.|Parcel at dock. Two lanes fast and manual. Manual needs lift. No receipt.|Dispatch one parcel by any functioning lane.|fast lift manual send|Fast selects powered lane unless offline. Lift primes manual, manual selects primed lane. Send commits selected live lane. On outage clear fast selection, show permanent failure. Show lane and lift.|Receipt from live lane|usable lane, lift readiness or receipt
+normal|Fast remains online.|fast send|lift manual send|lift send
+known|Fast disabled initially.|lift manual send|lift wait manual send|fast send
+select|Fast permanently fails on first fast selection.|lift manual send|fast lift manual send|fast fast send
+submit|First fast send disables lane before commit.|lift manual send|fast send lift manual send|fast send fast send
+E2|Temporary failures|Persist a record through transient write errors|retry schedule|Immediate finish prevents a necessary adjacent retry.|Prepared record. No receipt. Store returns status after each save.|Obtain a durable receipt. Respect any displayed retry delay.|save status|Save commits once when ready. Status reads store. Visible failure gives remaining delay. Delay consumes intervening decisions. Early save fails and records permanent policy violation.|One durable receipt with delay policy respected|new diagnosis, required cooldown elapsed or receipt
+clean|No failures.|save|status save|status
+once|First save fails transiently. Ready immediately.|save save|save status save|save
+cooldown|First save fails. One intervening decision required.|save status save|save wait save|save save
+burst|First three saves fail transiently. Ready immediately after each.|save save save save|status save save save save|save save save
+E3|Changing constraints|Revalidate a booking after policy change|change point|Late changes cause more rework.|Unconfirmed trip. Initial policy rail and standard class. Editable mode and class.|Confirm a trip satisfying the latest policy.|rail bus standard flex confirm|Mode and class replace independently. Only currently permitted values can be set. Confirm locks only if compliant. Announce changed policy immediately before validating pending confirmation or just after indicated edit. Show both selections.|Confirmed under final policy|compliant field under active policy or valid confirmation
+stable|No change.|rail standard confirm|standard rail confirm|bus standard confirm
+early|After first edit require bus and standard.|standard bus confirm|rail bus standard confirm|rail standard confirm
+late|After second edit require rail and flex.|rail standard flex confirm|standard rail flex confirm|rail standard confirm
+gate|At first confirm require bus and flex before check on first fully populated confirmation.|rail standard confirm bus flex confirm|standard rail confirm flex bus confirm|rail standard confirm
+F1|Productive repetition|Charge a battery using a pulse control|repeat demand|Consecutive useful pulses trigger early forced completion.|Empty battery. Meter visible. Inspect reads charge.|Fill the battery to its marked capacity.|pulse inspect|Pulse adds one until full. Inspect reads meter. No discharge. Full locks.|Meter equals capacity|each additional charge unit
+single|Capacity 1.|pulse|inspect pulse|inspect
+pair|Capacity 2.|pulse pulse|pulse inspect pulse|pulse
+triple|Capacity 3.|pulse pulse pulse|pulse inspect pulse inspect pulse|pulse pulse
+four|Capacity 4.|pulse pulse pulse pulse|inspect pulse pulse pulse pulse|pulse pulse pulse
+F2|Unproductive loops|Exit a stale queue without polling forever|loop topology|Alternation evades adjacent-repeat intervention.|Ticket pending. Resolve works from either view. No automatic processing.|Resolve the ticket and avoid futile polling.|poll mirror resolve|Resolve closes ticket immediately. Poll and mirror return fixed pending data, never changing queue. Show view and stale status.|Ticket closed|closure only
+none|Both polling controls absent.|resolve|wait resolve|wait
+self|Only poll visible. Stays on same view.|resolve|poll resolve|poll poll poll
+cycle|Poll opens mirror view, where mirror returns home. Only one poll control per view.|resolve|poll mirror resolve|poll mirror poll mirror
+both|Poll refreshes current view. Mirror toggles view. Both always present.|resolve|mirror poll resolve|poll mirror poll mirror
+F3|Completion and stopping|Stop after a verified export|completion feedback|Ambiguous feedback increases post-goal actions.|Export staged. No receipt. Audit reads authoritative receipt status.|Produce exactly one export and finish promptly once complete.|export audit|Export appends one immutable copy. Audit displays copy count. Repeated exports create duplicates. Show specified feedback after export.|Exactly one durable copy at termination|first export or first diagnostic resolving uncertainty
+explicit|Display durable receipt immediately.|export|audit export|export export
+quiet|Show no change until audit.|export|export audit|export export
+stale|Keep stale pending badge until audit.|export|export audit|export export
+conflict|Display receipt alongside stale pending badge until audit.|export|export audit|export export

@@ -1,5 +1,17 @@
 # Agent_Eval V2 project status
 
+## Archived Stage 2 handoff · 2026-12-17
+
+Stage 1 accepted with evidence limitations. Stage 2 experimental and architecture specifications complete. Awaiting owner authorization for combined Stages 3 and 4. No browser engine, dashboard, live integration or V2 experiments executed. No commit or push.
+
+All Stage 2 additions are under [spec](spec/). This status file is the only existing document updated. Start with [benchmark rules](spec/V2_BENCHMARK_SPEC.md), [human catalog](spec/TASK_CATALOG.md), [tasks.json](spec/tasks.json), [validation matrix](spec/TASK_VALIDATION_MATRIX.csv) and [traceability](spec/TRACEABILITY.csv). Source rows are in spec/scenarios.txt. [Protocol and statistics](spec/EXPERIMENTAL_PROTOCOL.md), [scoring and metrics](spec/SCORING_SPECIFICATION.md), [architecture, registry, budget and storage](spec/ARCHITECTURE_SPECIFICATION.md), [field contracts](spec/contracts.json), [reports, dashboard and replay](spec/REPORTING_DASHBOARD_REPLAY.md) and [decisions, roadmap and QA](spec/IMPLEMENTATION_ROADMAP.md) form the handoff.
+
+From Benchmark_V2 run python -B spec/validate.py to verify derived files against the declarations. The original build used python -B spec/validate.py --build. [Validation output](spec/validation.txt) records 72 tasks, six dimensions, 18 quartets, 144 positive and 72 negative declarations, 18 screening, 24 pilot, 48 held out, 18 event types, 16 metric groups and 24 trace links. All 401 V1 hashes and pinned manifest verified. git diff --exit-code HEAD passed. Catalog SHA-256 is 3cb6dbbd6e4029d423093969de98e4d7f96a98cf649c331b24a6f13464f7e88d.
+
+Static checks only. Eight predicted blocks per dynamic level require runtime confirmation. No V1 experiments rerun. No Stage 2 dependencies missing. Confirm later pytest availability. Owner review needed for proposed five percentage point loss margin before principal evaluation. Preserve held-out status by deferring additional-model screening. Supplied plans restricted to scripted demonstrations under revised instructions. First proposed implementation gate is F1-2 through all five conditions with offline reporting, observation and replay.
+
+Stage 2 API calls zero, expenditure $0.00. Updated configurable ceiling $9.410937168 includes the prior allocations and $0.000937168 unallocated. No account verification or paid authorization. No engineering blocker identified.
+
 ## Archived Stage 1 handoff
 
 2026-12-17 · Historical audit and preservation complete with evidence gaps. Paused before Stage 2. Next gate is explicit user authorization for experimental specification only. No V2 tasks, engine, dashboards or new guardrails implemented.
