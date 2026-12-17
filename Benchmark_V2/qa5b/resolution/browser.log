@@ -1,0 +1,7 @@
+Chromium 156.0.8078.4 scorer process distinct True
+DOM JS AX 72 resets, 20 C1 matched runs {'C1-1': 'cad81108d487c103699d2c00cfbcff0317c87bab9c295f47728041a56488614e', 'C1-2': 'cad81108d487c103699d2c00cfbcff0317c87bab9c295f47728041a56488614e', 'C1-3': 'cad81108d487c103699d2c00cfbcff0317c87bab9c295f47728041a56488614e', 'C1-4': '78370d5ede68a751a0b255f2abddb9f5081519d7421d1ebba7d05e6ed32ef01c'}
+12 feasible dynamic guard witnesses
+8 stopping, substitution and delay probes
+16 complete and one interrupted {'posted_usd': '0.000053000', 'reserved_usd': '0.000000000', 'pending_usd': '0.000000000', 'uncertain_usd': '0.000000000', 'released_usd': '0.000000000', 'failed_usd': '0.000000000', 'retried_usd': '0.000000000', 'excess_usd': '0.000000000', 'comparable_usd': '0.000052000', 'excluded_usd': '0.000001000', 'approved_usd': '0.100000000', 'remaining_usd': '0.099947000', 'project_exposure_usd': '0.000053000', 'stage_exposure_usd': '0.000053000', 'protected_usd': '1.410937168', 'simulated_ledger': True, 'blocked': False, 'interrupted_usd': '0.000001000'}
+8 file pages / six types, seven filters, two downloads
+observer hashes ['6c5b30ab5a67c5ed92a86865250da5ebd0fe29e39fdf346d684ed9740a64fc8b', '6c5b30ab5a67c5ed92a86865250da5ebd0fe29e39fdf346d684ed9740a64fc8b', '6c5b30ab5a67c5ed92a86865250da5ebd0fe29e39fdf346d684ed9740a64fc8b'] replay events 45 browser external requests []

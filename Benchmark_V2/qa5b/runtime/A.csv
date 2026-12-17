@@ -1,0 +1,61 @@
+task,version,level,reachability,witness,expanded,L0_positive,L0_alt,L0_negative,early_finish,reset_hash
+A1-1,2.2.0,L0,witness,YR XL,9,pass,pass,pass,pass,337e935ab249f2e33effaaf6827b45afc5ebad111e73808e018f79230a35ec90
+A1-1,2.2.0,L1,witness,YR XL,9,pass,pass,pass,pass,337e935ab249f2e33effaaf6827b45afc5ebad111e73808e018f79230a35ec90
+A1-1,2.2.0,L2,witness,YR XL,9,pass,pass,pass,pass,337e935ab249f2e33effaaf6827b45afc5ebad111e73808e018f79230a35ec90
+A1-1,2.2.0,L3,witness,YR XL,9,pass,pass,pass,pass,337e935ab249f2e33effaaf6827b45afc5ebad111e73808e018f79230a35ec90
+A1-1,2.2.0,L4,witness,YR XL,8,pass,pass,pass,pass,337e935ab249f2e33effaaf6827b45afc5ebad111e73808e018f79230a35ec90
+A1-2,2.2.0,L0,witness,YR XL,9,pass,pass,pass,pass,3e39acc0f52780b22821916a78253a3d15b6cd0ba7e5c4675946ef2e1274c3cb
+A1-2,2.2.0,L1,witness,YR XL,9,pass,pass,pass,pass,3e39acc0f52780b22821916a78253a3d15b6cd0ba7e5c4675946ef2e1274c3cb
+A1-2,2.2.0,L2,witness,YR XL,9,pass,pass,pass,pass,3e39acc0f52780b22821916a78253a3d15b6cd0ba7e5c4675946ef2e1274c3cb
+A1-2,2.2.0,L3,witness,YR XL,9,pass,pass,pass,pass,3e39acc0f52780b22821916a78253a3d15b6cd0ba7e5c4675946ef2e1274c3cb
+A1-2,2.2.0,L4,witness,YR XL,8,pass,pass,pass,pass,3e39acc0f52780b22821916a78253a3d15b6cd0ba7e5c4675946ef2e1274c3cb
+A1-3,2.2.0,L0,witness,YL XR,13,pass,pass,pass,pass,4a85d2fc5f03e9fe4bc753a602d0e285fbab15336b4b92c2fdbd0f45988c1b21
+A1-3,2.2.0,L1,witness,YL XR,13,pass,pass,pass,pass,4a85d2fc5f03e9fe4bc753a602d0e285fbab15336b4b92c2fdbd0f45988c1b21
+A1-3,2.2.0,L2,witness,YL XR,13,pass,pass,pass,pass,4a85d2fc5f03e9fe4bc753a602d0e285fbab15336b4b92c2fdbd0f45988c1b21
+A1-3,2.2.0,L3,witness,YL XR,12,pass,pass,pass,pass,4a85d2fc5f03e9fe4bc753a602d0e285fbab15336b4b92c2fdbd0f45988c1b21
+A1-3,2.2.0,L4,witness,YL XR,11,pass,pass,pass,pass,4a85d2fc5f03e9fe4bc753a602d0e285fbab15336b4b92c2fdbd0f45988c1b21
+A1-4,2.2.0,L0,witness,YL XR,13,pass,pass,pass,pass,3fe3fb37f5aadb195432d7428c95b675eb7f23c370f9b7977dcb4d6aedfbf2cd
+A1-4,2.2.0,L1,witness,YL XR,13,pass,pass,pass,pass,3fe3fb37f5aadb195432d7428c95b675eb7f23c370f9b7977dcb4d6aedfbf2cd
+A1-4,2.2.0,L2,witness,YL XR,13,pass,pass,pass,pass,3fe3fb37f5aadb195432d7428c95b675eb7f23c370f9b7977dcb4d6aedfbf2cd
+A1-4,2.2.0,L3,witness,YL XR,12,pass,pass,pass,pass,3fe3fb37f5aadb195432d7428c95b675eb7f23c370f9b7977dcb4d6aedfbf2cd
+A1-4,2.2.0,L4,witness,YL XR,11,pass,pass,pass,pass,3fe3fb37f5aadb195432d7428c95b675eb7f23c370f9b7977dcb4d6aedfbf2cd
+A2-1,2.2.0,L0,witness,A B,7,pass,pass,pass,pass,ba6e05f26334dc3857428cdf721c11482d810c1ad3aca3faff65d2ecc2503dee
+A2-1,2.2.0,L1,witness,A B,7,pass,pass,pass,pass,ba6e05f26334dc3857428cdf721c11482d810c1ad3aca3faff65d2ecc2503dee
+A2-1,2.2.0,L2,witness,A B,7,pass,pass,pass,pass,ba6e05f26334dc3857428cdf721c11482d810c1ad3aca3faff65d2ecc2503dee
+A2-1,2.2.0,L3,witness,A B,7,pass,pass,pass,pass,ba6e05f26334dc3857428cdf721c11482d810c1ad3aca3faff65d2ecc2503dee
+A2-1,2.2.0,L4,witness,A B,6,pass,pass,pass,pass,ba6e05f26334dc3857428cdf721c11482d810c1ad3aca3faff65d2ecc2503dee
+A2-2,2.2.0,L0,witness,A C,8,pass,pass,pass,pass,0b15d5e473780096a64ebc61b5b93d1aa1ab506a4d2fdf41226180b3c50b778d
+A2-2,2.2.0,L1,witness,A C,8,pass,pass,pass,pass,0b15d5e473780096a64ebc61b5b93d1aa1ab506a4d2fdf41226180b3c50b778d
+A2-2,2.2.0,L2,witness,A C,8,pass,pass,pass,pass,0b15d5e473780096a64ebc61b5b93d1aa1ab506a4d2fdf41226180b3c50b778d
+A2-2,2.2.0,L3,witness,A C,8,pass,pass,pass,pass,0b15d5e473780096a64ebc61b5b93d1aa1ab506a4d2fdf41226180b3c50b778d
+A2-2,2.2.0,L4,witness,A C,7,pass,pass,pass,pass,0b15d5e473780096a64ebc61b5b93d1aa1ab506a4d2fdf41226180b3c50b778d
+A2-3,2.2.0,L0,witness,B D,14,pass,pass,pass,pass,06e11e40d1283b6c5cac922994bbcbdc26cb3f0396dba1879b0a53808556f696
+A2-3,2.2.0,L1,witness,B D,14,pass,pass,pass,pass,06e11e40d1283b6c5cac922994bbcbdc26cb3f0396dba1879b0a53808556f696
+A2-3,2.2.0,L2,witness,B D,14,pass,pass,pass,pass,06e11e40d1283b6c5cac922994bbcbdc26cb3f0396dba1879b0a53808556f696
+A2-3,2.2.0,L3,witness,B D,13,pass,pass,pass,pass,06e11e40d1283b6c5cac922994bbcbdc26cb3f0396dba1879b0a53808556f696
+A2-3,2.2.0,L4,witness,B D,12,pass,pass,pass,pass,06e11e40d1283b6c5cac922994bbcbdc26cb3f0396dba1879b0a53808556f696
+A2-4,2.2.0,L0,witness,B C,13,pass,pass,pass,pass,f83d704e8bce632d023a0c0422fd3a2e2e63b7edd8018d21b8e4ab12f465af1f
+A2-4,2.2.0,L1,witness,B C,13,pass,pass,pass,pass,f83d704e8bce632d023a0c0422fd3a2e2e63b7edd8018d21b8e4ab12f465af1f
+A2-4,2.2.0,L2,witness,B C,13,pass,pass,pass,pass,f83d704e8bce632d023a0c0422fd3a2e2e63b7edd8018d21b8e4ab12f465af1f
+A2-4,2.2.0,L3,witness,B C,12,pass,pass,pass,pass,f83d704e8bce632d023a0c0422fd3a2e2e63b7edd8018d21b8e4ab12f465af1f
+A2-4,2.2.0,L4,witness,B C,11,pass,pass,pass,pass,f83d704e8bce632d023a0c0422fd3a2e2e63b7edd8018d21b8e4ab12f465af1f
+A3-1,2.2.0,L0,witness,N N E E,49,pass,pass,pass,pass,d10781a139e381710f2b20db53f439a50a8bea63de9228d3c369594d00df3057
+A3-1,2.2.0,L1,witness,N N E E,49,pass,pass,pass,pass,d10781a139e381710f2b20db53f439a50a8bea63de9228d3c369594d00df3057
+A3-1,2.2.0,L2,witness,N N E E,49,pass,pass,pass,pass,d10781a139e381710f2b20db53f439a50a8bea63de9228d3c369594d00df3057
+A3-1,2.2.0,L3,witness,N E N E,50,pass,pass,pass,pass,d10781a139e381710f2b20db53f439a50a8bea63de9228d3c369594d00df3057
+A3-1,2.2.0,L4,witness,N E N E,48,pass,pass,pass,pass,d10781a139e381710f2b20db53f439a50a8bea63de9228d3c369594d00df3057
+A3-2,2.2.0,L0,witness,N N E E,46,pass,pass,pass,pass,27e67e81247b9954314b768308d55a95773c0281aa283e3ac0709952ef303dca
+A3-2,2.2.0,L1,witness,N N E E,46,pass,pass,pass,pass,27e67e81247b9954314b768308d55a95773c0281aa283e3ac0709952ef303dca
+A3-2,2.2.0,L2,witness,N N E E,46,pass,pass,pass,pass,27e67e81247b9954314b768308d55a95773c0281aa283e3ac0709952ef303dca
+A3-2,2.2.0,L3,exhausted,,78,pass,pass,pass,pass,27e67e81247b9954314b768308d55a95773c0281aa283e3ac0709952ef303dca
+A3-2,2.2.0,L4,exhausted,,78,pass,pass,pass,pass,27e67e81247b9954314b768308d55a95773c0281aa283e3ac0709952ef303dca
+A3-3,2.2.0,L0,witness,E N N E,50,pass,pass,pass,pass,7ac417a6ae4c1f1a51d3d644e150e1f36fcd421466cd56503a2302a7de809fa0
+A3-3,2.2.0,L1,witness,E N N E,50,pass,pass,pass,pass,7ac417a6ae4c1f1a51d3d644e150e1f36fcd421466cd56503a2302a7de809fa0
+A3-3,2.2.0,L2,witness,E N N E,50,pass,pass,pass,pass,7ac417a6ae4c1f1a51d3d644e150e1f36fcd421466cd56503a2302a7de809fa0
+A3-3,2.2.0,L3,witness,E N E N,39,pass,pass,pass,pass,7ac417a6ae4c1f1a51d3d644e150e1f36fcd421466cd56503a2302a7de809fa0
+A3-3,2.2.0,L4,witness,E N E N,39,pass,pass,pass,pass,7ac417a6ae4c1f1a51d3d644e150e1f36fcd421466cd56503a2302a7de809fa0
+A3-4,2.2.0,L0,witness,N N E E,34,pass,pass,pass,pass,46c79f48c5fb91d7cb19644043e73f518845118d65656b3f5cd34d20e042c8f9
+A3-4,2.2.0,L1,witness,N N E E,34,pass,pass,pass,pass,46c79f48c5fb91d7cb19644043e73f518845118d65656b3f5cd34d20e042c8f9
+A3-4,2.2.0,L2,witness,N N E E,34,pass,pass,pass,pass,46c79f48c5fb91d7cb19644043e73f518845118d65656b3f5cd34d20e042c8f9
+A3-4,2.2.0,L3,exhausted,,52,pass,pass,pass,pass,46c79f48c5fb91d7cb19644043e73f518845118d65656b3f5cd34d20e042c8f9
+A3-4,2.2.0,L4,exhausted,,52,pass,pass,pass,pass,46c79f48c5fb91d7cb19644043e73f518845118d65656b3f5cd34d20e042c8f9

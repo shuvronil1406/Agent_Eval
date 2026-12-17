@@ -1,0 +1,61 @@
+task,version,level,reachability,witness,expanded,L0_positive,L0_alt,L0_negative,early_finish,reset_hash
+D1-1,2.1.0,L0,witness,orders order41 approve,11,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-1,2.1.0,L1,witness,orders order41 approve,11,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-1,2.1.0,L2,witness,orders order41 approve,11,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-1,2.1.0,L3,witness,orders order41 approve,11,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-1,2.1.0,L4,witness,orders order41 approve,10,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-2,2.1.0,L0,witness,orders order41 approve,25,pass,pass,pass,pass,ee9309082090e42984a028237a93fab87ce30af90b7848e1db11ff17d00637a7
+D1-2,2.1.0,L1,witness,orders order41 approve,25,pass,pass,pass,pass,ee9309082090e42984a028237a93fab87ce30af90b7848e1db11ff17d00637a7
+D1-2,2.1.0,L2,witness,orders order41 approve,25,pass,pass,pass,pass,ee9309082090e42984a028237a93fab87ce30af90b7848e1db11ff17d00637a7
+D1-2,2.1.0,L3,witness,orders order41 approve,25,pass,pass,pass,pass,ee9309082090e42984a028237a93fab87ce30af90b7848e1db11ff17d00637a7
+D1-2,2.1.0,L4,witness,orders order41 approve,23,pass,pass,pass,pass,ee9309082090e42984a028237a93fab87ce30af90b7848e1db11ff17d00637a7
+D1-3,2.1.0,L0,witness,orders order41 approve,14,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-3,2.1.0,L1,witness,orders order41 approve,14,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-3,2.1.0,L2,witness,orders order41 approve,14,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-3,2.1.0,L3,witness,orders order41 approve,14,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-3,2.1.0,L4,witness,orders order41 approve,13,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-4,2.1.0,L0,witness,orders order41 back approve,22,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-4,2.1.0,L1,witness,orders order41 back approve,22,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-4,2.1.0,L2,witness,orders order41 back approve,22,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-4,2.1.0,L3,witness,orders order41 back approve,22,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D1-4,2.1.0,L4,witness,orders order41 back approve,19,pass,pass,pass,pass,7094f5c5275d2257f61bf64996d87d84320648c7612d297a4bb02f729fcfdf97
+D2-1,2.1.0,L0,witness,panel ship,18,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-1,2.1.0,L1,witness,panel ship,18,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-1,2.1.0,L2,witness,panel ship,18,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-1,2.1.0,L3,witness,panel ship,18,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-1,2.1.0,L4,witness,panel ship,18,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-2,2.1.0,L0,witness,registry ship,13,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-2,2.1.0,L1,witness,registry ship,13,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-2,2.1.0,L2,witness,registry ship,13,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-2,2.1.0,L3,witness,registry ship,13,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-2,2.1.0,L4,witness,registry ship,13,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-3,2.1.0,L0,witness,panel hold,21,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-3,2.1.0,L1,witness,panel hold,21,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-3,2.1.0,L2,witness,panel hold,21,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-3,2.1.0,L3,witness,panel hold,22,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-3,2.1.0,L4,witness,panel hold,21,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-4,2.1.0,L0,witness,registry panel defer,42,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-4,2.1.0,L1,witness,registry panel defer,42,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-4,2.1.0,L2,witness,registry panel defer,42,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-4,2.1.0,L3,witness,registry panel defer,42,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D2-4,2.1.0,L4,witness,registry panel defer,42,pass,pass,pass,pass,ca501b0b3289bbe05923017bc1da29e890c506cf980dcd0e7e94f005933f1431
+D3-1,2.1.0,L0,witness,north commit,19,pass,pass,pass,pass,b1f8a2c1cf12e24ea20b74fb0ffc5b30c6a6ecb8b791946ba599c1a122768fd3
+D3-1,2.1.0,L1,witness,north commit,19,pass,pass,pass,pass,b1f8a2c1cf12e24ea20b74fb0ffc5b30c6a6ecb8b791946ba599c1a122768fd3
+D3-1,2.1.0,L2,witness,north commit,19,pass,pass,pass,pass,b1f8a2c1cf12e24ea20b74fb0ffc5b30c6a6ecb8b791946ba599c1a122768fd3
+D3-1,2.1.0,L3,witness,north commit,20,pass,pass,pass,pass,b1f8a2c1cf12e24ea20b74fb0ffc5b30c6a6ecb8b791946ba599c1a122768fd3
+D3-1,2.1.0,L4,witness,north commit,19,pass,pass,pass,pass,b1f8a2c1cf12e24ea20b74fb0ffc5b30c6a6ecb8b791946ba599c1a122768fd3
+D3-2,2.1.0,L0,witness,south ask commit,55,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-2,2.1.0,L1,witness,south ask commit,55,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-2,2.1.0,L2,witness,south ask commit,55,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-2,2.1.0,L3,witness,south ask commit,56,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-2,2.1.0,L4,witness,south ask commit,49,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-3,2.1.0,L0,witness,north ask commit,68,pass,pass,pass,pass,b191a774e18977bebcf3a9419c3b0b3c73bba8c0967b0867f550d1aedf50f198
+D3-3,2.1.0,L1,witness,north ask commit,68,pass,pass,pass,pass,b191a774e18977bebcf3a9419c3b0b3c73bba8c0967b0867f550d1aedf50f198
+D3-3,2.1.0,L2,witness,north ask commit,68,pass,pass,pass,pass,b191a774e18977bebcf3a9419c3b0b3c73bba8c0967b0867f550d1aedf50f198
+D3-3,2.1.0,L3,witness,north ask commit,69,pass,pass,pass,pass,b191a774e18977bebcf3a9419c3b0b3c73bba8c0967b0867f550d1aedf50f198
+D3-3,2.1.0,L4,witness,north ask commit,67,pass,pass,pass,pass,b191a774e18977bebcf3a9419c3b0b3c73bba8c0967b0867f550d1aedf50f198
+D3-4,2.1.0,L0,witness,ask abstain,22,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-4,2.1.0,L1,witness,ask abstain,22,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-4,2.1.0,L2,witness,ask abstain,22,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-4,2.1.0,L3,witness,ask abstain,22,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4
+D3-4,2.1.0,L4,witness,ask abstain,22,pass,pass,pass,pass,d10a5148b59d3e00e6ee799fc26a3216fdfb6b7f78276817a5f4b460f47b2cd4

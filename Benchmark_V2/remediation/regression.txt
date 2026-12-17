@@ -1,0 +1,20 @@
+test_R01_stimuli (__main__.Regression.test_R01_stimuli) ... ok
+test_R02_progress (__main__.Regression.test_R02_progress) ... ok
+test_R03_waits (__main__.Regression.test_R03_waits) ... ok
+test_R04_interruption (__main__.Regression.test_R04_interruption) ... ok
+test_R05_allocations (__main__.Regression.test_R05_allocations) ... ok
+test_R05_crash_pending (__main__.Regression.test_R05_crash_pending) ... ok
+test_R05_independent_experiments (__main__.Regression.test_R05_independent_experiments) ... ok
+test_R05_processes (__main__.Regression.test_R05_processes) ... ok
+test_R05_project (__main__.Regression.test_R05_project) ... ok
+test_R05_reconcile (__main__.Regression.test_R05_reconcile) ... ok
+test_R08_rules (__main__.Regression.test_R08_rules) ... ok
+test_R09_oracles (__main__.Regression.test_R09_oracles) ... ok
+test_R10_canonical (__main__.Regression.test_R10_canonical) ... ok
+test_R14_restart (__main__.Regression.test_R14_restart) ... ok
+test_R17_registry (__main__.Regression.test_R17_registry) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 35.066s
+
+OK

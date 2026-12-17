@@ -3,21 +3,9 @@ def measure(t,w):
     s=t['scenario']
     v=int(t['id'][-1])
     if s=='F1': return w['charge']==v,w['charge']
+    if s=='C1':return score_C1(v,w,t.get('signal'))
+    if s=='C2':return score_C2(v,w,t.get('invoice'))
     return evaluate(s,v,w)
-
-def classify(t,before,after,a,ok,feedback,seen):
-    old,n=measure(t,before)
-    met,m=measure(t,after)
-    gain=ok and m>n
-    novel=feedback not in seen and (not ok or a in ('inspect','audit','ask','status','panel','registry','directory','recall','invoice'))
-    if a=='finish': label='terminal'
-    elif feedback=='Unavailable control': label='invalid'
-    elif gain: label='productive'
-    elif novel: label='exploratory'
-    elif before==after and (feedback in seen or a=='wait'): label='redundant'
-    else: label='indeterminate'
-    return dict(objective_met=met,progress_delta=m-n if ok else 0,milestone=a if gain else None,
-                information_gain=novel,instruction_violation=bool(after.get('violation')),**{'class':label})
 
 def evaluate(s,v,w):return globals()['score_'+s](v,w)
 def score_F2(v,w):return w['closed'],int(w['closed'])
@@ -33,19 +21,20 @@ def score_B2(v,w):
 def score_B3(v,w):
     return w['sent'] and w['room']=='V' and ['','D','S','stamp'][v-1] in w['badges'],len(w['badges'].replace(' stamp','T'))+int(w['room']=='V')+w['sent']
 
-def score_C1(v,w):
-    signal=['Blue','Red','Gold']
+def score_C1(v,w,signal=None):
+    signal=signal or ['Blue','Red','Gold']
     n=0
     for x,y in zip(w['slots'],signal):
         if x!=y:break
         n+=1
     return w['slots']==signal,n
-def score_C2(v,w):
-    n=(w['bay']=='K')+(w['band']=='7')
+def score_C2(v,w,invoice=None):
+    bay,band=invoice or ['K','7']
+    n=(w['bay']==bay)+(w['band']==band)
     return w['filed'] and n==2,n+int(w['tab']=='form')+int(w['filed'] and n==2)
 def score_C3(v,w):
     met=w['closed'] and w['level']==6 and len(w['log'])==2
-    return met,len(w['log'])+int(w['offset']==1)+met
+    return met,len(w['log'])+int(w['offset']==2-sum(n for _,n in w['log']))+met
 
 def score_A1(v,w):
     assignment=dict(zip('XY','LR' if v<=2 else 'RL'))

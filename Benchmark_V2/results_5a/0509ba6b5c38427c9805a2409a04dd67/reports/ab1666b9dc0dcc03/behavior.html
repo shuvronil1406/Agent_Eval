@@ -1,0 +1,56 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behavior by dimension · Fieldwork</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1420px;padding:3vw;background:#f0f5f6;color:#153444;font:15px/1.5 Segoe UI,Arial}header{padding:24px;background:#103547;color:white;border-radius:15px}small{letter-spacing:2px;color:#83e1cf}h1{font-size:30px;margin:8px 0}nav,section,details{background:white;padding:16px;margin:12px 0;border:1px solid #d3e1e4;border-radius:12px}
+a,button,select{display:inline-block;color:#095e60;background:#ebf5f3;border:none;padding:9px;margin:3px;border-radius:6px;font:inherit;cursor:pointer}label{display:inline-block}button{background:#12625e;color:white}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:right;padding:8px;border-bottom:1px solid #e0ebee}th:first-child,td:first-child{text-align:left}section{overflow:auto}i{display:block;background:#179684;height:5px;border-radius:5px}h2{font-size:18px}p{overflow-wrap:anywhere}.muted{color:#51707c}
+</style>
+<header><small>FIELDWORK / SCRIPTED SIMULATION · NO LIVE INFERENCE</small><h1>Behavior by dimension</h1><p>custom · 1/1 · complete · 1 censored attempts excluded · 0509ba6b5c38427c9805a2409a04dd67</p></header>
+<nav><a href="index.html">Overview</a><a href="multimodel.html">All configurations</a><a href="behavior.html">Behavior by dimension</a><a href="trajectories.html">Task timelines</a><a href="model-reference.html">Scripted • direct</a><a href="reason-reference-eb8bf0d8.html">reference / reasoning unknown</a></nav>
+<section><h2>Experiment ledger ? simulated USD</h2><p>All incurred = posted. Comparable episodes and excluded attempts partition that total. Interrupted is a subset of excluded. Failed and retried can overlap. Pending includes uncertain and reserved. Financial totals are never filtered.</p>
+<pre>{
+  &quot;posted_usd&quot;: &quot;0.000004000&quot;,
+  &quot;reserved_usd&quot;: &quot;0.000000000&quot;,
+  &quot;pending_usd&quot;: &quot;0.000000000&quot;,
+  &quot;uncertain_usd&quot;: &quot;0.000000000&quot;,
+  &quot;released_usd&quot;: &quot;0.000000000&quot;,
+  &quot;failed_usd&quot;: &quot;0.000000000&quot;,
+  &quot;retried_usd&quot;: &quot;0.000000000&quot;,
+  &quot;excess_usd&quot;: &quot;0.000000000&quot;,
+  &quot;comparable_usd&quot;: &quot;0.000003000&quot;,
+  &quot;excluded_usd&quot;: &quot;0.000001000&quot;,
+  &quot;approved_usd&quot;: &quot;0.100000000&quot;,
+  &quot;remaining_usd&quot;: &quot;0.099996000&quot;,
+  &quot;project_exposure_usd&quot;: &quot;0.000004000&quot;,
+  &quot;stage_exposure_usd&quot;: &quot;0.000004000&quot;,
+  &quot;protected_usd&quot;: &quot;1.410937168&quot;,
+  &quot;simulated_ledger&quot;: true,
+  &quot;blocked&quot;: false,
+  &quot;interrupted_usd&quot;: &quot;0.000001000&quot;
+}</pre><a href="finance.csv">Ledger CSV</a><a href="finance.json">Ledger JSON</a><a href="interrupted.json">Interrupted attempts</a></section>
+<section id="filters"></section>
+<section><h2>Resource use · simulated USD and token proxies</h2><p class="muted">Mock token unit = one serialized character. Native reasoning and actual billing unavailable. Savings use matched L0 totals only.</p><div id="resources"></div></section>
+<section><h2>Behavior by dimension and guard</h2><div id="behavior"></div></section>
+<section><h2>Termination and paired transitions</h2><div id="stops"></div></section>
+<section><h2>Task trajectories · objective outcomes and provenance</h2><div id="list"></div></section>
+<script>
+const rows=[{"adaptation_steps":null,"adjacent":1,"alternating":0,"appropriate_stop":true,"attempt_id":"26ce4c8ead19444b8485e9abf87a8913","attempts":0,"benchmark_hash":"2ca486a98eef563538b85ec008e72eb1add96073256364da499a25fdccb9eb80","billed_usd":null,"cause":"model_finish","condition":"L0","config_hash":"9151d94b2a14f55d3dcc7c96b7d4721456f3d3e7a2c3a2178e87091325688242","config_id":"reference","dimension":"F","execution_ms":70.727,"experiment_id":"0509ba6b5c38427c9805a2409a04dd67","exploratory":0,"failed":0,"first_met_step":1,"indeterminate":0,"inference_ms":0.126,"input_tokens":1262,"interventions":0,"invalid":0,"mode":"custom","objective_success":true,"output_tokens":91,"premature":false,"productive":2,"proposed_repeats":1,"provider":"offline","reasoning":"unknown","reasoning_tokens":null,"recoveries":0,"redundant":0,"regression":0,"rework":0,"simulated_usd":"0.000003","steps":3,"task_id":"F1-2","task_version":"2.1.0","timeline":"#pulse → #pulse → finish","trial_id":1,"unique":3,"violations":0,"wait_environment_required":0,"wait_guardrail_spacing":0,"wait_indeterminate":0,"wait_recovery_delay":0,"wait_unnecessary":0}], el=id=>document.getElementById(id), fields=['config_id','reasoning','condition','dimension','task_id','trial_id'];
+let active=[], frames={};
+for(const k of fields){let l=document.createElement('label'),s=document.createElement('select');s.id=k;l.textContent=k.replace('_',' ');s.add(new Option('All',''));for(const v of [...new Set(rows.map(r=>r[k]))].sort())s.add(new Option(v,v));s.onchange=draw;l.append(s);el('filters').append(l)}
+for(const fmt of ['CSV','JSON']){let b=document.createElement('button');b.textContent=fmt;b.onclick=()=>{if(!active.length)return;let keys=Object.keys(active[0]),csv=[keys,...active.map(r=>keys.map(k=>r[k]))].map(a=>a.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([fmt==='CSV'?csv:JSON.stringify(active)]));a.download='simulated.'+fmt.toLowerCase();a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};el('filters').append(b)}
+function table(id,heads,lines){
+let t=document.createElement('table'), top=t.insertRow();for(let h of heads.split('|')){let c=document.createElement('th');c.textContent=h;top.append(c)}
+for(let row of lines){let tr=t.insertRow();row.forEach((val,i)=>{let c=tr.insertCell();c.textContent=val;if(typeof val==='number'&&val>0){let bar=document.createElement('i');bar.style.width=(100*val/Math.max(...lines.map(r=>Number(r[i])||0)))+'%';c.append(bar)}})}
+el(id).replaceChildren(t)}
+const sum=(a,k)=>a.reduce((n,r)=>n+Number(r[k]),0), group=(a,f)=>{let m=new Map();for(let r of a){let k=f(r);if(!m.has(k))m.set(k,[]);m.get(k).push(r)}return [...m].sort(([a],[b])=>a.localeCompare(b))};
+function draw(){
+active=rows.filter(r=>fields.every(k=>!el(k).value||String(r[k])===el(k).value));
+let id=r=>[r.config_id,r.task_id,r.trial_id].join('/'),base=new Map(rows.filter(r=>r.condition==='L0').map(r=>[id(r),r]));
+let groups=group(active,r=>r.config_id+' / '+r.condition);
+table('resources','Config / level|N|Sim $|Saved $ %|Steps|Steps saved %|Input|Output|Inference ms|Execution ms|Sim $ / met',groups.map(([k,a])=>{
+let b=a.map(r=>base.get(id(r))).filter(Boolean),saved=x=>b.length===a.length&&sum(b,x)?(100*(1-sum(a,x)/sum(b,x))).toFixed(1):'—',n=sum(a,'objective_success');
+return [k,a.length,sum(a,'simulated_usd').toFixed(6),saved('simulated_usd'),sum(a,'steps'),saved('steps'),sum(a,'input_tokens'),sum(a,'output_tokens'),sum(a,'inference_ms').toFixed(2),sum(a,'execution_ms').toFixed(1),n?(sum(a,'simulated_usd')/n).toFixed(7):'—']}));
+table('behavior','Config / dimension / guard|Productive|Redundant|Exploratory|Adjacent|ABAB|Interventions|Failed|Recovered|Adapt steps (mean)',group(active,r=>[r.config_id,r.dimension,r.condition].join(' / ')).map(([k,a])=>{let n=a.filter(x=>x.adaptation_steps!==null).length;return [k,...['productive','redundant','exploratory','adjacent','alternating','interventions','failed','recoveries'].map(x=>sum(a,x)),n?(sum(a,'adaptation_steps')/n).toFixed(2):'—']}));
+table('stops','Config / level|Cause|N|Premature|L0 → current (met / unmet)',group(active,r=>r.config_id+' / '+r.condition+'|'+r.cause).map(([k,a])=>[...k.split('|'),a.length,sum(a,'premature'),group(a,r=>!base.has(id(r))?'unpaired':(base.get(id(r)).objective_success?'met':'unmet')+' → '+(r.objective_success?'met':'unmet')).map(([n,g])=>n+' × '+g.length).join(', ')]));
+el('list').replaceChildren();for(let r of active){let d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre');s.textContent=[r.task_id,r.config_id,r.condition,r.objective_success?'Met':'Unmet',r.cause,r.timeline].join('  ·  ');p.textContent=JSON.stringify(r,null,2);d.append(s);for(let step of frames[r.attempt_id]||[]){let t=document.createElement('pre');t.textContent=JSON.stringify(step,null,2);d.append(t)}d.append(p);el('list').append(d)}
+}draw()
+</script>

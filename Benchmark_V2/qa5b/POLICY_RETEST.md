@@ -1,0 +1,3 @@
+# Predeclared cross-policy test
+After 2.2.1 overlap testing, the exploratory 20 Chromium runs in open-loop-221.csv showed three recovery credits on E3-4. Two were failed bus and flex selections under the previous policy. They were impossible under that policy. Treat outside-policy probes as diagnostic only. Censor any outstanding obsolete obligations on the change. No success credit for superseded obligations. Keep simultaneous same-context corrections.
+Fresh seeds 1064001 through 1064064 for nine prior trace types plus the E3-4 blind sweep and obsolete premature confirmation. Require one resolution only for the blind policy change, none for superseded obstacles. First seed for observer and Chromium open-loop confirmation. No stimulus, task or guard change.

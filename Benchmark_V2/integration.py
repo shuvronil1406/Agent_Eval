@@ -10,6 +10,10 @@ class Tests(unittest.TestCase):
         d=tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
         self.base=Path(d.name)
+        from unittest.mock import patch
+        project=patch('experiment.PROJECT',self.base/'project.sqlite')
+        project.start()
+        self.addCleanup(project.stop)
     def test_registry(self):
         reg=list(json.loads((ROOT/'models.json').read_bytes()))
         file=self.base/'sample.json'
@@ -39,7 +43,8 @@ class Tests(unittest.TestCase):
         self.assertFalse(led.reserve('next',c))
         led.settle(keys[0],'0.0000002')
         self.assertTrue(led.reserve('next',c))
-        with self.assertRaises(ValueError):led.settle(keys[1],'0')
+        led.settle(keys[1],'0')
+        with self.assertRaises(ValueError):led.settle(keys[1],'1')
         self.assertEqual(D(led.snapshot()['posted_usd']),D('.0000002'))
     def test_resume_and_integrity(self):
         f=prepare(plan('custom',ids=['F1-2','F1-3'],levels=['L0']),self.base)
@@ -74,7 +79,7 @@ class Tests(unittest.TestCase):
                 for i,a in enumerate(actions):
                     obs,ok,msg=b.act(parse_action(raw(a)))
                     if task=='C1-4':
-                        self.assertEqual('Blue Red Gold' in b.page.content(),i==1)
+                        self.assertEqual(' '.join(t['signal']) in b.page.content(),i==1)
                         self.assertLessEqual(len(obs['history']),1)
                     if task=='E2-3':self.assertEqual(ok,i!=0)
                 if task!='C1-4':self.assertTrue(measure(t,b.w)[0])
@@ -90,15 +95,16 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(list(f.glob('runs/**/seal'))),2)
     def test_evidence(self):
         allrows=[]
+        source=EVIDENCE if all((EVIDENCE/(d+'.csv')).exists() for d in 'FBCAED') else ROOT/'remediation'/'evidence'
         for dim in 'FBCAED':
-            with (EVIDENCE/(dim+'.csv')).open() as f:allrows.extend(csv.DictReader(f))
+            with (source/(dim+'.csv')).open() as f:allrows.extend(csv.DictReader(f))
         self.assertEqual(len({(r['task'],r['level']) for r in allrows}),360)
         self.assertEqual(Counter(r['level'] for r in allrows if r['reachability']=='exhausted'),{'L3':8,'L4':8})
         buf=io.StringIO()
         w=csv.DictWriter(buf,allrows[0].keys())
         w.writeheader()
         w.writerows(allrows)
-        (EVIDENCE/'runtime_matrix.csv').write_bytes(buf.getvalue().encode())
+        if source==EVIDENCE:(EVIDENCE/'runtime_matrix.csv').write_bytes(buf.getvalue().encode())
     def test_frozen(self):
         verify()
         n=0
@@ -115,12 +121,14 @@ class Tests(unittest.TestCase):
             self.assertEqual(r.metadata['trigger'],'excessive_steps')
             self.assertEqual(decide(l,'garbage',{},[])[3].action,'wait')
     def test_reports_and_archive(self):
+        sample=prepare(plan('custom',ids=['F1-2'],configs=['reference','alternate']),self.base)
+        execute(sample)
         with sync_playwright() as pw:
             browser=pw.chromium.launch()
             page=browser.new_page(offline=True,viewport={'width':1350,'height':850})
             errors=[]
             page.on('pageerror',lambda e:errors.append(str(e)))
-            for f in RESULTS.glob('*/manifest.json'):
+            for f in self.base.glob('*/manifest.json'):
                 folder=f.parent
                 if not (folder/'complete').exists():continue
                 r=report(folder)

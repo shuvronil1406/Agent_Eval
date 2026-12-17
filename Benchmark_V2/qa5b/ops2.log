@@ -1,0 +1,14 @@
+test_alternate_roots (__main__.Ops.test_alternate_roots) ... ok
+test_caps (__main__.Ops.test_caps) ... ok
+test_checkpoint (__main__.Ops.test_checkpoint) ... ok
+test_concurrency (__main__.Ops.test_concurrency) ... ok
+test_guards (__main__.Ops.test_guards) ... ok
+test_metrics (__main__.Ops.test_metrics) ... ok
+test_process_death (__main__.Ops.test_process_death) ... ok
+test_protocol (__main__.Ops.test_protocol) ... ok
+test_settlement (__main__.Ops.test_settlement) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 23.416s
+
+OK

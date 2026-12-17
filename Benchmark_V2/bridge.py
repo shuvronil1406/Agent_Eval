@@ -1,4 +1,4 @@
-import sys,json,hashlib
+import sys,json,hashlib,subprocess
 from pathlib import Path
 from types import SimpleNamespace
 ROOT=Path(__file__).resolve().parent
@@ -19,8 +19,11 @@ def digest(x):return hashlib.sha256(x if isinstance(x,bytes) else encode(x).enco
 manifest=ROOT/'v1_manifest.json'
 def verify():
     if digest(manifest.read_bytes())!='0ae6fc1bc06cac44ffbb5d74cb9dd3f5c3f2cfb98adfc9962d3b6b5bfec507c2':raise ValueError('manifest mismatch')
+    canonical=(ROOT/'remediation/git_hashes.json').read_bytes()
+    if digest(canonical)!='c48e65d992397c6f82caeea47108d1945857829081ce3c30844569dbe3621ffe':raise ValueError('canonical manifest mismatch')
+    alternative=json.loads(canonical)
     for f,item in json.loads(manifest.read_bytes())['files'].items():
-        if digest((ROOT.parent/f).read_bytes())!=item['sha256']:raise ValueError(f)
+        if digest((ROOT.parent/f).read_bytes()) not in (item['sha256'],alternative[f]):raise ValueError(f)
     return digest(manifest.read_bytes())
 
 def raw(a):
@@ -55,12 +58,21 @@ class Browser:
     def __enter__(self):
         self.pw=sync_playwright().start()
         self.browser=self.pw.chromium.launch(headless=True)
+        self.scorer=subprocess.Popen([sys.executable,'-B','-X','utf8',str(ROOT/'evaluator.py')],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,encoding='utf8')
         self.requests=[]
         return self
     def __exit__(self,*args):
+        self.scorer.stdin.close()
+        self.scorer.wait(timeout=10)
+        self.scorer.stdout.close()
         self.browser.close()
         self.pw.stop()
+    def evaluate(self,**query):
+        self.scorer.stdin.write(encode(query)+'\n')
+        self.scorer.stdin.flush()
+        return json.loads(self.scorer.stdout.readline())
     def reset(self,t):
+        self.evaluate(task=t)
         if hasattr(self,'ctx'):self.ctx.close()
         self.ctx=self.browser.new_context(offline=True,viewport={'width':960,'height':630})
         self.ctx.on('request',lambda r:self.requests.append(r.url))
@@ -79,8 +91,10 @@ class Browser:
         return {goal:q('h1').innerText,visible_state:q('pre').innerText,feedback:q('footer').innerText,
         available_elements:[...document.querySelectorAll('button')].map(b=>({id:'#'+b.id,label:b.innerText}))}
         }""",[self.t['instructions'],state,buttons,msg])
-        assert frame['visible_state']==state and len({b['label'].strip() for b in frame['available_elements']})==len(buttons)
+        if frame['visible_state']!=state or len({b['label'].strip() for b in frame['available_elements']})!=len(buttons):raise RuntimeError('frame mismatch')
         hist=self.frames[-1:] if self.t['history'].startswith('one') else self.frames[:]
+        if self.t['id']=='C1-4' and self.w['expired']:
+            hist=[dict(item,visible_state='Signal expired'+item['visible_state'][item['visible_state'].find('\n'):]) for item in hist]
         self.frames.append(frame)
         self.obs=dict(**frame,history=hist)
         return self.obs

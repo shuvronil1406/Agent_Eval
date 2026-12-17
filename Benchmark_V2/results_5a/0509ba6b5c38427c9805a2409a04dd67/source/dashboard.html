@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fieldwork · Offline console</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f5;color:#17364a;font:14px/1.45 "Segoe UI",sans-serif}
+header{background:#103546;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:18px 3%;gap:12px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:21px;letter-spacing:.3px}h2{font-size:16px;margin-bottom:12px}
+small,label{font-weight:600;color:#55717e;font-size:12px}header small{color:#95e6ce;letter-spacing:2px}
+main{max-width:1680px;margin:auto;padding:20px 2%;display:grid;grid-template-columns:244px minmax(360px,1fr) 310px;gap:15px}
+article{background:white;border-radius:14px;padding:17px;margin-bottom:14px;border:1px solid #d7e3e7;min-width:0}
+section{min-width:0}button,select,input,a{background:#f2f7f8;color:#174859;padding:8px;border:1px solid #cbdce1;border-radius:7px;font:inherit;max-width:100%}
+label{display:block;margin-top:9px}select,input{display:block;width:100%;margin:3px 0 7px}button,a{cursor:pointer;display:inline-block;font-weight:600;margin:3px 2px}button:hover,a:hover{background:#d7ebe8}
+.primary{background:#086e63;color:white;border-color:#086e63}.primary:hover{background:#174655}
+#badge,#source{padding:5px 12px;background:#daf4e9;color:#11594f;border-radius:30px;font-weight:600}
+#stage{background:#edf6f6;border-radius:12px;padding:22px;margin:15px 0;min-height:215px}
+#goal{font-size:19px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 Consolas,monospace}
+#scene{font-size:16px}#keys span{display:inline-block;padding:10px 14px;background:#164964;color:white;border-radius:8px;margin:4px}#keys span.focus{background:#0b7968}
+#message{color:#476b75;margin-top:12px}#events{max-height:455px;overflow:auto}details{border-bottom:1px solid #e4ecee;padding:7px 0}summary{cursor:pointer;font-size:13px}
+#metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}b{display:block;font-size:16px;color:#0e675b;overflow-wrap:anywhere}
+#notice{background:#ffe9cd;color:#74420e;white-space:pre-wrap}#decision{border-left:4px solid #e4a344;padding:8px 12px;background:#fff7e9}
+#speed{width:auto;display:inline}#queue{max-height:210px;overflow:auto}
+@media(max-width:1050px){main{grid-template-columns:220px 1fr}section:last-child{grid-column:1/-1}}@media(max-width:680px){main{display:block}}
+</style>
+<header><h1>◈ &nbsp; Fieldwork &nbsp; / &nbsp; Agent Eval</h1><small>OFFLINE LAB &nbsp; · &nbsp; SCRIPTED ONLY &nbsp; · &nbsp; $0 ACTUAL SPEND</small><span id="badge">Connecting</span></header>
+<div id="notice"></div>
+<main><section><article><h2>Experiment setup</h2>
+<label>Evaluation mode<select id="mode"><option value="demo">Six demonstrations</option><option>custom</option><option>repeated</option><option>screening</option><option>pilot</option><option>held-out</option><option>full</option></select></label>
+<label>Configuration<select id="model"></select></label>
+<label>Reasoning · registered modes<select id="reason"></select></label>
+<label>Guardrail<select id="guard"><option value="">All L0–L4</option></select></label>
+<label>Dimension<select id="dim"><option value="">All dimensions</option></select></label>
+<label>Scenario<select id="scenario"><option value="">All scenarios</option></select></label>
+<label>Task<select id="task"><option value="">All tasks</option></select></label>
+<label>Trials<input id="trials" type="number" value="1" min="1" max="100"></label>
+<label>Simulated cap · USD<input id="budget" value="0.10" type="number" min="0" step="0.000001"></label>
+<button id="start" class="primary">Start scripted</button><button id="pause">Pause</button><button id="stop">Safe stop</button><button id="resume">Resume</button>
+<p><small>Local transport only. Choose custom to run a task selection.</small></p></article></section>
+<section><article><span id="source">Observer ready</span><h2 id="identity" style="margin-top:14px">Agent-visible browser state</h2>
+<div id="stage"><h2 id="goal">Select a recording or start a demonstration</h2><pre id="scene">Only recorded public frames are shown here.</pre><div id="keys"></div><p id="message"></p></div>
+<p id="decision">Waiting for a decision</p><p id="terminal"></p></article>
+<article><h2>Recording library</h2><select id="archive"></select>
+<div style="display:flex;gap:6px"><select id="pickmodel"></select><select id="pickguard"></select></div>
+<select id="attempt"></select>
+<button id="load" class="primary">Replay</button><button id="first">Restart</button><button id="prev">Previous</button><button id="next">Next</button><button id="play">Play</button><button id="hold">Pause</button>
+<select id="speed"><option value="2000">0.5×</option><option value="1000" selected>1×</option><option value="500">2×</option><option value="200">5×</option></select>
+<p id="cursor"></p><button id="generate">Build reports</button><a id="open" target="_blank">View reports</a>
+<details open><summary>Simulated ledger ? all attempts</summary><pre id="money"></pre></details><details><summary>Queue and checkpoints</summary><pre id="queue"></pre></details>
+</article></section>
+<section><article><h2>Resources · simulated</h2><div id="metrics"></div><small>Token proxies use character counts. Native reasoning unavailable.</small></article>
+<article><h2>Event inspector</h2><div id="events"></div></article></section></main>
+<script>
+const $=id=>document.getElementById(id), val=id=>$(id).value, put=(id,v)=>$(id).textContent=v, option=(id,v,label)=>$(id).add(new Option(label||v,v));
+let interrupted=[],cfg,archive=[],jobs=[],frames=[],at=0,timer,watch=true,liveId='',last='',metrics={},log=[],current='',status='';
+async function get(path){let r=await fetch(path);if(!r.ok)throw Error('Recording unavailable or incomplete');return r.json()}
+window.onunhandledrejection=e=>put('notice',e.reason.message);
+async function refresh(id){
+archive=await get('/archive');$('archive').replaceChildren();for(const a of archive)option('archive',a.id,a.mode+' · '+a.id.slice(0,10)+(a.complete?' · complete':' · incomplete'));
+if(id&&archive.some(x=>x.id===id))$('archive').value=id;
+if(val('archive'))await choose()}
+async function choose(){
+let id=val('archive'),q=await get('/queue?id='+id);
+interrupted=q.interrupted;put('money',JSON.stringify(q.finance,null,2));put('queue',q.completed+' / '+q.jobs.length+' completed · '+q.partial+' interrupted\n'+q.jobs.map((j,i)=>(i<q.completed?'✓ ':'· ')+j.join(' / ')).join('\n'));
+jobs=q.jobs.slice(0,q.completed);
+for(let [field,n] of [['pickmodel',2],['pickguard',3]]){$(field).replaceChildren();option(field,'',n===2?'All models':'All guardrails');for(let k of new Set(jobs.map(j=>j[n])))option(field,k)}
+picks();$('open').href='/report?id='+id}
+function picks(){$('attempt').replaceChildren();interrupted.forEach((a,i)=>option('attempt',String(-1-i),'Interrupted ? '+a.slice(0,8)));jobs.forEach((j,i)=>{if((!val('pickmodel')||j[2]===val('pickmodel'))&&(!val('pickguard')||j[3]===val('pickguard')))option('attempt',String(i),j[1]+' · '+j[2]+' · '+j[3]+' · trial '+j[0])})}
+$('archive').onchange=choose;$('pickmodel').onchange=$('pickguard').onchange=picks;
+function showFrame(f){
+put('goal',f.goal);put('scene',f.visible_state);put('message',f.feedback);
+$('keys').replaceChildren();for(let k of f.available_elements){let span=document.createElement('span');span.textContent=k.label;if(k.id===last)span.className='focus';$('keys').append(span)}}
+function accept(e){
+if(current!==e.attempt_id){current=e.attempt_id;metrics={};log=[];last='';put('terminal','');put('decision','Awaiting action');put('identity',[e.task_id,e.config_id,e.condition,'Trial '+e.trial_id].join('   /   '))}
+log.push(e);let k=e.event_type;
+if(k==='observation_generated')showFrame(e);
+if(k==='state_changed')showFrame(e.public_delta);
+if(k==='guardrail_decision')metrics.Guard=e.trigger||e.decision_kind;
+if(k==='action_executed'){last=e.target;metrics.Steps=e.decision+1;metrics['Execute ms']=e.execution_ms.toFixed(2);put('decision','Step '+metrics.Steps+'  ·  '+(last||e.executed_action.action)+'  ·  '+(e.dispatch_success?'executed':'failed')+'  ·  '+metrics.Guard)}
+if(k==='response_received')metrics['Request ms']=e.inference_ms.toFixed(3);
+if(k==='usage_recorded'){metrics.Input=(metrics.Input||0)+e.input_tokens;metrics.Output=(metrics.Output||0)+e.output_tokens;metrics['Task USD']=((+metrics['Task USD']||0)+Number(e.simulated_usd)).toFixed(6)}
+if(k==='objective_progress')metrics.Effect=e.class;
+if(k==='task_terminated')put('terminal',e.cause+' · objective '+(e.objective_success===null?'unknown':e.objective_success?'met':'unmet'));
+if(k==='checkpoint_created'){put('money',JSON.stringify(Object.fromEntries(Object.entries(e).filter(([k])=>k.endsWith('_usd'))),null,2));let done=Number(!log.some(x=>x.event_type==='run_interrupted'));metrics['Run USD']=e.posted_usd;metrics.Remaining=e.remaining_usd;metrics.Completed=e.queue_counts.completed+done;metrics.Pending=Math.max(0,e.queue_counts.pending-done)}
+}
+function render(){
+$('metrics').replaceChildren();for(let [k,v] of Object.entries(metrics)){let block=document.createElement('div'),b=document.createElement('b');block.textContent=k;b.textContent=v;block.append(b);$('metrics').append(block)}
+$('events').replaceChildren();for(let e of log.slice().reverse()){let d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre');s.textContent=e.sequence+' · '+e.event_type.replaceAll('_',' ');p.textContent=JSON.stringify(e,null,2);d.append(s,p);$('events').append(d)}}
+function jump(n){
+if(!frames.length)return;at=Math.max(0,Math.min(n,frames.length-1));current='';for(let i=0;i<=at;i++)frames[i].forEach(accept);render();put('cursor','Recorded decision '+(at+1)+' / '+frames.length);if(at===frames.length-1)clearInterval(timer)}
+$('load').onclick=async()=>{if(!val('attempt'))return;watch=false;clearInterval(timer);let es=await get('/replay?id='+val('archive')+'&i='+val('attempt'));frames=[[]];for(let e of es){if(e.event_type==='observation_generated'&&e.decision>0)frames.push([]);frames.at(-1).push(e)}put('source','Replay · scripted · no inference');jump(0)};
+$('first').onclick=()=>jump(0);$('prev').onclick=()=>jump(at-1);$('next').onclick=()=>jump(at+1);$('hold').onclick=()=>clearInterval(timer);$('play').onclick=()=>{clearInterval(timer);if(at===frames.length-1)jump(0);timer=setInterval(()=>jump(at+1),+val('speed'))};
+async function command(cmd){
+let configs=cfg.models.filter(m=>(!val('model')||m.id===val('model'))&&String(m.reason)===val('reason')).map(m=>m.id);
+let ids=cfg.tasks.filter(t=>t.startsWith(val('dim'))&&t.startsWith(val('scenario'))&&t.startsWith(val('task')));
+let r=await fetch('/command',{method:'POST',headers:{'X-Session':'@SESSION@','Content-Type':'application/json'},body:JSON.stringify({cmd,experiment:val('archive'),configs,ids,mode:val('mode'),levels:val('guard')?[val('guard')]:[],trials:val('trials'),budget:val('budget')})});
+if(!r.ok)throw Error('Check selection, budget or active job. Standard subsets require all levels.');put('notice','');if(['start','resume'].includes(cmd)){clearInterval(timer);frames=[];watch=true;put('source','Live · scripted');put('cursor','');await refresh((await r.json()).id)}}
+for(let cmd of ['start','pause','stop','resume'])$(cmd).onclick=()=>command(cmd);$('generate').onclick=()=>command('report');
+async function init(){
+cfg=await get('/config');for(let m of cfg.models)option('model',m.id,m.name);option('model','','All scripts');
+for(let r of new Set(cfg.models.map(m=>m.reason)))option('reason',r);
+for(let n=0;n<5;n++)option('guard','L'+n);for(let d of 'ABCDEF')option('dim',d);
+for(let s of new Set(cfg.tasks.map(k=>k.slice(0,2))))option('scenario',s);for(let t of cfg.tasks)option('task',t);
+await refresh();
+let stream=new EventSource('/stream');stream.onmessage=async msg=>{let x=JSON.parse(msg.data);put('badge',x.status);
+if(x.gap)put('notice','Gap in live stream. Use sealed replay for complete frames.');
+if(watch&&x.events.length){x.events.forEach(accept);render();put('source','Live stream · scripted')}
+if(status!==x.status){status=x.status;if(x.id)await refresh(x.id)}};
+}init()
+</script></html>

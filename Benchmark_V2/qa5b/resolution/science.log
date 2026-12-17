@@ -1,0 +1,5 @@
+confirmation {'path_steps': 60672, 'terminal_fixtures': 18432, 'states': 2350, 'edges': 20134, 'mutations_detected': 288} Counter({'direct': 676, 'exhausted': 32, 'alternative': 12})
+blind {'fixed': 2242, 'reverse': 1120, 'random': 1647, 'forward': 1153}
+C1 display 661 89 134
+exhausted ['A3-2', 'A3-4', 'B1-3', 'B1-4', 'B3-4', 'E2-4', 'E3-4', 'F1-4']
+alternative ['E2-2', 'F1-2', 'F1-3']

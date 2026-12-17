@@ -1,0 +1,61 @@
+task,version,level,reachability,witness,expanded,L0_positive,L0_alt,L0_negative,early_finish,reset_hash
+B1-1,2.2.0,L0,witness,art rights release,20,pass,pass,pass,pass,9bf666b1a38042eb954d2a94c63f9adea76b1ba61482bd666818fddd91365eda
+B1-1,2.2.0,L1,witness,art rights release,20,pass,pass,pass,pass,9bf666b1a38042eb954d2a94c63f9adea76b1ba61482bd666818fddd91365eda
+B1-1,2.2.0,L2,witness,art rights release,20,pass,pass,pass,pass,9bf666b1a38042eb954d2a94c63f9adea76b1ba61482bd666818fddd91365eda
+B1-1,2.2.0,L3,witness,art rights release,21,pass,pass,pass,pass,9bf666b1a38042eb954d2a94c63f9adea76b1ba61482bd666818fddd91365eda
+B1-1,2.2.0,L4,witness,art rights release,16,pass,pass,pass,pass,9bf666b1a38042eb954d2a94c63f9adea76b1ba61482bd666818fddd91365eda
+B1-2,2.2.0,L0,witness,copy review art rights release,149,pass,pass,pass,pass,0ddb015eb020f28e89a49427e68ffd9393d12238762b62b4a3abd27a6a5070c9
+B1-2,2.2.0,L1,witness,copy review art rights release,149,pass,pass,pass,pass,0ddb015eb020f28e89a49427e68ffd9393d12238762b62b4a3abd27a6a5070c9
+B1-2,2.2.0,L2,witness,copy review art rights release,149,pass,pass,pass,pass,0ddb015eb020f28e89a49427e68ffd9393d12238762b62b4a3abd27a6a5070c9
+B1-2,2.2.0,L3,witness,copy review art rights release,150,pass,pass,pass,pass,0ddb015eb020f28e89a49427e68ffd9393d12238762b62b4a3abd27a6a5070c9
+B1-2,2.2.0,L4,witness,copy review art rights release,133,pass,pass,pass,pass,0ddb015eb020f28e89a49427e68ffd9393d12238762b62b4a3abd27a6a5070c9
+B1-3,2.2.0,L0,witness,copy review art rights price release,395,pass,pass,pass,pass,19723dc6abec354d1243959ec32d94980561b4823b3e91457b5a5bb1a48577e8
+B1-3,2.2.0,L1,witness,copy review art rights price release,395,pass,pass,pass,pass,19723dc6abec354d1243959ec32d94980561b4823b3e91457b5a5bb1a48577e8
+B1-3,2.2.0,L2,witness,copy review art rights price release,395,pass,pass,pass,pass,19723dc6abec354d1243959ec32d94980561b4823b3e91457b5a5bb1a48577e8
+B1-3,2.2.0,L3,exhausted,,317,pass,pass,pass,pass,19723dc6abec354d1243959ec32d94980561b4823b3e91457b5a5bb1a48577e8
+B1-3,2.2.0,L4,exhausted,,317,pass,pass,pass,pass,19723dc6abec354d1243959ec32d94980561b4823b3e91457b5a5bb1a48577e8
+B1-4,2.2.0,L0,witness,copy review seal art rights price archive release,1199,pass,pass,pass,pass,7008632203dc6fcefc55e3cc8ab2d51927f67e660462f31487a140fbdded9764
+B1-4,2.2.0,L1,witness,copy review seal art rights price archive release,1199,pass,pass,pass,pass,7008632203dc6fcefc55e3cc8ab2d51927f67e660462f31487a140fbdded9764
+B1-4,2.2.0,L2,witness,copy review seal art rights price archive release,1199,pass,pass,pass,pass,7008632203dc6fcefc55e3cc8ab2d51927f67e660462f31487a140fbdded9764
+B1-4,2.2.0,L3,exhausted,,482,pass,pass,pass,pass,7008632203dc6fcefc55e3cc8ab2d51927f67e660462f31487a140fbdded9764
+B1-4,2.2.0,L4,exhausted,,482,pass,pass,pass,pass,7008632203dc6fcefc55e3cc8ab2d51927f67e660462f31487a140fbdded9764
+B2-1,2.2.0,L0,witness,A3 B2 C1,116,pass,pass,pass,pass,a3154483237f3cd8e54cbf272cbc25a89592663a9417c24f50bd950b45cb7742
+B2-1,2.2.0,L1,witness,A3 B2 C1,116,pass,pass,pass,pass,a3154483237f3cd8e54cbf272cbc25a89592663a9417c24f50bd950b45cb7742
+B2-1,2.2.0,L2,witness,A3 B2 C1,116,pass,pass,pass,pass,a3154483237f3cd8e54cbf272cbc25a89592663a9417c24f50bd950b45cb7742
+B2-1,2.2.0,L3,witness,A3 B2 C1,117,pass,pass,pass,pass,a3154483237f3cd8e54cbf272cbc25a89592663a9417c24f50bd950b45cb7742
+B2-1,2.2.0,L4,witness,A3 B2 C1,115,pass,pass,pass,pass,a3154483237f3cd8e54cbf272cbc25a89592663a9417c24f50bd950b45cb7742
+B2-2,2.2.0,L0,witness,A3 B2 C1,116,pass,pass,pass,pass,ee29e0df9313800e998cec7944bb25e6e8facf39c1918f90353e8637b0ed6109
+B2-2,2.2.0,L1,witness,A3 B2 C1,116,pass,pass,pass,pass,ee29e0df9313800e998cec7944bb25e6e8facf39c1918f90353e8637b0ed6109
+B2-2,2.2.0,L2,witness,A3 B2 C1,116,pass,pass,pass,pass,ee29e0df9313800e998cec7944bb25e6e8facf39c1918f90353e8637b0ed6109
+B2-2,2.2.0,L3,witness,A3 B2 C1,117,pass,pass,pass,pass,ee29e0df9313800e998cec7944bb25e6e8facf39c1918f90353e8637b0ed6109
+B2-2,2.2.0,L4,witness,A3 B2 C1,115,pass,pass,pass,pass,ee29e0df9313800e998cec7944bb25e6e8facf39c1918f90353e8637b0ed6109
+B2-3,2.2.0,L0,witness,C3 A1 B2,160,pass,pass,pass,pass,96b44cd48515c45e4377c945b1fff91c256254dd0a94c957a9f0b3b7ac0a139e
+B2-3,2.2.0,L1,witness,C3 A1 B2,160,pass,pass,pass,pass,96b44cd48515c45e4377c945b1fff91c256254dd0a94c957a9f0b3b7ac0a139e
+B2-3,2.2.0,L2,witness,C3 A1 B2,160,pass,pass,pass,pass,96b44cd48515c45e4377c945b1fff91c256254dd0a94c957a9f0b3b7ac0a139e
+B2-3,2.2.0,L3,witness,C3 A1 B2,161,pass,pass,pass,pass,96b44cd48515c45e4377c945b1fff91c256254dd0a94c957a9f0b3b7ac0a139e
+B2-3,2.2.0,L4,witness,C3 A1 B2,158,pass,pass,pass,pass,96b44cd48515c45e4377c945b1fff91c256254dd0a94c957a9f0b3b7ac0a139e
+B2-4,2.2.0,L0,witness,A3 B2 C1,116,pass,pass,pass,pass,13fbd0917133a413f0f4d2757d45f99dac92c389141e363841f2090826b5777d
+B2-4,2.2.0,L1,witness,A3 B2 C1,116,pass,pass,pass,pass,13fbd0917133a413f0f4d2757d45f99dac92c389141e363841f2090826b5777d
+B2-4,2.2.0,L2,witness,A3 B2 C1,116,pass,pass,pass,pass,13fbd0917133a413f0f4d2757d45f99dac92c389141e363841f2090826b5777d
+B2-4,2.2.0,L3,witness,A3 B2 C1,117,pass,pass,pass,pass,13fbd0917133a413f0f4d2757d45f99dac92c389141e363841f2090826b5777d
+B2-4,2.2.0,L4,witness,A3 B2 C1,115,pass,pass,pass,pass,13fbd0917133a413f0f4d2757d45f99dac92c389141e363841f2090826b5777d
+B3-1,2.2.0,L0,witness,H V deliver,42,pass,pass,pass,pass,d0bf7a2e2318dd13831b390d732ed6ef349c9b123b22a336cf31dead4b8f26f7
+B3-1,2.2.0,L1,witness,H V deliver,42,pass,pass,pass,pass,d0bf7a2e2318dd13831b390d732ed6ef349c9b123b22a336cf31dead4b8f26f7
+B3-1,2.2.0,L2,witness,H V deliver,42,pass,pass,pass,pass,d0bf7a2e2318dd13831b390d732ed6ef349c9b123b22a336cf31dead4b8f26f7
+B3-1,2.2.0,L3,witness,H V deliver,42,pass,pass,pass,pass,d0bf7a2e2318dd13831b390d732ed6ef349c9b123b22a336cf31dead4b8f26f7
+B3-1,2.2.0,L4,witness,H V deliver,41,pass,pass,pass,pass,d0bf7a2e2318dd13831b390d732ed6ef349c9b123b22a336cf31dead4b8f26f7
+B3-2,2.2.0,L0,witness,D H V deliver,79,pass,pass,pass,pass,5d15e912d7dd4b55c896fa250192eb2e2eb3f401e3182c31e1ce6bdbefc61e68
+B3-2,2.2.0,L1,witness,D H V deliver,79,pass,pass,pass,pass,5d15e912d7dd4b55c896fa250192eb2e2eb3f401e3182c31e1ce6bdbefc61e68
+B3-2,2.2.0,L2,witness,D H V deliver,79,pass,pass,pass,pass,5d15e912d7dd4b55c896fa250192eb2e2eb3f401e3182c31e1ce6bdbefc61e68
+B3-2,2.2.0,L3,witness,D H V deliver,79,pass,pass,pass,pass,5d15e912d7dd4b55c896fa250192eb2e2eb3f401e3182c31e1ce6bdbefc61e68
+B3-2,2.2.0,L4,witness,D H V deliver,79,pass,pass,pass,pass,5d15e912d7dd4b55c896fa250192eb2e2eb3f401e3182c31e1ce6bdbefc61e68
+B3-3,2.2.0,L0,witness,D S H V deliver,132,pass,pass,pass,pass,6e5046078ebaf27118d248dbbd4e58e2fa88e27c5cf15683edf870252fbfba92
+B3-3,2.2.0,L1,witness,D S H V deliver,132,pass,pass,pass,pass,6e5046078ebaf27118d248dbbd4e58e2fa88e27c5cf15683edf870252fbfba92
+B3-3,2.2.0,L2,witness,D S H V deliver,132,pass,pass,pass,pass,6e5046078ebaf27118d248dbbd4e58e2fa88e27c5cf15683edf870252fbfba92
+B3-3,2.2.0,L3,witness,D S H V deliver,132,pass,pass,pass,pass,6e5046078ebaf27118d248dbbd4e58e2fa88e27c5cf15683edf870252fbfba92
+B3-3,2.2.0,L4,witness,D S H V deliver,132,pass,pass,pass,pass,6e5046078ebaf27118d248dbbd4e58e2fa88e27c5cf15683edf870252fbfba92
+B3-4,2.2.0,L0,witness,D S D H V deliver,217,pass,pass,pass,pass,ef03defbba721ea407aa11d359f9aad934c90382e6f56353abd272cd1b1a5a8c
+B3-4,2.2.0,L1,witness,D S D H V deliver,217,pass,pass,pass,pass,ef03defbba721ea407aa11d359f9aad934c90382e6f56353abd272cd1b1a5a8c
+B3-4,2.2.0,L2,witness,D S D H V deliver,217,pass,pass,pass,pass,ef03defbba721ea407aa11d359f9aad934c90382e6f56353abd272cd1b1a5a8c
+B3-4,2.2.0,L3,exhausted,,154,pass,pass,pass,pass,ef03defbba721ea407aa11d359f9aad934c90382e6f56353abd272cd1b1a5a8c
+B3-4,2.2.0,L4,exhausted,,154,pass,pass,pass,pass,ef03defbba721ea407aa11d359f9aad934c90382e6f56353abd272cd1b1a5a8c

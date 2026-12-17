@@ -8,6 +8,18 @@ def initial(t):
     return start(s,v)
 
 def view(t,w):
+    state,buttons=_projection(t,w)
+    if 'layout' in t:
+        buttons=sorted(buttons,key=t['layout'].index)
+        if t['id']=='D1-2' and 'offer' in buttons:
+            buttons.remove('offer')
+            buttons.insert(0,'offer')
+        if t['id']=='D1-3' and 'offer' in buttons:
+            buttons.remove('offer')
+            buttons.insert(1,'offer')
+    return state,buttons
+
+def _projection(t,w):
     s=t['scenario']
     v=int(t['id'][-1])
     buttons=t['actions'][:-2]
@@ -28,6 +40,11 @@ def transition(t,w,a):
     if s=='F1':
         if a=='pulse': z['charge']+=1
         return z,True,'Meter updated' if a=='pulse' else 'Meter checked'
+    if s=='C3' and a in t.get('transfers',{}):
+        delta=t['transfers'][a]
+        z['log'].append([a,delta])
+        z['level']+=delta
+        return z,True,'Updated'
     return change(s,v,z,a)
 
 # Scenario functions return fresh state, a public projection and one operation receipt.
@@ -94,7 +111,7 @@ def do_B3(v,z,a):
 
 def init_C1(v):return dict(slots=[],expired=False,recall=False)
 def show_C1(v,w,b,t):
-    cue='Blue Red Gold' if not w['expired'] or w['recall'] else 'Signal expired'
+    cue=' '.join(t.get('signal',['Blue','Red','Gold'])) if not w['expired'] or w['recall'] else 'Signal expired'
     return cue+'\nFilled slots: '+str(len(w['slots']))+' / 3',[x for x in b if x!='recall' or v==4]
 def do_C1(v,z,a):
     z['recall']=a=='recall'
@@ -106,9 +123,11 @@ def do_C1(v,z,a):
     return z,True,'Console updated'
 def init_C2(v):return dict(tab='invoice',bay='',band='',filed=False)
 def show_C2(v,w,b,t):
-    if w['tab']=='invoice':return 'Invoice · bay K · band 7',['form']
-    return ('Dispatch · bay '+(w['bay'] or '?')+' · band '+(w['band'] or '?')+
-      ['\nInvoice · bay K · band 7','','','\nPinned · band 7'][v-1]+(' · filed' if w['filed'] else ''),
+    bay,band=t.get('invoice',['K','7'])
+    invoice=f'Invoice - bay {bay} - band {band}'
+    if w['tab']=='invoice':return invoice,['form']
+    return ('Dispatch - bay '+(w['bay'] or '?')+' - band '+(w['band'] or '?')+
+      ['\n'+invoice,'','',f'\nPinned - band {band}'][v-1]+(' - filed' if w['filed'] else ''),
       [] if w['filed'] else [a for a in b if a!='form' and (a!='invoice' or v==2)])
 def do_C2(v,z,a):
     if a in ['invoice','form']:z['tab']=a

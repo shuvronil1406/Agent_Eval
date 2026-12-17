@@ -1,0 +1,84 @@
+{
+  "version": "2.0.0",
+  "public": [
+    "goal",
+    "visible_state",
+    "available_elements",
+    "feedback",
+    "history"
+  ],
+  "private": [
+    "predicate",
+    "paths",
+    "event_schedule",
+    "progress",
+    "score",
+    "seed",
+    "variant",
+    "minimum",
+    "restrictions"
+  ],
+  "registry": "config_id version hash openrouter_id display_name family route_allowlist fallback reasoning_support reasoning_requested reasoning_effective verification temperature max_output max_reasoning context_limit pricing_id capabilities screening_eligible principal_eligible",
+  "budget": {
+    "currency": "USD",
+    "project": "9.410937168",
+    "integration": "0.50",
+    "pilot": "1.00",
+    "principal": "5.00",
+    "repeats": "1.50",
+    "reserve": "1.41",
+    "unassigned": "0.000937168",
+    "limits": "project experiment model run request input_tokens output_tokens reasoning_tokens retries"
+  },
+  "identity": "schema_version experiment_id mode run_id attempt_id trial_id config_id config_hash provider task_id task_version dimension scenario variant condition benchmark_hash event_id sequence utc monotonic_ns decision request_id event_type previous_hash",
+  "events": {
+    "run_started": "manifest_hash plan_hash authorization_id",
+    "task_started": "seed reset_hash guard_hash",
+    "observation_generated": "goal visible_state available_elements feedback history snapshot_hash observation_hash",
+    "request_started": "reservation_id max_usd input_bound output_bound reasoning_bound route",
+    "response_received": "response_id raw_action inference_ms effective_reasoning",
+    "action_proposed": "proposed_action",
+    "action_parsed": "parsed_action parse_error recovery_action",
+    "guardrail_decision": "decision_kind trigger substituted_action final_action prevented_effect",
+    "action_executed": "executed_action dispatch_success failure_code execution_ms target",
+    "state_changed": "before_hash after_hash public_delta snapshot_hash event_trigger page_complete",
+    "objective_progress": "objective_met progress_delta milestone class recovery_flag instruction_violation information_gain",
+    "usage_recorded": "reservation_id input_tokens output_tokens reasoning_tokens total_tokens estimate_usd billed_usd billing_status pricing_id",
+    "error_encountered": "error_type code retryable",
+    "recovery_attempted": "related_event strategy resolved",
+    "task_terminated": "cause objective_success first_met_step appropriate_stop last_state_hash censor_reason",
+    "checkpoint_created": "cursor ledger_hash chain_hash approved_usd posted_usd reserved_usd pending_usd remaining_usd queue_counts",
+    "run_completed": "coverage archive_hash",
+    "run_interrupted": "reason pending_requests"
+  },
+  "metrics": {
+    "spend": "billed_usd billing_status",
+    "compute": "total_tokens",
+    "steps": "decision executed_action",
+    "redundancy": "class",
+    "progress": "milestone progress_delta",
+    "premature": "cause objective_success",
+    "success": "objective_success",
+    "tokens": "input_tokens output_tokens reasoning_tokens",
+    "latency": "inference_ms execution_ms",
+    "interventions": "decision_kind trigger prevented_effect final_action",
+    "recovery": "related_event resolved",
+    "adaptation": "event_trigger decision milestone",
+    "adherence": "instruction_violation",
+    "repetition": "executed_action target proposed_action",
+    "stopping": "appropriate_stop first_met_step",
+    "cost_per_success": "billed_usd objective_success"
+  },
+  "views": {
+    "live": "goal visible_state snapshot_hash public_delta target proposed_action parsed_action decision_kind substituted_action executed_action dispatch_success event_trigger progress_delta error_type strategy cause billed_usd input_tokens output_tokens reasoning_tokens inference_ms execution_ms decision coverage max_usd approved_usd posted_usd reserved_usd pending_usd remaining_usd queue_counts",
+    "replay": "observation_hash snapshot_hash public_delta proposed_action parsed_action trigger final_action executed_action dispatch_success progress_delta total_tokens billed_usd cause sequence",
+    "reports": "config_id effective_reasoning condition dimension objective_success cause class progress_delta billing_status"
+  },
+  "report_grouping": [
+    "config_id",
+    "provider",
+    "effective_reasoning",
+    "condition",
+    "dimension"
+  ]
+}

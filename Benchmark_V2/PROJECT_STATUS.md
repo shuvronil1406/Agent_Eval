@@ -1,6 +1,35 @@
 # Agent_Eval V2 project status
 
-## Current gate · 2026-12-17 · Combined Stages 3 and 4 complete
+## Current gate — Stage 5B accepted offline under Option A
+
+The owner authorized the narrower behavioral-efficiency and reliability interpretation. The [original strong-claim failure](qa5b/STAGE_5B_QA_REPORT.md) stands. Fixed procedures remain valid. No general planning, intelligence or adaptation conclusion follows from completion. Keep unconditional matched comparisons primary and report avoidance, exposure and conditional response separately.
+
+[Freeze](BENCHMARK_FREEZE_MANIFEST.json) SHA-256 18af777301ba4c9b9075a60c20054de3ce6cb0483af8cb4e6c8bbb80e3f8216b. Benchmark 2.2.0, metrics 2.2.2, execution protocol 2.2.0, [scientific protocol 2.3.0](qa5b/resolution/EXPERIMENTAL_PROTOCOL.md), [interpretation 1.0.0](qa5b/resolution/CONSTRUCT_VALIDITY_REPORT.md), [72 annotations](qa5b/resolution/SCIENTIFIC_ACCEPTANCE_MATRIX.csv) and [measurement guidance](qa5b/resolution/METRIC_DEFINITIONS_FROZEN.md). Resolution files supersede the earlier gate without editing evidence. No runtime edits.
+
+Repeated the existing confirmation panel with identical matrix, reach and signal tables. Nine optimized operational methods, Chromium observer and report checks, optimized catalog and archive reconciliation passed. All 401 V1 hashes and 1,840 historical files verified, including 420 original V2 episodes. Recheck with python -B -O qa5b/resolution/freeze.py from Benchmark_V2. Keep evidence immutable and use separate output locations for future tests.
+
+[Stage 6 preparation](qa5b/resolution/STAGE_6_INTEGRATION_PLAN.md) only. Await separate authorization. Provider verification and physical-media recovery remain outstanding. The five-point tolerance is provisional. Actual expenditure $0.00. No credential request, OpenRouter calls, commits or pushes.
+
+## Historical Stage 5B decision before Option A — freeze withheld
+
+[QA report](qa5b/STAGE_5B_QA_REPORT.md) and [72-task evidence](qa5b/SCIENTIFIC_ACCEPTANCE_MATRIX.csv). Candidate benchmark 2.2.0, metric definitions 2.2.2. The 2.1.0 source and records are preserved. C3 varies transfer amounts. Repeated trials now preserve matched stimuli. Linked recoveries are scoped to active obstacles. Simulation enforcement, hashes, lifecycle, observer and reporting received targeted corrections.
+
+Independent confirmation passed 18,432 endpoints, 20,134 transition edges, 288 mutations and 720 task-level guard cells over two seeds. Eight structural restrictions per dynamic level. Nine optimized QA groups, 15 regression tests and 11 integration tests passed. Chromium reproduced 20/20 open-loop completions across B1, B3, E1, E2 and E3. All B3 and E1 variants admit a fixed valid procedure. Owner review required on procedural controls and exposure-conditional inference versus a new research design. No freeze manifest or Stage 6 authorization.
+
+Original V1 hashes 401/401 and pre-test inventory 1,840/1,840 matched after restoring the prior integration screenshot from a byte-identical Git object. Test outputs now separate. Historical source gaps, no separate-media restore test, trusted local runtime and pending live verification are documented. Actual API spend $0.00. No commits or pushes.
+
+## Archived Stage 5A remediation handoff
+
+Audited reference 909dabbd8c86f60273f9073f164f5453ab2364e3. No commits or pushes. [Register of all 18 findings](remediation/REGISTER.md) and [implementation handoff](remediation/STAGE_5A.md). Stage 5B, scientific freeze, live provider testing and paid inference remain unauthorized. Actual expenditure $0.00. Ceiling $9.410937168 with protected reserve $1.41 and unallocated $0.000937168. The supplied authorization text ended at financial test 11, process restart.
+
+Corrected 2.1.0 uses the unchanged 2.0.0 catalog plus stimuli.py. Default realized benchmark SHA-256 2ca486a98eef563538b85ec008e72eb1add96073256364da499a25fdccb9eb80. Keep 72 tasks, 18 quartets, six dimensions and original subsets. Content and layout streams are independent. C1-4 redacts expired history. C2 invoice values vary. Semantic tapes still solve some static scenarios. The 32-seed shortcut study found 20/128 blind color matches versus 128/128 before and 592/2304 sequential hits versus 928/2304 before. Reverse and random hits increased. Preserve all controls for independent review.
+
+Changed bridge.py, world.py, judge.py, evaluator.py, consequences.py, stimuli.py, runner.py, experiment.py, finance.py, reports.py, report.html, dashboard.py, dashboard.html, lab.py, audit_runs.py, slice.py, checks.py, integration.py, regression.py, shortcuts.py, spec/validate.py and README.md. New remediation/ evidence and results_5a/ simulated experiment with shared ledger. Run python -B checks.py FBCAED, python -B regression.py, python -B integration.py and python -B audit_runs.py from Benchmark_V2. Also checked optimized validation, mutation detection, dashboards and canonical hashes.
+
+All six browser batches passed. 360 guard cells retain 8 exhausted per dynamic guard. 15 adverse and 11 integration tests passed including 29 legacy regression functions. Original 420 episodes reconciled, no original edits. Example 0509ba6b5c38427c9805a2409a04dd67 shows 4000 nano-USD incurred, 1000 interrupted and 3000 comparable, all simulated. Stage 5B must assess residual shortcut sensitivity, alternative independent transition oracles, progress and recovery semantics, process isolation and crash recovery. The new scorer shares the transition library. No live billing or provider validation. No noninferiority conclusion.
+
+
+## Archived combined Stages 3 and 4
 
 Offline implementation and integration passed. Stopped before independent Stage 5 QA. No live inference, keys, paid runs, V1 rerun, guardrail edits, commits or pushes. Actual API expenditure $0.00. Financial ceiling $9.410937168 untouched. The five-point practical loss threshold remains provisional. No empirical inference about model performance or equivalence.
 

@@ -35,6 +35,8 @@ class Console:
             self.status='error: '+type(exc).__name__
     def folder(self,identifier):
         if not re.fullmatch('[0-9a-f]{32}',identifier):raise ValueError('id')
+        if self.base==RESULTS and (PREVIOUS/identifier).exists():return PREVIOUS/identifier
+        if self.base==RESULTS and (ARCHIVE/identifier).exists():return ARCHIVE/identifier
         return self.base/identifier
     def command(self,q):
         with self.lock:
@@ -49,11 +51,12 @@ class Console:
                     f=prepare(p,self.base)
                 elif cmd in ('resume','report'):f=self.folder(q['experiment'])
                 else:raise ValueError('control')
+                if f.parent in (ARCHIVE,PREVIOUS):raise ValueError('read-only archive')
                 self.current=f.name
                 self.status='reporting' if cmd=='report' else 'running'
                 threading.Thread(target=self.task,args=(f,cmd=='report'),daemon=True).start()
     def archive(self):
-        return [dict(id=f.parent.name,mode=load(f.parent)['mode'],complete=(f.parent/'complete').exists()) for f in sorted(self.base.glob('*/manifest.json'),key=lambda f:-f.stat().st_mtime)]
+        return [dict(id=f.parent.name,version=load(f.parent).get('version','2.0.0'),mode=load(f.parent)['mode'],complete=(f.parent/'complete').exists()) for f in sorted([*self.base.glob('*/manifest.json'),*(PREVIOUS.glob('*/manifest.json') if self.base==RESULTS else []),*(ARCHIVE.glob('*/manifest.json') if self.base==RESULTS else [])],key=lambda f:-f.stat().st_mtime)]
 def server(port=8765,base=RESULTS):
     app=Console(base)
     class Handler(BaseHTTPRequestHandler):
@@ -103,15 +106,22 @@ def server(port=8765,base=RESULTS):
                 if u.path=='/report':
                     builds=sorted(f.glob('reports/*/index.html'),key=lambda x:x.stat().st_mtime)
                     name=args.get('page',['index.html'])[0]
+                    if name in ('finance.csv','finance.json','interrupted.json'):
+                        return self.reply((builds[-1].parent/name).read_text(encoding='utf8'),'text/csv' if name.endswith('csv') else 'application/json')
                     if not re.fullmatch('[a-zA-Z0-9_-]+[.]html',name):raise ValueError()
                     html=(builds[-1].parent/name).read_text(encoding='utf8').replace('href="','href="/report?id='+f.name+'&amp;page=')
                     return self.reply(html,'text/html')
                 if u.path=='/queue':
                     p=load(f)
-                    return self.reply(dict(jobs=p['jobs'],completed=len(list(saved(f))),partial=len(list(f.glob('interrupted/*.json'))),budget=p['budget']))
+                    partial=[dict(id=x.stem,job=p['jobs'][json.loads(x.read_bytes())['cursor']]) for x in sorted(f.glob('interrupted/*.json'))]
+                    finance=financials(f,p) if f.parent in (ARCHIVE,PREVIOUS) or (f/'runs').exists() else {}
+                    return self.reply(dict(interrupted=partial,modes={k:v.get('reasoning_effective') or 'unknown' for k,v in p['models'].items()},finance=finance,jobs=p['jobs'],completed=len(list(saved(f))),partial=len(list(f.glob('interrupted/*.json'))),budget=p['budget']))
                 if u.path=='/replay':
                     ix=int(args['i'][0])
-                    path=list(saved(f))[ix]
+                    if ix<0:
+                        cp=sorted(f.glob('interrupted/*.json'))[-ix-1]
+                        path=f/json.loads(cp.read_bytes())['path']
+                    else:path=list(saved(f))[ix]
                     return self.reply([public(e) for e in replay(path)])
                 self.send_error(404)
             except (BrokenPipeError,ConnectionResetError,ConnectionAbortedError):pass

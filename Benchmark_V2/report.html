@@ -6,13 +6,15 @@ a,button,select{display:inline-block;color:#095e60;background:#ebf5f3;border:non
 </style>
 <header><small>FIELDWORK / SCRIPTED SIMULATION · NO LIVE INFERENCE</small><h1>@TITLE@</h1><p>@STATUS@</p></header>
 <nav><a href="index.html">Overview</a>@NAV@</nav>
+<section><h2>Experiment ledger ? simulated USD</h2><p>All incurred = posted. Comparable episodes and excluded attempts partition that total. Interrupted is a subset of excluded. Failed and retried can overlap. Pending includes uncertain and reserved. Financial totals are never filtered.</p>
+<pre>@MONEY@</pre><a href="finance.csv">Ledger CSV</a><a href="finance.json">Ledger JSON</a><a href="interrupted.json">Interrupted attempts</a></section>
 <section id="filters"></section>
 <section><h2>Resource use · simulated USD and token proxies</h2><p class="muted">Mock token unit = one serialized character. Native reasoning and actual billing unavailable. Savings use matched L0 totals only.</p><div id="resources"></div></section>
 <section><h2>Behavior by dimension and guard</h2><div id="behavior"></div></section>
 <section><h2>Termination and paired transitions</h2><div id="stops"></div></section>
 <section><h2>Task trajectories · objective outcomes and provenance</h2><div id="list"></div></section>
 <script>
-const rows=@DATA@, el=id=>document.getElementById(id), fields=['config_id','reasoning','condition','dimension','task_id','trial_id'];
+const rows=@DATA@, el=id=>document.getElementById(id), fields=['config_id','reasoning','condition','dimension','scenario','task_id','trial_id'];
 let active=[], frames=@FRAMES@;
 for(const k of fields){let l=document.createElement('label'),s=document.createElement('select');s.id=k;l.textContent=k.replace('_',' ');s.add(new Option('All',''));for(const v of [...new Set(rows.map(r=>r[k]))].sort())s.add(new Option(v,v));s.onchange=draw;l.append(s);el('filters').append(l)}
 for(const fmt of ['CSV','JSON']){let b=document.createElement('button');b.textContent=fmt;b.onclick=()=>{if(!active.length)return;let keys=Object.keys(active[0]),csv=[keys,...active.map(r=>keys.map(k=>r[k]))].map(a=>a.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([fmt==='CSV'?csv:JSON.stringify(active)]));a.download='simulated.'+fmt.toLowerCase();a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};el('filters').append(b)}

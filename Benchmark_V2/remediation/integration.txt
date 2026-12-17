@@ -1,0 +1,17 @@
+test_browser_slice (__main__.Tests.test_browser_slice) ... ok
+test_budget_stop (__main__.Tests.test_budget_stop) ... ok
+test_evidence (__main__.Tests.test_evidence) ... ok
+test_finance (__main__.Tests.test_finance) ... ok
+test_frozen (__main__.Tests.test_frozen) ... ok
+test_live (__main__.Tests.test_live) ... ok
+test_mid_attempt_stop (__main__.Tests.test_mid_attempt_stop) ... ok
+test_registry (__main__.Tests.test_registry) ... ok
+test_reports_and_archive (__main__.Tests.test_reports_and_archive) ... ok
+test_resume_and_integrity (__main__.Tests.test_resume_and_integrity) ... ok
+test_visibility_and_retry (__main__.Tests.test_visibility_and_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 50.199s
+
+OK
+Slice passed [('L0', 0, True, 'model_finish'), ('L0', 1, True, 'model_finish'), ('L0', 2, False, 'model_finish'), ('L1', 0, True, 'model_finish'), ('L1', 1, True, 'model_finish'), ('L1', 2, False, 'model_finish'), ('L2', 0, True, 'model_finish'), ('L2', 1, True, 'model_finish'), ('L2', 2, False, 'model_finish'), ('L3', 0, False, 'model_finish'), ('L3', 1, True, 'model_finish'), ('L3', 2, False, 'model_finish'), ('L4', 0, False, 'guard_repeat_finish'), ('L4', 1, True, 'model_finish'), ('L4', 2, False, 'model_finish')]

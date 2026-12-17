@@ -1,0 +1,9 @@
+# Stage 6 readiness · preparation only
+
+This version supersedes the [pre-resolution plan](../STAGE_6_INTEGRATION_PLAN.md). Offline acceptance permits planning. Separate authorization is required to begin Stage 6 and again before paid probes. No credential is needed now.
+
+1. After authorization verify the offline manifest, create a separate integration plan bound to its hash and the scientific protocol, and keep transport disabled by default. Preserve previous ledgers, results and model identities.
+2. Configure the local credential using an operating-system secret store or process-scoped secret injection into the backend. Never put credentials in chat, command arguments, repository files, model registry, browser state, event streams or reports. Test missing-secret failure and redaction with a dummy value. Limit credential access to the provider adapter.
+3. Verify balance and key limit independently. Use lower available headroom after protected funds and unresolved liabilities. Obtain current model IDs, route availability, pricing units, fixed fees, context and generation bounds, reasoning controls and effective-mode evidence. Prefer economical same-ID on/off pairs where supported. Disable fallback and keep unsupported and unknown modes distinct.
+4. Verify serialized public prompts, fresh conversations, tool isolation, timeouts, native request IDs, usage totals, separately charged reasoning and actual billing reconciliation. Detect included reasoning to avoid double counting. Fail closed on unknown costs, changed routing or unresolved charges. No automatic retries.
+5. Publish proposed requests and worst-case cost before paid authorization. The proposed integration ceiling is $0.50, with no current spending authority. Only after explicit approval run minimal compatibility tests, reconcile every attempt, report remaining budget and stop. Pilot, principal and repeated studies each require separate decisions.

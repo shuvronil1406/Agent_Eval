@@ -38,30 +38,42 @@ label{display:block;margin-top:9px}select,input{display:block;width:100%;margin:
 <p id="decision">Waiting for a decision</p><p id="terminal"></p></article>
 <article><h2>Recording library</h2><select id="archive"></select>
 <div style="display:flex;gap:6px"><select id="pickmodel"></select><select id="pickguard"></select></div>
+<select id="pickreason"></select><select id="pickdim"></select><select id="picktask"></select><select id="picktrial"></select>
 <select id="attempt"></select>
 <button id="load" class="primary">Replay</button><button id="first">Restart</button><button id="prev">Previous</button><button id="next">Next</button><button id="play">Play</button><button id="hold">Pause</button>
 <select id="speed"><option value="2000">0.5×</option><option value="1000" selected>1×</option><option value="500">2×</option><option value="200">5×</option></select>
 <p id="cursor"></p><button id="generate">Build reports</button><a id="open" target="_blank">View reports</a>
-<details><summary>Queue and checkpoints</summary><pre id="queue"></pre></details>
+<details open><summary>Simulated ledger ? all attempts</summary><pre id="money"></pre></details><details><summary>Queue and checkpoints</summary><pre id="queue"></pre></details>
 </article></section>
 <section><article><h2>Resources · simulated</h2><div id="metrics"></div><small>Token proxies use character counts. Native reasoning unavailable.</small></article>
 <article><h2>Event inspector</h2><div id="events"></div></article></section></main>
 <script>
 const $=id=>document.getElementById(id), val=id=>$(id).value, put=(id,v)=>$(id).textContent=v, option=(id,v,label)=>$(id).add(new Option(label||v,v));
-let cfg,archive=[],jobs=[],frames=[],at=0,timer,watch=true,liveId='',last='',metrics={},log=[],current='',status='';
+let modes={},interrupted=[],cfg,archive=[],jobs=[],frames=[],at=0,timer,watch=true,liveId='',last='',metrics={},log=[],current='',status='';
 async function get(path){let r=await fetch(path);if(!r.ok)throw Error('Recording unavailable or incomplete');return r.json()}
 window.onunhandledrejection=e=>put('notice',e.reason.message);
 async function refresh(id){
-archive=await get('/archive');$('archive').replaceChildren();for(const a of archive)option('archive',a.id,a.mode+' · '+a.id.slice(0,10)+(a.complete?' · complete':' · incomplete'));
+archive=await get('/archive');$('archive').replaceChildren();for(const a of archive)option('archive',a.id,a.version+' / '+a.mode+' · '+a.id.slice(0,10)+(a.complete?' · complete':' · incomplete'));
 if(id&&archive.some(x=>x.id===id))$('archive').value=id;
 if(val('archive'))await choose()}
+async function ledger(id){
+ if(!id)return;
+ let q=await get('/queue?id='+id);
+ if(id===val('archive'))put('money',JSON.stringify(q.finance,null,2));
+}
 async function choose(){
 let id=val('archive'),q=await get('/queue?id='+id);
-put('queue',q.completed+' / '+q.jobs.length+' completed · '+q.partial+' interrupted\n'+q.jobs.map((j,i)=>(i<q.completed?'✓ ':'· ')+j.join(' / ')).join('\n'));
+modes=q.modes;interrupted=q.interrupted;put('money',JSON.stringify(q.finance,null,2));put('queue',q.completed+' / '+q.jobs.length+' completed · '+q.partial+' interrupted\n'+q.jobs.map((j,i)=>(i<q.completed?'✓ ':'· ')+j.join(' / ')).join('\n'));
 jobs=q.jobs.slice(0,q.completed);
-for(let [field,n] of [['pickmodel',2],['pickguard',3]]){$(field).replaceChildren();option(field,'',n===2?'All models':'All guardrails');for(let k of new Set(jobs.map(j=>j[n])))option(field,k)}
+for(const [field,key] of Object.entries(filters)){$(field).replaceChildren();option(field,'','All / '+field.slice(4));for(let k of new Set([...jobs,...interrupted.map(a=>a.job)].map(key)))option(field,k);$(field).onchange=picks}
 picks();$('open').href='/report?id='+id}
-function picks(){$('attempt').replaceChildren();jobs.forEach((j,i)=>{if((!val('pickmodel')||j[2]===val('pickmodel'))&&(!val('pickguard')||j[3]===val('pickguard')))option('attempt',String(i),j[1]+' · '+j[2]+' · '+j[3]+' · trial '+j[0])})}
+const filters={pickmodel:j=>j[2],pickguard:j=>j[3],pickreason:j=>modes[j[2]],pickdim:j=>j[1][0],picktask:j=>j[1],picktrial:j=>String(j[0])};
+function picks(){
+ $('attempt').replaceChildren();
+ function add(j,i,label){if(Object.entries(filters).every(([field,key])=>!val(field)||val(field)===key(j)))option('attempt',String(i),label+j[1]+' · '+j[2]+' · '+j[3]+' · trial '+j[0])}
+ interrupted.forEach((a,i)=>add(a.job,-1-i,'Interrupted '+a.id.slice(0,8)+' / '));
+ jobs.forEach((j,i)=>add(j,i,''))
+}
 $('archive').onchange=choose;$('pickmodel').onchange=$('pickguard').onchange=picks;
 function showFrame(f){
 put('goal',f.goal);put('scene',f.visible_state);put('message',f.feedback);
@@ -77,7 +89,7 @@ if(k==='response_received')metrics['Request ms']=e.inference_ms.toFixed(3);
 if(k==='usage_recorded'){metrics.Input=(metrics.Input||0)+e.input_tokens;metrics.Output=(metrics.Output||0)+e.output_tokens;metrics['Task USD']=((+metrics['Task USD']||0)+Number(e.simulated_usd)).toFixed(6)}
 if(k==='objective_progress')metrics.Effect=e.class;
 if(k==='task_terminated')put('terminal',e.cause+' · objective '+(e.objective_success===null?'unknown':e.objective_success?'met':'unmet'));
-if(k==='checkpoint_created'){let done=Number(!log.some(x=>x.event_type==='run_interrupted'));metrics['Run USD']=e.posted_usd;metrics.Remaining=e.remaining_usd;metrics.Completed=e.queue_counts.completed+done;metrics.Pending=Math.max(0,e.queue_counts.pending-done)}
+if(k==='checkpoint_created'){let done=Number(log.some(x=>x.event_type==='task_terminated'&&x.objective_success!==null));metrics['At checkpoint USD']=e.posted_usd;metrics.Remaining=e.remaining_usd;metrics.Completed=e.queue_counts.completed+done;metrics.Pending=Math.max(0,e.queue_counts.pending-done)}
 }
 function render(){
 $('metrics').replaceChildren();for(let [k,v] of Object.entries(metrics)){let block=document.createElement('div'),b=document.createElement('b');block.textContent=k;b.textContent=v;block.append(b);$('metrics').append(block)}
@@ -100,7 +112,7 @@ for(let s of new Set(cfg.tasks.map(k=>k.slice(0,2))))option('scenario',s);for(le
 await refresh();
 let stream=new EventSource('/stream');stream.onmessage=async msg=>{let x=JSON.parse(msg.data);put('badge',x.status);
 if(x.gap)put('notice','Gap in live stream. Use sealed replay for complete frames.');
-if(watch&&x.events.length){x.events.forEach(accept);render();put('source','Live stream · scripted')}
+if(watch&&x.events.length)put('cursor','Observer lag ms '+Math.max(0,Date.now()-Date.parse(x.events.at(-1).utc)));if(watch&&x.events.some(e=>e.event_type==='checkpoint_created'))ledger(x.id);if(watch&&x.events.length){x.events.forEach(accept);render();put('source','Live stream · scripted')}
 if(status!==x.status){status=x.status;if(x.id)await refresh(x.id)}};
 }init()
 </script></html>

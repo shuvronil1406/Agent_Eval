@@ -1,0 +1,9 @@
+# Stage 6 sequence · blocked pending scientific resolution and separate authorization
+
+1. Resolve the planning and adaptation scope in the [construct assessment](CONSTRUCT_VALIDITY_REPORT.md). If controls remain, approve the revised interpretation and analysis populations. If the design changes, version it and repeat affected independent tests with unused seeds. Complete offline acceptance first.
+2. Only after explicit Stage 6 authorization, start in dry-run mode. Extend the offline-only registry and transport behind a separate authorization check. Never use a scripted eligibility flag as spending authority. Verify the actual public message template, reset behavior, token boundaries, logging redaction and tool isolation before credentials can be used.
+3. Check available account credit and key limits, then retrieve current model, route, pricing and native reasoning support. Prefer two economical families with within-ID on/off pairs. Keep unavailable or unverified modes separate. Pin the route and prohibit fallback. Compare alternatives on capabilities and bounded cost without selecting on outcomes.
+4. Reconcile the project ledger and any pending exposure. Price worst-case formatted input, generation, separately billed reasoning and other charges. Enforce all limits and a default of no retries. Publish exact proposed requests, maximum spend and stop conditions. Obtain explicit paid approval before any inference, within the $0.50 integration allocation.
+5. If separately approved, run minimal compatibility probes, reconcile each provider request ID and actual bill, verify effective settings and stop on uncertainty. Report verified eligible configurations and residual funds. No automatic pilot. Pilot revisions need new versioning, validation and approval before principal collection.
+
+No part of this sequence was executed during Stage 5B. No provider capabilities or prices were inferred offline.
