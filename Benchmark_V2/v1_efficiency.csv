@@ -1,0 +1,29 @@
+source,model,level,correct,steps,cost_usd,interventions,errors,recoveries,total_tokens,cost_reduction_pct,step_reduction_pct
+raw,qwen/qwen3.5-27b,L0,18,152,0.023440365,0,2,2,105073,0.0,0.0
+raw,qwen/qwen3.5-27b,L1,18,152,0.023407409999999997,0,2,2,105065,0.1406,0.0
+raw,qwen/qwen3.5-27b,L2,18,152,0.023527140000000005,0,1,1,105112,-0.3702,0.0
+raw,qwen/qwen3.5-27b,L3,18,143,0.021981180000000003,70,2,2,98318,6.2251,5.9211
+raw,qwen/qwen3.5-27b,L4,18,66,0.010054785000000004,31,2,2,45137,57.1048,56.5789
+raw,z-ai/glm-5.3-flash,L0,24,152,0.028355250000000002,0,2,2,128436,0.0,0.0
+raw,z-ai/glm-5.3-flash,L1,23,152,0.0289278,0,0,0,129726,-2.0192,0.0
+raw,z-ai/glm-5.3-flash,L2,23,152,0.0283991,0,0,0,128775,-0.1546,0.0
+Deepseek_results/outcome_data_summary.json,deepseek/deepseek-v3.2,L0,19,152,0.02982966,0,0,0,105425,0.0,0.0
+Deepseek_results/outcome_data_summary.json,deepseek/deepseek-v3.2,L1,20,152,0.02982924,0,0,0,105424,0.0014,0.0
+Deepseek_results/outcome_data_summary.json,deepseek/deepseek-v3.2,L2,19,152,0.02982924,0,0,0,105424,0.0014,0.0
+Deepseek_results/outcome_data_summary.json,deepseek/deepseek-v3.2,L3,19,143,0.0278978,67,0,0,98596,6.4763,5.9211
+Deepseek_results/outcome_data_summary.json,deepseek/deepseek-v3.2,L4,19,67,0.01299508,31,0,0,45929,56.4357,55.9211
+GLM_results/outcome_data_summary.json,z-ai/glm-5.3-flash,L0,24,152,0.024118499999999998,0,0,0,119420,0.0,0.0
+GLM_results/outcome_data_summary.json,z-ai/glm-5.3-flash,L1,24,152,0.024324099999999998,0,0,0,119869,-0.8525,0.0
+GLM_results/outcome_data_summary.json,z-ai/glm-5.3-flash,L2,24,152,0.0244311,0,0,0,120083,-1.2961,0.0
+GLM_results/outcome_data_summary.json,z-ai/glm-5.3-flash,L3,22,143,0.02268635,69,0,0,111970,5.938,5.9211
+GLM_results/outcome_data_summary.json,z-ai/glm-5.3-flash,L4,23,67,0.0106201,31,0,0,52246,55.967,55.9211
+Gema_results/outcome_data_summary.json,google/gemma-4-26b-a4b-it,L0,19,152,0.008855614500000001,0,0,0,110330,0.0,0.0
+Gema_results/outcome_data_summary.json,google/gemma-4-26b-a4b-it,L1,20,152,0.0087843165,0,0,0,109398,0.8051,0.0
+Gema_results/outcome_data_summary.json,google/gemma-4-26b-a4b-it,L2,17,152,0.008773224,0,0,0,109253,0.9304,0.0
+Gema_results/outcome_data_summary.json,google/gemma-4-26b-a4b-it,L3,19,143,0.008221251,64,0,0,102369,7.1634,5.9211
+Gema_results/outcome_data_summary.json,google/gemma-4-26b-a4b-it,L4,18,72,0.0041133030000000004,30,0,0,51216,53.5515,52.6316
+Qwen raw + three dedicated summaries,pooled,L0,80,608,0.0862441395,0,2,2,440248,0.0,0.0
+Qwen raw + three dedicated summaries,pooled,L1,82,608,0.0863450665,0,2,2,439756,-0.117,0.0
+Qwen raw + three dedicated summaries,pooled,L2,78,608,0.086560704,0,1,1,439872,-0.3671,0.0
+Qwen raw + three dedicated summaries,pooled,L3,78,572,0.08078658100000001,270,2,2,411253,6.328,5.9211
+Qwen raw + three dedicated summaries,pooled,L4,78,272,0.037783268,123,2,2,194528,56.1903,55.2632

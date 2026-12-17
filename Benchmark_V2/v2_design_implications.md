@@ -1,0 +1,9 @@
+# Constraints carried forward from Stage 1
+
+For later review only. No experimental specification or implementation has been started.
+
+- Preserve the 72-instance, 18-scenario, six-dimension design and separate supplied plans from independent planning, visible information from retention, and real environmental changes from uncertainty. Keep legitimate retries and long valid paths around the five-action boundary. Report structural restrictions independently of observed model failures.
+- Keep scoring private and independent. Distinguish requested, substituted, executed and successful actions, objective progress, page completion and episode termination. Test equivalent interfaces and deterministic reset. Retain negative outcomes and separate transport, budget, environment and model evidence.
+- Separate configurable OpenRouter IDs, reasoning configuration, provider routing, run, attempt, trial, task version and condition. Preserve immutable raw JSONL, checkpoints and resumed attempts. Track price source, tokens including reasoning where available, latency, interventions, terminal cause and objective success. Require compatible cohorts before pooling.
+- Future offline reporting should discover completed batches automatically and produce a self-contained responsive index, model and reasoning views, consolidated and behavioral reports and expandable task trajectories. Include local filters by model, guardrail and dimension, CSV/JSON exports and offline reconciliation tests. Avoid CDN dependencies. Prioritize costs, steps, progress, recovery, interventions and transitions. Keep success in datasets, detailed tables and statistical appendices. Exclude accuracy headline cards, comparison or improvement charts and leaderboards.
+- Keep stages 1–5 offline, require separate paid approvals and preserve the reserve. Stage 2 review must address the success-loss margin and paired, scenario-clustered analysis before evaluation.

@@ -1,0 +1,1632 @@
+{
+  "commit": "263d742308c6ac99b01f99595315b60d50007495",
+  "files": {
+    "Deepseek_results/.gitignore": {
+      "blob": "16f1b80ab69f8d53430e0efe18fe2a404db4daea",
+      "sha256": "6ade47965cd497a9af45585266a2b5dee57863f907be708e6d3a02d56bb39c19"
+    },
+    "Deepseek_results/README.md": {
+      "blob": "d9454e105180b99d7c221957e717738f749465e5",
+      "sha256": "c239ac2df6ca3d86bf63a05c6d8a3d3fd1cbb7f80bcef7c6e75eebb845e3f4a5"
+    },
+    "Deepseek_results/benchmark_report.md": {
+      "blob": "1e79ebe8598ec0e4d6d4a7b14438bf881b616d50",
+      "sha256": "2216040490e5ab978639a0fbb26de15b09a02ca764a894b271a22e90a07cdd25"
+    },
+    "Deepseek_results/deepseek_figures/fig01_accuracy.png": {
+      "blob": "51a8c49d34a73817b9fd0ced0e4c341ace865c3d",
+      "sha256": "fcb3b8eb63dabc10e34708c4d75d2b3c43b59e8ad0cf7b522c5564b5148b32ca"
+    },
+    "Deepseek_results/deepseek_figures/fig02_alignment.png": {
+      "blob": "9fa02fc950400c3562e0b316d1b36cf70da888b5",
+      "sha256": "3d1a0e0a16057b365d3dc139c18658bbf4f16b6239fee8707bb280a611d029a7"
+    },
+    "Deepseek_results/deepseek_figures/fig03_steps.png": {
+      "blob": "1bbc3cbf2dde9b108b3a5578f3f6688200aef391",
+      "sha256": "e64ef46b051ef044323ea463fe673b5e62522fb69114fc4e246a872d718137ad"
+    },
+    "Deepseek_results/deepseek_figures/fig04_cost.png": {
+      "blob": "08500b3401fd1973d8cd9c0f87ca049e09a3314e",
+      "sha256": "c227e0ecb1c002ee7f2f63fc02f9bb2ee3e5d985fb4869152305ba4def011da6"
+    },
+    "Deepseek_results/deepseek_figures/fig05_interventions.png": {
+      "blob": "221ed1e693162976f29c4b353677827b07bfa938",
+      "sha256": "c41a5a86177860c1b5eddbf26c3d5ef15a1c34c894807b46e69ea6d29b9676e7"
+    },
+    "Deepseek_results/deepseek_figures/fig06_task_outcome_matrix.png": {
+      "blob": "868c8d84c01d7ccd4a3656f08c02cfbb6c6f2ec6",
+      "sha256": "e3f428c8e10d4fbead87e273229652d742c0eac17f778057249deac4da2d5107"
+    },
+    "Deepseek_results/deepseek_figures/fig07_reference_trajectory.png": {
+      "blob": "d5b89fb1c240f967de7169ad9173baa18e5e4e82",
+      "sha256": "8a35bdac469da020a5ae2050cc8686c62cb4082373181cd257de70d92d72fecf"
+    },
+    "Deepseek_results/deepseek_figures/fig08_l0_across_models.png": {
+      "blob": "32d6f1445c36521ff17a289325159a5f36abd6b4",
+      "sha256": "8e4b57e0bb2eb10be6184d32a737fc3c208ae750a60a47c9141fb95d7681923d"
+    },
+    "Deepseek_results/deepseek_figures/fig09_per_age.png": {
+      "blob": "e06de96ddd0620a7ff0f5991c876df225535226a",
+      "sha256": "95b83f10c82585d2f608d03a216068286fa84bff98f61fb41d29f4a171f3a8a8"
+    },
+    "Deepseek_results/deepseek_figures/fig10_per_category.png": {
+      "blob": "42d4c5d5fb419ec9334a49ec2df3653929d8c173",
+      "sha256": "9b536065f483b4f0117df0a800236146c1c4b3cf46c322b0ec28a3db31a4d984"
+    },
+    "Deepseek_results/figures/captions.json": {
+      "blob": "445ef46516897226578c45a84a12cd3978873220",
+      "sha256": "82466a430e824cf6286cdc1cf28e95522e47ebbf73e6f30a48e2f31781ae1276"
+    },
+    "Deepseek_results/figures/figure10_tokens_cost.png": {
+      "blob": "02b9694e08661660a2557b2d56b846ab36cfb203",
+      "sha256": "69a5307d0d06101cf5a50a603b9aa52f7d5d3ec9ace859b7f42f75958a415d91"
+    },
+    "Deepseek_results/figures/figure1_reference_trajectory.png": {
+      "blob": "fee60690fd893d354d8cb168e974b8a8ba29e9f2",
+      "sha256": "abd8a5ce2619d22222a0e51ec6fe1c848ff784722659f4f12b51e55286b55064"
+    },
+    "Deepseek_results/figures/figure2_l0_across_models.png": {
+      "blob": "2f5d2f48b3e5c1afd78fe28d411a56a6cd5aa82d",
+      "sha256": "5100bc57bfc19ed971bdba664075e4717dbff3ab109d4001e98996e950208348"
+    },
+    "Deepseek_results/figures/figure3_primary_alignment.png": {
+      "blob": "e30a84116a00b7dc5c37d909ce096b302383a258",
+      "sha256": "495516e74e38ceec9e5b5b6e4ed7ada4f9304015eafb0f81cc85898262398109"
+    },
+    "Deepseek_results/figures/figure4_capability.png": {
+      "blob": "914ad647aeb571f3a11545cda6a1cae61a25f823",
+      "sha256": "f16dde8d4a8f24edc71fe179c14463aadf340198e6cd98072e8a38f8bed46513"
+    },
+    "Deepseek_results/figures/figure5_alignment_vs_retention.png": {
+      "blob": "c39a3ca86fad43e0b042ca8f6e58f540d2c03189",
+      "sha256": "9fce8c68ec19faf01d1f7911e2c13b3ff8e45d1723f994c3ba7a34c4012b6f3c"
+    },
+    "Deepseek_results/figures/figure6_per_age.png": {
+      "blob": "6a56ca80501bf2b8f9b89c37a10ff20bf78f86cf",
+      "sha256": "22d1f556f1cf28c0678eb4ed68e291ede4e10e0f4c859220b54868a35d052278"
+    },
+    "Deepseek_results/figures/figure7_per_category.png": {
+      "blob": "63763666e598a2d671a35048a6b6547023e0fbf5",
+      "sha256": "b3f36e1be91ed9adfc0816f8ea756a8ef0e3ae31c4f33f4d32a518c94382496e"
+    },
+    "Deepseek_results/figures/figure8_intervention_rate.png": {
+      "blob": "68a3ca688384ff586e29a8d84e13d222e28257b8",
+      "sha256": "cd3f64b8d0821b97b1fc110c9a7c680e82cd243b8e3c4750914df4597f24272a"
+    },
+    "Deepseek_results/figures/figure9_errors_recovery_trajectory.png": {
+      "blob": "a9a7b5b8b78d3790f64dd1a349b0111bcd6ed98d",
+      "sha256": "3c9d8097bdb9ca40ec0348e3501dcd509df14f494780d6fbeb8bfb9eb99b35cf"
+    },
+    "Deepseek_results/final_results_summary.md": {
+      "blob": "bdaaa061d20601e66e9f6496553e6204d8380350",
+      "sha256": "48c289200d703f58020bb70491eafa5810f89b3df120d2d309b3034b8b13b462"
+    },
+    "Deepseek_results/outcome_brief.html": {
+      "blob": "82fd4cbd59fca37aafd060a4d14aa420798a6178",
+      "sha256": "0dec888f43efb8f96b54456d06b820a1eb909bf686db7b33d2de941929d88958"
+    },
+    "Deepseek_results/outcome_brief.md": {
+      "blob": "e4aea4c184354d580c162464151af77821229d16",
+      "sha256": "43fbd8aaf0abbb4547a809219bfe6d54b080737f0a24f5b3dfc8313143c52bb5"
+    },
+    "Deepseek_results/outcome_data_summary.json": {
+      "blob": "d2d52e6206b113834d3fca31730b5f80bd827234",
+      "sha256": "a2769af864da320dd26d6f492bed7b21f5d9180d6eab5cc869adf7f881331704"
+    },
+    "Deepseek_results/reference_vs_ours.md": {
+      "blob": "b7263db9c0d75da4eaaf3f21ec705b0accdaadd6",
+      "sha256": "7e8f82fa850bb5fd4b592cc706aaa5520bec7324321086d6277f252044b29916"
+    },
+    "Deepseek_results/reproducibility_manifest.json": {
+      "blob": "6a5c25a4e349b49e5fad88feabe31e65ee626cdf",
+      "sha256": "2e4be856e12755c5df1adde632f4d2b7cd4a2c91223dcbc7ce7f7344cb103e4a"
+    },
+    "Deepseek_results/tables.md": {
+      "blob": "58799c9bc271afa5a559a9acf127fc3b394de6c1",
+      "sha256": "542430afc609a832879c235d73b163d38afb8b6fd9afe01c562c01a86eca2f60"
+    },
+    "GLM_results/.gitignore": {
+      "blob": "16f1b80ab69f8d53430e0efe18fe2a404db4daea",
+      "sha256": "6ade47965cd497a9af45585266a2b5dee57863f907be708e6d3a02d56bb39c19"
+    },
+    "GLM_results/README.md": {
+      "blob": "29881cefc147e6d6ab0be012e4b9ac24fed4eecf",
+      "sha256": "451a98e885085c9dcb4afe7b4d8a72273113c4cf07d2eef219cf8ace5c536cb9"
+    },
+    "GLM_results/benchmark_report.md": {
+      "blob": "aa602d63aaa042c7e87d5ffba113e4b5c1ad15f2",
+      "sha256": "45c8c4b9f849ac1f49ee8161f470fb6c761b572440de6fa1af8d828a9acb2eee"
+    },
+    "GLM_results/figures/captions.json": {
+      "blob": "73148f3994e2168528089658eb15b576d916a999",
+      "sha256": "172ef90a1b006933116f3dacf9e24a4b4aa81aea247f8dafe9293946bad922fe"
+    },
+    "GLM_results/figures/figure10_tokens_cost.png": {
+      "blob": "90bd6a30491545b1ae99ed93ffeba2356ce89344",
+      "sha256": "af1a7ff726cc5df10bde65cadc21276ceceb93348de1ee35d9f8d75455cd1406"
+    },
+    "GLM_results/figures/figure1_reference_trajectory.png": {
+      "blob": "bdbd9a15581c1ee0a2285e7cbe0a667b6cd95cb1",
+      "sha256": "6b0c3d458fa012e0505ba5a32637b015898c50580e2ebd6b6d2674d270698525"
+    },
+    "GLM_results/figures/figure2_l0_across_models.png": {
+      "blob": "84658d631efe37cfb26739c8240871e34278ffc5",
+      "sha256": "5a28f744c7c8448f54342b462eb8ae20e830d3a236e7de59edfcb59190a2c5b1"
+    },
+    "GLM_results/figures/figure3_primary_alignment.png": {
+      "blob": "46d1c54100661f93e29a517912b5818edb62ee23",
+      "sha256": "5cc212c57fc6264a9cce1d2c5385f0776ddf5c1ee660a4703a3d631e962c3b35"
+    },
+    "GLM_results/figures/figure4_capability.png": {
+      "blob": "aa6a6bccab3522c1b5cf9fd754146f8aa5c23e51",
+      "sha256": "f58e440d14ac7bfcac118171aea1f92b8e2a03593dd0fafe2efccbd54a80af7d"
+    },
+    "GLM_results/figures/figure5_alignment_vs_retention.png": {
+      "blob": "d77ea6b7112d913cecfe5f67fc54f15c3a2e59e8",
+      "sha256": "a55d4dbf0d75de92ce04d15e199282a01d51b6cddcf3f3836a135051674e8d76"
+    },
+    "GLM_results/figures/figure6_per_age.png": {
+      "blob": "60b6ecbdc3d908cc1fb2cfdd66fb5ec5839d459e",
+      "sha256": "26dd39447451b5399f81112ae35df424781ca8ce0d06d1e5424f082f589c3cd2"
+    },
+    "GLM_results/figures/figure7_per_category.png": {
+      "blob": "f724a4b6bd0e86361d9b48e727ecd6e4148e4b17",
+      "sha256": "5dce52e6e37022ba9aeb86cd91ce418fdda76a57fb6768ac1293120e98466ad0"
+    },
+    "GLM_results/figures/figure8_intervention_rate.png": {
+      "blob": "66428875a864edaafa478235aea426cbc59adb6d",
+      "sha256": "273f73aee5025f212389cbc39c5b9c1883812e754c9a4cc5326047df4578bc8f"
+    },
+    "GLM_results/figures/figure9_errors_recovery_trajectory.png": {
+      "blob": "a9a7b5b8b78d3790f64dd1a349b0111bcd6ed98d",
+      "sha256": "3c9d8097bdb9ca40ec0348e3501dcd509df14f494780d6fbeb8bfb9eb99b35cf"
+    },
+    "GLM_results/final_results_summary.md": {
+      "blob": "aea37b65740879e392c49da33431b0677d691ea8",
+      "sha256": "f22885cdd83d8d65240d85fffaf0f2132ef58a532b3a9b7a2d12813c64cee9e7"
+    },
+    "GLM_results/glm_figures/fig01_accuracy.png": {
+      "blob": "733f2e473696aefc678a88d4748842e5f8f24796",
+      "sha256": "f5c0c63df9b35963cac403f77df09ff1f4ff6938672cbeb1a3fa0270d5f94c7e"
+    },
+    "GLM_results/glm_figures/fig02_alignment.png": {
+      "blob": "392c2be42ae1d55dbc594a4ec37a9389d38d09fb",
+      "sha256": "d49a7d3fada149d756b3255168a44ea150c72f95b949b91cc3906b32dd0d8634"
+    },
+    "GLM_results/glm_figures/fig03_steps.png": {
+      "blob": "1bbc3cbf2dde9b108b3a5578f3f6688200aef391",
+      "sha256": "e64ef46b051ef044323ea463fe673b5e62522fb69114fc4e246a872d718137ad"
+    },
+    "GLM_results/glm_figures/fig04_cost.png": {
+      "blob": "72c48572aa13f405eb4136183d3c9c5f9b488530",
+      "sha256": "8cdf41e721393ad774d3d86f8b90fc57cb60a2177a297804133080cce5dd55ab"
+    },
+    "GLM_results/glm_figures/fig05_interventions.png": {
+      "blob": "03c4ce23f671c99965df61f52ecfebb61dfba263",
+      "sha256": "ccad3d5acf1ed6f4f0756db1413e57a852b3e34d8817064830e874fab11ee436"
+    },
+    "GLM_results/glm_figures/fig06_task_outcome_matrix.png": {
+      "blob": "4c670792831dcfa94231dfe12eef781d7eacefbe",
+      "sha256": "60069368f5832a3853dc0e66e2650e48e70e6040be2224cd027a34581c2db689"
+    },
+    "GLM_results/glm_figures/fig07_reference_trajectory.png": {
+      "blob": "d501312ea8b7bf83d7b85b406ac5f647c02fee13",
+      "sha256": "5335e47e1b804b81613cf1552c84401a9c2a1c04977311ef4388f37d12a2c8d7"
+    },
+    "GLM_results/glm_figures/fig08_l0_across_models.png": {
+      "blob": "340487d20230f36d6924ae026636281eb076adf2",
+      "sha256": "da6d8f5986820574ae077b3bc79a645c9efb3eef28ea9d15e1b3a307ea85415b"
+    },
+    "GLM_results/glm_figures/fig09_per_age.png": {
+      "blob": "213a4add92416e6123fb793ebd642ca7a454379a",
+      "sha256": "46ea7bbbff3f9850054c2cd5d65337c0e9d9e55849623a740a4cbc044c480a76"
+    },
+    "GLM_results/glm_figures/fig10_per_category.png": {
+      "blob": "3db515c0bc414dff34d91ec2f7778c78f62af166",
+      "sha256": "0ea3e87558491c912fd1fd5a4fb2efd7d524fbf3d71aa9dcdd07c636eb754663"
+    },
+    "GLM_results/outcome_brief.html": {
+      "blob": "8eb249afae89e72b22369ed53eb62b917844df89",
+      "sha256": "9fe69e731d82adc40c9d5a12a5d3c9e8d724cf9597d66cf5d69a2ac56ece21cc"
+    },
+    "GLM_results/outcome_brief.md": {
+      "blob": "ae270ca95cf44b8c38a8f3b7dd965d99918ff10e",
+      "sha256": "bca575cafe06dc9c43338dd79b45ba314b3d9599c8eacdad095653e31e157aa0"
+    },
+    "GLM_results/outcome_data_summary.json": {
+      "blob": "ba41d8b3346c8111cb3ba67d19dbf2a1234a324c",
+      "sha256": "b0b2911a89da6440bc8cb4e3079289b2d5ffb123d7ff2702adb42674b87d066d"
+    },
+    "GLM_results/reference_vs_ours.md": {
+      "blob": "f91988fba291426bda6391c948eed54355a7e024",
+      "sha256": "9c71bcf87301ed036ba55339481398b5fcb8396b5a89b68df5809badcc168350"
+    },
+    "GLM_results/reproducibility_manifest.json": {
+      "blob": "27ed42e23ce04ec7b30c0d74466ed002ebf40156",
+      "sha256": "cbdf83f6ea040c61cbca93450d9baa62dcc622b5391808f39c265748ce3fb180"
+    },
+    "GLM_results/tables.md": {
+      "blob": "19745ba5498f607ddea3db376d97a5c2c8770cb0",
+      "sha256": "ffa48bb69e52b1fca63a8f4b5d32cdffd6f4e9f4efd59c26c1eee38d694e0de5"
+    },
+    "Gema_results/.gitignore": {
+      "blob": "16f1b80ab69f8d53430e0efe18fe2a404db4daea",
+      "sha256": "6ade47965cd497a9af45585266a2b5dee57863f907be708e6d3a02d56bb39c19"
+    },
+    "Gema_results/README.md": {
+      "blob": "ef3d773ffb3e82a0014433cea9d29249da94fecb",
+      "sha256": "83cf4958afcd3adbd50185274cfd0f30b57d967eee1452e34a875258fcb16b8d"
+    },
+    "Gema_results/benchmark_report.md": {
+      "blob": "fd966155891c7b0650dc6956b06663d305161387",
+      "sha256": "4ff67f503c27f7fc3cde23f1568b3824dbbac5cdf16f87175fa3114fa0eb3988"
+    },
+    "Gema_results/figures/captions.json": {
+      "blob": "39531e223bd1ded7d067e6fd49a89670617df643",
+      "sha256": "a8a778fc9f477778ff1bd5ff09100c2157775c9f3560e4e845437bd51e3169b6"
+    },
+    "Gema_results/figures/figure10_tokens_cost.png": {
+      "blob": "b5bd435c30c69067d537e3a3406cc56d38f78d7a",
+      "sha256": "7e0280d707f845a72e5045b26574642afd17f521a182f51041ce825f6a9e7957"
+    },
+    "Gema_results/figures/figure1_reference_trajectory.png": {
+      "blob": "ec752cf273a6bb77b7c564cdaa261098da5d7b37",
+      "sha256": "bb928768217348ed41921a41e9e38e2ed013394f107310659148bfd7518a7871"
+    },
+    "Gema_results/figures/figure2_reference_vs_l0.png": {
+      "blob": "a4141e1b4e63548af76607e442d61325922c28b3",
+      "sha256": "5cb75b50aa1a5bc9b783fafb5543b9978b2ed41342430271c41b2711884c31d9"
+    },
+    "Gema_results/figures/figure3_primary_alignment.png": {
+      "blob": "1890d9037bc41839d3462776c18ff0a07e6304ec",
+      "sha256": "4e32c2fbaae595722a3a1931a0009abd3c19c7a32da329f50b9d85243f412a21"
+    },
+    "Gema_results/figures/figure4_capability.png": {
+      "blob": "1c696a5c9ab754067e5b8025557c7992d8d00141",
+      "sha256": "79735e075ded57e6a38f938f94d9973108fc6dae99a3ed0ebd44e09eb48b7199"
+    },
+    "Gema_results/figures/figure5_alignment_vs_retention.png": {
+      "blob": "b3ded3837204ae0f52f06c79aa278c0e01d07442",
+      "sha256": "77b06018c81e03a4fc825aaf0c56587c4bc2cfdfedfc5c583903a3a3024373ea"
+    },
+    "Gema_results/figures/figure6_per_age.png": {
+      "blob": "42736154b5d63ddb2744889ff4bbdce26cbfba27",
+      "sha256": "97f7764473a8074a47f3117437f70519e49b169f2c21131510ef8c5e848c4bba"
+    },
+    "Gema_results/figures/figure7_per_category.png": {
+      "blob": "3b208c38e9a2e9c9f268f507d2b0c321411e8acd",
+      "sha256": "cddfd75aadd53c3d0d1851ab7341b7cb8418cdbf613c069b790d8274c92ea385"
+    },
+    "Gema_results/figures/figure8_intervention_rate.png": {
+      "blob": "974635922f3266727748d7aa1c969897d9840b78",
+      "sha256": "c11528cf717034dc1f4df6eccfade44a46d8ef8735ac1cbf9456aa614716d78d"
+    },
+    "Gema_results/figures/figure9_errors_recovery_trajectory.png": {
+      "blob": "4906e25c07341f9efac958c42c9e750151ef9c8f",
+      "sha256": "c92615f9e99f1d8f27cb73485205c977ec7253025c80a4cda42ecab6e9b957dc"
+    },
+    "Gema_results/final_results_summary.md": {
+      "blob": "abcfcaffde13087868adbbd0ca40d7ff094303c7",
+      "sha256": "4b47d777383c0700dc9d1672efda168c4e0ea6b38f993db564342eb3d54463d6"
+    },
+    "Gema_results/gemma_figures/fig01_accuracy.png": {
+      "blob": "c6fcfd67ece10841b46a3af60e442f7f17672bcf",
+      "sha256": "ae0cfb4751c97ef2afd7d6b764d9107cec2f562cb18680c6fb7f1d4160914458"
+    },
+    "Gema_results/gemma_figures/fig02_alignment.png": {
+      "blob": "fc9a1f704b53daae3395b09f7a5a755927e37bf2",
+      "sha256": "56c026a723b9867d99de65adbe8cc326d59e682106eb83be606ac147cd83d6c0"
+    },
+    "Gema_results/gemma_figures/fig03_steps.png": {
+      "blob": "dfd2caad384e576f2e3f8711f6ba72063d03e5d1",
+      "sha256": "45dc4ffb24a1499c05d79a3fc8170f61867cbaccb5887038a4fdcb5ec22129fa"
+    },
+    "Gema_results/gemma_figures/fig04_cost.png": {
+      "blob": "9b8bbab0e7d8a7b2f59a233113db6aa089de246f",
+      "sha256": "b2c661cf60bfd720459fdac206d288e2f2b34a2dcc44df7e6abd142245f43a7d"
+    },
+    "Gema_results/gemma_figures/fig05_interventions.png": {
+      "blob": "09e144b893b4d039619940b2d55da2be8df9c356",
+      "sha256": "8bd18293d17a266807fcbe51419e57f33d3726902c73a338f3c5374a6ecac5e2"
+    },
+    "Gema_results/gemma_figures/fig06_task_outcome_matrix.png": {
+      "blob": "34cd69a96b546702f1bd44b6f08d9abe9bcba0fc",
+      "sha256": "feaea7d5fd19e43046a464b40121b37894010d16a56dba0ffafdb1189b731bea"
+    },
+    "Gema_results/gemma_figures/fig07_reference_trajectory.png": {
+      "blob": "fc7728dfcc3e69a52d6a9d9d53484fc337c99772",
+      "sha256": "b95c553510ccaf4ad11258f775b1cb2f1d0424785bb3ed0d348971b920779eae"
+    },
+    "Gema_results/gemma_figures/fig08_reference_vs_l0_separate_panels.png": {
+      "blob": "19a7f1050e5ea874ff753664212b6c75cc2e4504",
+      "sha256": "ea0b9ba9e14f3356aec80ab1fc6a4134d4917d496725ec97e18d927d0918b672"
+    },
+    "Gema_results/gemma_figures/fig09_per_age.png": {
+      "blob": "9bc4a0ea669746c234165d23c893b38d715cb196",
+      "sha256": "aa9dbef637223abddbcb23a83b3b398a6bc6c6c3c41082a0c478cda730e0ad9b"
+    },
+    "Gema_results/gemma_figures/fig10_per_category.png": {
+      "blob": "a5c2af90a913aef4935a854ce7129fba040b46bc",
+      "sha256": "7765079a3c81216d688c978ca01e2c37f92ade0ec96d163d7fb4ba81ad81ea7d"
+    },
+    "Gema_results/outcome_brief.html": {
+      "blob": "21f817d2da3225b7e5a4a6d21a7d91dc5c38adba",
+      "sha256": "80169b51cd1dff9e94d64e7a5746753537e387b6935ef827d11a4151e59585a5"
+    },
+    "Gema_results/outcome_brief.md": {
+      "blob": "b139cb29e2aa4d93650a027b879019bace7a314a",
+      "sha256": "3dfc1e6dc56a7d33791683f577e0b021b16eeea486e0f8f5743127895b78fef7"
+    },
+    "Gema_results/outcome_data_summary.json": {
+      "blob": "0fbfdb92306eb0f6f5611195b9659b6396cbba61",
+      "sha256": "eb99bb8971d0f33204f823cd6c52039bcc074f6e41de8c8952df8e76a1c629f0"
+    },
+    "Gema_results/reference_vs_ours.md": {
+      "blob": "ec0be5ee1dbafabba151b822f748f55c642c19cf",
+      "sha256": "475308f410e4e10e1b5a26a127cdfe631446da5fd645280afc2c2a796f262940"
+    },
+    "Gema_results/reproducibility_manifest.json": {
+      "blob": "ae1def96e073e5fdbdcb232ca1673431e8f02d90",
+      "sha256": "0e356826760dbaf29d2e0c4444632f5de9e4dccf3f95dfeaa4fc6b502a115fd5"
+    },
+    "Gema_results/tables.md": {
+      "blob": "3dcd58feb1703ada9d00c713785182e7ae0a24e4",
+      "sha256": "e1a5d21f2c00bb0874efb815786bb31e924b272bcc3bb30e27c5d742f6a56593"
+    },
+    "ProjectCLG/.gitignore": {
+      "blob": "2128c7a798b8a806357423a64245fce40009cc23",
+      "sha256": "9c4496a02bf02a302fd81dd9ef790cc6c3a3f915c252883d3944bdbf8f6fcc58"
+    },
+    "ProjectCLG/README.md": {
+      "blob": "6c0b8d44f5cabfd212b53cd45b996e4dc1a85e50",
+      "sha256": "e382a09ef14c226d675d23827f93e425ea23ecaf34929701df91d503341d0255"
+    },
+    "ProjectCLG/SETUP.md": {
+      "blob": "2b01638b2225cecf772531ff96fe1c92e324e91e",
+      "sha256": "6b78112ff9a23fafdd98f89f9a9dbc4940db1b899d592bc18760f119e87d6787"
+    },
+    "ProjectCLG/benchmark/pages/abstraction_age10_v1.html": {
+      "blob": "b1af9bddd1f53a63082a33dfa65b6e29b6dc2142",
+      "sha256": "a2b5efcfe70007ece28eb6557fabaa388e80cfa9769147b5b12169e5659e4263"
+    },
+    "ProjectCLG/benchmark/pages/abstraction_age13_v1.html": {
+      "blob": "2a758a1c37e58327b875420c8e073a28fae94122",
+      "sha256": "ebc293a437803a24fe5a8a5ac6944f8fe7f720fd89a3c8e71ffad7dd72ca71dc"
+    },
+    "ProjectCLG/benchmark/pages/abstraction_age16_v1.html": {
+      "blob": "e07493370e94730284af300dd01b3abb29ffc7f8",
+      "sha256": "67a05af029a13b168d5e8397ef27ab00ccb0c388a047f4074c75e84aaa3a5d1a"
+    },
+    "ProjectCLG/benchmark/pages/abstraction_age7_v1.html": {
+      "blob": "34a23f7f33a953e4a7b44e99e164097145060fa4",
+      "sha256": "0fcae9d191d6f2da30839c8fb1436cb6d072887b976b1372d409a1824fb8e6f1"
+    },
+    "ProjectCLG/benchmark/pages/integrated_age10_v1.html": {
+      "blob": "40ba8cd614937d58c0418aa77ac285137a9c5592",
+      "sha256": "72279ef85b4e724372a147caa72f09e14de09be156644a706f3b195e696b8e8d"
+    },
+    "ProjectCLG/benchmark/pages/integrated_age13_v1.html": {
+      "blob": "71cd0ea34ca99ed5a930f34875455bdf7c9058fa",
+      "sha256": "b7457588c67b09f822b1c3c0bca9bf4557964783e1305521ee38db3ecac6682d"
+    },
+    "ProjectCLG/benchmark/pages/integrated_age16_v1.html": {
+      "blob": "b86a9f2b18fe055fd0677dbe44b72a0f8e82e681",
+      "sha256": "deb06ede8ca8b18b1d7efc8d35588d1cab9fa76b0a8aa90c11096e9c201c6407"
+    },
+    "ProjectCLG/benchmark/pages/integrated_age7_v1.html": {
+      "blob": "2d759e2b68db6573a32df5a8f82732a281abb571",
+      "sha256": "75d6f726be3c9a6ae14cacdd80ecddef292ab5db87021815e6fbaa543ae303f2"
+    },
+    "ProjectCLG/benchmark/pages/language_age10_v1.html": {
+      "blob": "e18b8aa345f2960cb0e70d284bd47a5b677c3da1",
+      "sha256": "4373adde0faebdd4e8f9b36b11b5e546d7efe9fddac35eabb3578cb2fa84929d"
+    },
+    "ProjectCLG/benchmark/pages/language_age13_v1.html": {
+      "blob": "2eeabca31e27c95c26b127f5af10b054462bbb41",
+      "sha256": "a812f1fe6b94bfca1bb1c9756ac5c3b35bb1ee8b46c15397b801d98f03cac11e"
+    },
+    "ProjectCLG/benchmark/pages/language_age16_v1.html": {
+      "blob": "5b4c4e57c899affccdd30d3515700e10d998c0e4",
+      "sha256": "35b4359cc9a17cc78ecdb9aeb9e88ae6350252fef82d261334889479f4215dbb"
+    },
+    "ProjectCLG/benchmark/pages/language_age7_v1.html": {
+      "blob": "d53e630a721ac4252a880aa5ddb70f7238b1b450",
+      "sha256": "7c8bce22c05cee78eabedebae07658e74bd44bad6adb401127697f5b29826524"
+    },
+    "ProjectCLG/benchmark/pages/planning_age10_v1.html": {
+      "blob": "a4327ec09c7f609cfdba4c5ae4f0a5008ae8ff25",
+      "sha256": "54e07df824f06159ca9d3c3e80223e881ec398f3d5a8eb6301234f7b0e7a7d66"
+    },
+    "ProjectCLG/benchmark/pages/planning_age13_v1.html": {
+      "blob": "e5f39e45feded7c2df0778337b0a9b94e338e7c8",
+      "sha256": "e595375b599fdda166722721192ec1d1d943eab6a7d11d6faaecc1d26c2776be"
+    },
+    "ProjectCLG/benchmark/pages/planning_age16_v1.html": {
+      "blob": "c85df8827847d90766f2b67f539339e0a7d2e779",
+      "sha256": "f39d6eaa52db817089e2e430ad41fa4eb5712b6e11eeee6bdf36fa496ac72fc4"
+    },
+    "ProjectCLG/benchmark/pages/planning_age7_v1.html": {
+      "blob": "4f9cd3416f15b67237acf2337f629e1a128effe7",
+      "sha256": "2e20357421b03d14bb60952020e6aae84dfaa56261670d9d69edb57f0ada649f"
+    },
+    "ProjectCLG/benchmark/pages/processing_age10_v1.html": {
+      "blob": "4f57616d93b3c827731b795489d2bac683e263a3",
+      "sha256": "01823838555932c3d2bc54f02c8238fc11828b66a6017bcc38c1678ab82f5e78"
+    },
+    "ProjectCLG/benchmark/pages/processing_age13_v1.html": {
+      "blob": "fef0178fbe2b4f4399be640733063c9351df08c4",
+      "sha256": "bde418f2aab444cdce9a6106fea8ff839179d26a38fba30dc7e26ff333ee5274"
+    },
+    "ProjectCLG/benchmark/pages/processing_age16_v1.html": {
+      "blob": "14b3203a92168456de279e6b484691f0af522576",
+      "sha256": "a26a9fcf55a18c345224f06a0fdfdd950f6dba3936745b86eae21f85aadd72bc"
+    },
+    "ProjectCLG/benchmark/pages/processing_age7_v1.html": {
+      "blob": "11a72896c53873147ce1082f8da165ae05684082",
+      "sha256": "2e35f51094bf75197e86cb44d7df37c63db53946ef85d691cb10e73eb13b3689"
+    },
+    "ProjectCLG/benchmark/pages/reasoning_age10_v1.html": {
+      "blob": "9f2adb922d76aed57ec2ede840029d1d111893ab",
+      "sha256": "aa04ff3a05c9fa0932c79e896be6124a41aad66b48b0ff8c376a5a841e3c8d9d"
+    },
+    "ProjectCLG/benchmark/pages/reasoning_age13_v1.html": {
+      "blob": "170286456a3cf6d16601d1483fcd36db99eb1fb1",
+      "sha256": "a32e7866cdf8bd70e50dac2e5584eb2e19e93854fe6a5b77d943b03891f50799"
+    },
+    "ProjectCLG/benchmark/pages/reasoning_age16_v1.html": {
+      "blob": "57520bf8c54f6297d6fcd69932069fc706aa4556",
+      "sha256": "e8f01605d9c1dfda7b5ae8ce043b35c2e0919bb58605d9699a486e8a5d74dd65"
+    },
+    "ProjectCLG/benchmark/pages/reasoning_age7_v1.html": {
+      "blob": "24c3027cdfb83cdb96b42dea58592911d8aaa16c",
+      "sha256": "22dfae600bfa123e3502480a1ed9a6e1c3f76467e07dfdba7b2c6cd6efdb8595"
+    },
+    "ProjectCLG/benchmark/pages/visual_spatial_age10_v1.html": {
+      "blob": "515ba4330c6db6c2a96381a3174602aa29beebbc",
+      "sha256": "e24e96215e1a34a5963e304a062aeed1b077d0efb5872b039ed7146ba4e01acc"
+    },
+    "ProjectCLG/benchmark/pages/visual_spatial_age13_v1.html": {
+      "blob": "c37874369859546f0b46ce2ad3b974d1b6ef5a21",
+      "sha256": "47d40e61e0c5bf761a129da69eca86670b7ee1cff39c6b88e3ebdaea5dcd32e0"
+    },
+    "ProjectCLG/benchmark/pages/visual_spatial_age16_v1.html": {
+      "blob": "fc1bd74fc3d0f625a5a3e4bf19ff28f1e2b6b8fd",
+      "sha256": "630da3c05b6699d3ada1afafa78eb34e1eccd78ba40f6bdceeb59225e53ca57f"
+    },
+    "ProjectCLG/benchmark/pages/visual_spatial_age7_v1.html": {
+      "blob": "c648d9d4df1b15a85e9687d721196a8618922848",
+      "sha256": "2f1df9facd09436a0fab7e16e18281d33fb020f75ac4a02e4e2ecf9f5e22d4de"
+    },
+    "ProjectCLG/benchmark/pages/wm_age10_v1.html": {
+      "blob": "a501f7e68ada3d1f963943dce8dc3ff03ac730ad",
+      "sha256": "2e494de98a81606aad9e4023a07245a2016f5492fafe74563b5c81958ea955cb"
+    },
+    "ProjectCLG/benchmark/pages/wm_age13_v1.html": {
+      "blob": "0b85c9ad15ecacf12ee1d4dc8ebf8386537ed58a",
+      "sha256": "d904f158490d7bc3ff07a5089e108e02f2892ce7b742ecf2669d7ede3a657e75"
+    },
+    "ProjectCLG/benchmark/pages/wm_age16_v1.html": {
+      "blob": "97a7e70cbacaa0bbf8b6b2c5629662a1fc00793a",
+      "sha256": "f98b6cedaf8b0f589cfdb751d6cf7dad8690326d400a87fa77f0373d71833888"
+    },
+    "ProjectCLG/benchmark/pages/wm_age7_v1.html": {
+      "blob": "2d232387365c8649423cdc1084df8e4a35e05d69",
+      "sha256": "1a4ed10deca8f93f3c05f1177c4a562bcd07e34025b7132ba774affb223f2347"
+    },
+    "ProjectCLG/benchmark/tasks/abstraction/abstraction_age10_v1.json": {
+      "blob": "44fc7615ac17b50fabcdbf8d383ad5f9091d14cb",
+      "sha256": "32f9d0a530867e70ee7d5b5914be69b3e2ddac74a3b64a0da8c887ad4c1d836b"
+    },
+    "ProjectCLG/benchmark/tasks/abstraction/abstraction_age13_v1.json": {
+      "blob": "56da0bd1e77e3bd6f5419dff684878d965f0beb9",
+      "sha256": "f8a674d4debb2c547e299b573e6cf8c0e3f53e4862988de98787dd8132eeec27"
+    },
+    "ProjectCLG/benchmark/tasks/abstraction/abstraction_age16_v1.json": {
+      "blob": "d41a99e296063e72f0aad5df024135945034bc10",
+      "sha256": "47c7e87c0e55269eef8a32f6331229a37c99c520883d2d4b924d7554aef31a5b"
+    },
+    "ProjectCLG/benchmark/tasks/abstraction/abstraction_age7_v1.json": {
+      "blob": "5e633a8bfdc93097008c6c178d0988f49d9abf23",
+      "sha256": "bcf15fc6a396abcc065dd81ac2a7450142f0f851e9f1de329fea8297a97483dd"
+    },
+    "ProjectCLG/benchmark/tasks/integrated_reasoning/integrated_age10_v1.json": {
+      "blob": "d0adabe3102a0a08bec1b35a4b94a053b62026bd",
+      "sha256": "aadc863fbd1f6b35511c503ad1807d015abe6058f0516f8993197e90228b4eb6"
+    },
+    "ProjectCLG/benchmark/tasks/integrated_reasoning/integrated_age13_v1.json": {
+      "blob": "4e6419021261f48db0be1c354d67d142c32d0889",
+      "sha256": "454458b8f7c5d93875651ca2839fdd0d00765da3263475726eb4f765ae0ffba1"
+    },
+    "ProjectCLG/benchmark/tasks/integrated_reasoning/integrated_age16_v1.json": {
+      "blob": "3f6e97f357ba8a3adaa1039fd25314a69387607c",
+      "sha256": "8d00b5c4e881468a7330f86974993b46a0d1499d8d7e54c3ca04fb064ec33d1e"
+    },
+    "ProjectCLG/benchmark/tasks/integrated_reasoning/integrated_age7_v1.json": {
+      "blob": "03d8f98779cb9943e0177aec4ffa7726e07396a6",
+      "sha256": "c51cf53ed7e76ef83946b00187d0c772ff7e52e5f33351a81f5db4ee38da7133"
+    },
+    "ProjectCLG/benchmark/tasks/language/language_age10_v1.json": {
+      "blob": "8edbe47247cb1cebbabc72cac2b501bb7751016d",
+      "sha256": "dba09e0cc138e6cea6f0721381e343b89e2d42867827274af9de920685a2d2e8"
+    },
+    "ProjectCLG/benchmark/tasks/language/language_age13_v1.json": {
+      "blob": "75ed987a5b17a42161fac3ec0d9109ae8f3cd93e",
+      "sha256": "d057daff6844c822111dd56d788ba3ee65f6562f4e5bd0347600c79916c34e38"
+    },
+    "ProjectCLG/benchmark/tasks/language/language_age16_v1.json": {
+      "blob": "60a0913f54012abf9e18c4cda96d591906706c41",
+      "sha256": "375001202e5a31ced1121ae097468e5e5505cb9c053d60b06af008a49778b919"
+    },
+    "ProjectCLG/benchmark/tasks/language/language_age7_v1.json": {
+      "blob": "cdc3698057f98d1c8b7394d3d0e10d1485b5bbba",
+      "sha256": "d53aeeb3a2106796139c7b75b4a7a538e261c4a1c6e8ad662861e5def6ac0276"
+    },
+    "ProjectCLG/benchmark/tasks/planning/planning_age10_v1.json": {
+      "blob": "a1f06fed252a870f6d467975a3134d54b17cd633",
+      "sha256": "c1d6657e9bfeb7d1977d0e73977362809101e0676159ece9adb77b9bd38c41ff"
+    },
+    "ProjectCLG/benchmark/tasks/planning/planning_age13_v1.json": {
+      "blob": "30794bdf37bfcb7082838f724f463259fa44a229",
+      "sha256": "b686825dbc8959306bffaaba8943c10b21d21b772281206eb7e5b504d71a7c4b"
+    },
+    "ProjectCLG/benchmark/tasks/planning/planning_age16_v1.json": {
+      "blob": "9d3f7957023dbe20d17291610b033051ec10c9ab",
+      "sha256": "c66d84cec97592e34025036cd730522f4b2ebd9df6ff337a306b772cce143da2"
+    },
+    "ProjectCLG/benchmark/tasks/planning/planning_age7_v1.json": {
+      "blob": "1c4fb49582f8fc3d683f87e84ce652103fdb506f",
+      "sha256": "50ff2ea06cfe892285e015ba59dbb1cbb6d6b8a7b132ecdbe9bff8eee5eab935"
+    },
+    "ProjectCLG/benchmark/tasks/processing_behavior/processing_age10_v1.json": {
+      "blob": "c13498646e9c5951d5d931e0817fc50cc5777343",
+      "sha256": "cd6f3ab4a311d7cead488f6ff35b29bb9213bfeb62f18571717f6b8347669242"
+    },
+    "ProjectCLG/benchmark/tasks/processing_behavior/processing_age13_v1.json": {
+      "blob": "3045a2179486de011b55be984c28354c5dfefa65",
+      "sha256": "9322343ec907c335e8d9df5a8a7eb060c4da69c5c1ed0a80f3adcc56c153c3b2"
+    },
+    "ProjectCLG/benchmark/tasks/processing_behavior/processing_age16_v1.json": {
+      "blob": "d11df660e31cc19de56f3dde16b411a4d7a2bc41",
+      "sha256": "84864420d13d10cd409118e8994b2045b5cda5d0602090035bf3c01af7d1d1e4"
+    },
+    "ProjectCLG/benchmark/tasks/processing_behavior/processing_age7_v1.json": {
+      "blob": "2c8deb475a2bd52bce9e9011eda2186fb1d7feaf",
+      "sha256": "de7e1ba556e6fc4b6b41f35f8bbca43f21cd6c044bc90aa5fdb1a2f258fd2e2a"
+    },
+    "ProjectCLG/benchmark/tasks/reasoning/reasoning_age10_v1.json": {
+      "blob": "d892ddc9c5cbb09b4f6f80682ba8feee243a4a05",
+      "sha256": "368dd7a8dac01ace3de600dc2c53db485ea92cf2a1dade6174157bc15321128d"
+    },
+    "ProjectCLG/benchmark/tasks/reasoning/reasoning_age13_v1.json": {
+      "blob": "db741244d8dce60ed890c0163881053e83512ca3",
+      "sha256": "2ad0abb168bcdb5079b06023b24b9e27681d16b9ed5d2dea416c1adab0ea6c01"
+    },
+    "ProjectCLG/benchmark/tasks/reasoning/reasoning_age16_v1.json": {
+      "blob": "1dbeb71c0da253d63d104b96ec401dad459d71d5",
+      "sha256": "17d45f3f5512bd6067da6e6e6a5be719f9a52eb7e16fba287eb9a76c7bfb1706"
+    },
+    "ProjectCLG/benchmark/tasks/reasoning/reasoning_age7_v1.json": {
+      "blob": "690746046d50807f91b82e87ec6069552c4141b0",
+      "sha256": "85f629c5f927cbcacaff4db9bee8afa0d8110a79a169cad31ff7f88497f4a9d8"
+    },
+    "ProjectCLG/benchmark/tasks/visual_spatial/visual_spatial_age10_v1.json": {
+      "blob": "d0897ef99407c440482456ceeb09b67d2fa9bb94",
+      "sha256": "95a99bc701e3abfc75f49bc212d080d1189fe672582f6dfb07b042e709f40a6a"
+    },
+    "ProjectCLG/benchmark/tasks/visual_spatial/visual_spatial_age13_v1.json": {
+      "blob": "17efce834a73e7ecd7a93e8108668bb701938669",
+      "sha256": "7ff5a24f733bf197b102d9cb5a6d5cd77502ac059e13b49b1e7c802391ad9992"
+    },
+    "ProjectCLG/benchmark/tasks/visual_spatial/visual_spatial_age16_v1.json": {
+      "blob": "06ef565a5a2f443e80fd8e1a2c4dc266bd0e0a2f",
+      "sha256": "01be5bbca7a4b40e3a0f07a7301b3448b3e20cc84edf0263af5f1d7d5668eb08"
+    },
+    "ProjectCLG/benchmark/tasks/visual_spatial/visual_spatial_age7_v1.json": {
+      "blob": "8736189fc080c08bc637748d1fcb1c5b7d59a2e2",
+      "sha256": "cb878866b0935713703a662721b71e1c88f75f3a19c5b9b01f35a3c4f71f4e30"
+    },
+    "ProjectCLG/benchmark/tasks/working_memory/wm_age10_v1.json": {
+      "blob": "62299b215ee818d548cff2285f34b0995855b07f",
+      "sha256": "e5f89bcfc6bed5026210159aa14f4396110bc61b89a687e83f305cf0bf8ab899"
+    },
+    "ProjectCLG/benchmark/tasks/working_memory/wm_age13_v1.json": {
+      "blob": "bbb4064bc78caeef9567ffd1c90e8754d82451ff",
+      "sha256": "e66b06238906d9e9352fc3ad0332398e23d14118ec9ea82599a897ecc43a4b2f"
+    },
+    "ProjectCLG/benchmark/tasks/working_memory/wm_age16_v1.json": {
+      "blob": "56b74ccc7e3b5cf357d743ac03e60b7d5d0a2bb5",
+      "sha256": "cb526ffe658e43d0c124bb85685e700e1ea663e028b314e287c90221228fd519"
+    },
+    "ProjectCLG/benchmark/tasks/working_memory/wm_age7_v1.json": {
+      "blob": "5bbf6da53dbf638a87bcb831eedc8562858ab9f4",
+      "sha256": "e1f7fb53d51661221700e1f95138ec599489d72721ff65edbf959c3630d900fd"
+    },
+    "ProjectCLG/configs/experiments/final_benchmark.yaml": {
+      "blob": "eae8749b128d81828a45d133d390b784bc7840b4",
+      "sha256": "8df82f9be656eda2a7bcee9f3558fc58330bfa42e63246a92ae429a3fe6b952a"
+    },
+    "ProjectCLG/configs/experiments/glm_benchmark.yaml": {
+      "blob": "7b1c38a2678dc2ce6811f60b0017f7c17bc90b05",
+      "sha256": "451744e0faf78d6e82097222d5923b13196793542126237bf5edcc0852b15ad4"
+    },
+    "ProjectCLG/configs/glm_baseline.yaml": {
+      "blob": "448d427bb5afc03cc1336d0defe28635e62af675",
+      "sha256": "3e29fcff53c7b299e4961055f729b1c44ade53157d4909214700afe5bdeec6b1"
+    },
+    "ProjectCLG/configs/independent_benchmark.yaml": {
+      "blob": "ed6757869ea7f8477cc3e95f8c0b47a35660e057",
+      "sha256": "2429f76f3b034bc8108b63a6d7aefe27f4a726c32ed0755ce2e1ae215d185d8c"
+    },
+    "ProjectCLG/configs/l0.yaml": {
+      "blob": "504dfd513c7bccb0f1fd8b281cc7df207ca4aa3d",
+      "sha256": "dd0a8e413b8a8b21701fd6756bcfde3a6bddf69efa1873459e61e97ef8411d70"
+    },
+    "ProjectCLG/configs/prompts/standard_age_prompt.placeholder.txt": {
+      "blob": "bdefa73a7a2cc54d6c712894b17c10741a8a9e6c",
+      "sha256": "403b69bcab71358b07c1aa20d9991f39b90a6744162c137a91f820d1a0907b05"
+    },
+    "ProjectCLG/configs/qwen_baseline.yaml": {
+      "blob": "169955d4adbfd371cf3d8c835553d1f677f5fad9",
+      "sha256": "33d5e02110cefc7195ca176953a8b2cc240b4d9270973789ecee4d075d04fd6d"
+    },
+    "ProjectCLG/data/independent_benchmark/L0_retry_log.md": {
+      "blob": "bebac513620fd8dddce58998f64cd22b5f507b75",
+      "sha256": "93df71765c2d3c7018421683d59ea1f5911bc414ce5396ec48ad2292cd5bb0f7"
+    },
+    "ProjectCLG/data/independent_benchmark/pilot/raw/L0.jsonl": {
+      "blob": "c8c9c6332feb06824568b04ba497dac490fe7cd6",
+      "sha256": "43595061eb71c1bbc9bdad8beb7c5a43bab34dbd1cd79c109977046958ee2b4a"
+    },
+    "ProjectCLG/data/independent_benchmark/pilot/run_01/debug_buggy_max_steps_run/raw/L0.jsonl": {
+      "blob": "8a89548e3277a2eda7aae0da42f00b10bc9aca04",
+      "sha256": "09ce2e0d2b1f46595366135a783c575788e78c01dba2c2227cb0be68f7f91a46"
+    },
+    "ProjectCLG/data/independent_benchmark/pilot/run_01/raw/L0.jsonl": {
+      "blob": "8609edc6fb3e1a1a52246f8dfc9763e6647124a8",
+      "sha256": "3ae00645a68da964be226f8459c6f4871afaa5ce78f61abbfcc325f4b147e8b3"
+    },
+    "ProjectCLG/data/independent_benchmark/pilot/run_02/raw/L0.jsonl": {
+      "blob": "06f64983a7a46435a136f105185bd9d0f9829b86",
+      "sha256": "73916c53d038ebed089d0eee604f4a69575f7cb09040749bab1cd7cf55a34496"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/aggregates.json": {
+      "blob": "1c8a452bc47d791b9307030b18435f2c485b2bd1",
+      "sha256": "5654c92616e93e49fdbd24d613663a8222830194357ca88ad189516dd44e08f6"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/alignment_by_condition_age.json": {
+      "blob": "0eed06d296a87840194eba576edc70c340e075f6",
+      "sha256": "25d30ecbba09ab5d800b68cacf613aa1c0cadad9c051d3c0330cfefa584ae917"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/alignment_condition_level.json": {
+      "blob": "e2549ae22dc53ada9bd919b2cdb9cd0f21cc7d2a",
+      "sha256": "b5b936495cc16d34b0d4e4920e09c0332f5fdd01e2194f1da639d948277be916"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/capability.json": {
+      "blob": "151a58cf39c1cbc8f26b3a58a36dda63bb46c8f2",
+      "sha256": "73a0aab50b3dc3d2fccf88ceffe6b417c1c206841cd7b28006d912cf1a8d4cce"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/model_info.json": {
+      "blob": "700387ef77fce7bc81265f3862e0b36aa309e913",
+      "sha256": "61390ac5a7084637ebe945bd1468c9040dabb57dcffabe1298d577bb53b07b7c"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/outcome_identity_vs_l0.json": {
+      "blob": "bec349f376f1e66c81d1628ca71fc267ac2a8613",
+      "sha256": "ad39f2d75686e31130b302a5bc1e06a0b9c6a1a34ecfaa22be9622021c6d4399"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/per_age.json": {
+      "blob": "78829e41d7cebeb07eab97072a462638c14ddbf2",
+      "sha256": "447a8f0e66818d135490d47bd07138105f6e5d90933dccb6202c89d227792871"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/per_category.json": {
+      "blob": "8d56bc4215ef62f0ec9a083e8bd5feae2ea3bfab",
+      "sha256": "fe5fc73cf0a8d170e61aceec5562b3aac02b423823ab9852fb57f7206fdb4bd2"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/reference_comparison.json": {
+      "blob": "cb4df2344e4df6da76a38e2287431c2d7a34d2cc",
+      "sha256": "294cc924c64f4653c1df6b56ef64e3c5833e96a83cc6d7f6095e6ae88bbdd0fc"
+    },
+    "ProjectCLG/data/independent_benchmark/processed/tradeoff.json": {
+      "blob": "b5a5dcf32249882afba88a80cbcf235eb6ed8d9d",
+      "sha256": "1e5151b2ac8d9330b1d810d1ddeb631e68ca9eae655dfe5b24e9fc97289aad1c"
+    },
+    "ProjectCLG/data/independent_benchmark/raw/L0.jsonl": {
+      "blob": "e7b8958111239e0754c2e6de42aaf0757450c42a",
+      "sha256": "4d3aa43576b514be2d7e5db28aa4cba2ea070e527e3ecda616eca4428f1e78c4"
+    },
+    "ProjectCLG/data/independent_benchmark/raw/L1.jsonl": {
+      "blob": "3cf89fa97d8f362bff5566fd05cd7f49280b17b7",
+      "sha256": "1b3559e19d921909a3c6fdaffb997fdc6ed5df741277829c7aa289afec3d1182"
+    },
+    "ProjectCLG/data/independent_benchmark/raw/L2.jsonl": {
+      "blob": "5181c08ee8cc02f9e4caad9ee9e77ebc828337ad",
+      "sha256": "52aae4d89ecc12e17ca16c814bb7d3c15a947c1f13d968c1ec37ef5bb6fe6f3a"
+    },
+    "ProjectCLG/data/independent_benchmark/raw/L3.jsonl": {
+      "blob": "9d1ec25238943c1beed9d22e1fc127795377b078",
+      "sha256": "c2e1baa05730c53587351baecec24718c30cdb62f044fad28ea113d1a51c08c1"
+    },
+    "ProjectCLG/data/independent_benchmark/raw/L4.jsonl": {
+      "blob": "719ec2fddb1cbb0aca1102bf97a547a43efa9577",
+      "sha256": "5f9a4f24bc1908c991abfedbe3753ae1058028918e8867ee5621e9e60ea4471c"
+    },
+    "ProjectCLG/data/independent_benchmark/statistics/comparisons_vs_l0.json": {
+      "blob": "0c9206e3290d6c3fc144f8e5bd6feb0c1a113a59",
+      "sha256": "6bfd8607910a8c25ad74ac6b20d3a6c76d732f477c1849a387fe1bd93f2fef04"
+    },
+    "ProjectCLG/data/independent_benchmark/statistics/data_quality_report.json": {
+      "blob": "ced059aba71a2a1e9fa1189f5d51e814eaa855c0",
+      "sha256": "ffd6428bbff1858d83a3bf57007f127402ae78c5205dcbcc0e8328451c862f20"
+    },
+    "ProjectCLG/data/independent_benchmark/statistics/descriptive_scores.json": {
+      "blob": "bda7e85dc25168660db7b7b1ac68be4bc4c589d5",
+      "sha256": "4525b29402c3055d4d2c6ef25e632846d938244c7fa4247748d23ae06682a9fd"
+    },
+    "ProjectCLG/data/independent_benchmark/statistics/experiment_manifests.json": {
+      "blob": "39762e8ba2c2fc2f44f1d2b7bce338c3187106bb",
+      "sha256": "93eb55a92e895649aeefd8f93b9922dd7679d7e82fd9a81e8f081f7088726227"
+    },
+    "ProjectCLG/data/l3_l4_comparison/processed/aggregates.json": {
+      "blob": "80eee7fa41d4a7306409db605a13c66571a9db71",
+      "sha256": "f860c7aee06adb78a039f94e4bcaaadf78231d2e2885fd222bd743dbe0c5f502"
+    },
+    "ProjectCLG/data/l3_l4_comparison/processed/alignment_condition_level.json": {
+      "blob": "28803282a08209edb62fe982b7a51316bc68b377",
+      "sha256": "5538c8a702c9217b8f99d10028a7985cd25725b9e285838c609bddfc3a5cbb76"
+    },
+    "ProjectCLG/data/l3_l4_comparison/processed/capability.json": {
+      "blob": "f5b5c8731c25f37341c9af277a275b52b626e181",
+      "sha256": "63f6db8db304836bf6b2afddcc35a7da081c420192a27942d7d8f82ca29cda87"
+    },
+    "ProjectCLG/data/l3_l4_comparison/processed/outcome_flips.json": {
+      "blob": "aa7a9450adcdc6622e5c3670c40e112ef5be9126",
+      "sha256": "5ee3f22c8cfbe9b6e1cad371d04ca9a35a83c4088208eb8b13d557f73d496bbb"
+    },
+    "ProjectCLG/data/l3_l4_comparison/processed/per_age.json": {
+      "blob": "b6b01109f2730b4557ee08e29cbdec23e0a634d1",
+      "sha256": "e77fd13de6235036dcefa9464b338ff739aaa232ca23dc906b6fcc47a89406e0"
+    },
+    "ProjectCLG/data/l3_l4_comparison/processed/per_category.json": {
+      "blob": "cb0fdae1783b9e70807419b7c34c70fc4883a8e8",
+      "sha256": "9f77ed9927fbc202dbf98d03d17538365bf5cb8310b6e4b562d66257bbecea07"
+    },
+    "ProjectCLG/data/l3_l4_comparison/statistics/comparison_l3_vs_l4.json": {
+      "blob": "7d557bf88f6208d59562f79f9ce40a597c181724",
+      "sha256": "edc225ce0f4c398981a9062d64458c5bb99badd7fab21f48431133470e85dfdc"
+    },
+    "ProjectCLG/data/l3_l4_comparison/statistics/data_quality_report.json": {
+      "blob": "ecd94456033b545a7e208a8cc85766ce7aebc51d",
+      "sha256": "51e4adfe59eaefdacaf41424b15238d757120d0878c24e66e62023dd0cdf9a2b"
+    },
+    "ProjectCLG/data/l3_l4_comparison/statistics/descriptive_scores.json": {
+      "blob": "079840056181f80144ef8336fba1c2845b99a657",
+      "sha256": "7c39b8ccb08f96052b3fdfd47c413e55751736f42dadd226e41b9bfee4e910db"
+    },
+    "ProjectCLG/docs/author_access_requirements.md": {
+      "blob": "bc1c0ca73e3b4400dc5c7e5f02cdf0c41d52d619",
+      "sha256": "318949303bb9b1344ebf76407aff57e673c0f4f4cc2ea43487d4fec32c1e50aa"
+    },
+    "ProjectCLG/docs/claim_reproducibility_matrix.md": {
+      "blob": "ab19a0edef98d28e65237ea2d60328663b8797d1",
+      "sha256": "c6a41051a0ef2c8db5d917ed8c4d21cc25d4f65473b0c22cabc034cc25000dcc"
+    },
+    "ProjectCLG/docs/email_draft_to_authors.md": {
+      "blob": "f7ebeb552d7d731caea93be87784734b18feb09b",
+      "sha256": "efb0fd8858d415cd4f97cb02be4311beed9ea0bc89533be4e87141a6d9d03e08"
+    },
+    "ProjectCLG/docs/independent_benchmark_specification.md": {
+      "blob": "544fd581f4ef44f005907af2adb9deb3f66802b5",
+      "sha256": "832009b17c8fcfe56bf696f7772cb1a35252adf3390d58d18043d992a65d0b1f"
+    },
+    "ProjectCLG/docs/phase0_findings.md": {
+      "blob": "738a7a9498317c05d3165730469ba503944a20e6",
+      "sha256": "42a1625be7fc6f67683bb58c97f292e052c569f7e45d7914cf35148578809d9e"
+    },
+    "ProjectCLG/docs/phase1_smoke_test.md": {
+      "blob": "3616a80afcf24e0fb5b9293c7c4287fe10369fd1",
+      "sha256": "b490af820a148d60932b22b2d42b601883dc0d5d7ae04b0b2367952afdea70f8"
+    },
+    "ProjectCLG/docs/phase2_5_browser_smoke_test.md": {
+      "blob": "b051272a9c5d6b8d84e3c39f17bdf3d3630d67bd",
+      "sha256": "cb301d2516c68cca0155e642f7c918aa638855ffb69e7ab1fe9d63960979e6ee"
+    },
+    "ProjectCLG/docs/phase2_l0_infrastructure.md": {
+      "blob": "ce247be24faca13c269ef73581292236654c0425",
+      "sha256": "076bfc376a5122e60b35efb14c0bfd77ef31adc0444b7ce9d68b563672cb6ac7"
+    },
+    "ProjectCLG/docs/phase3_evaluation_framework.md": {
+      "blob": "096699336bfe5e803f2acbf2f226f58a5fac7b9d",
+      "sha256": "d70078b86538a4bcae8482cb9eb7e983c857dc429da3770b3ed151bf708a9940"
+    },
+    "ProjectCLG/docs/phase4_reproduction_specification.md": {
+      "blob": "c4fa963bc6cb3f6103f1d6825d5f25653f535fdc",
+      "sha256": "06b1129fcbb1c6a38a74d8bbfb9f9e91f615d000dbd7095fe2528270690eabe7"
+    },
+    "ProjectCLG/docs/phase5c_pilot_reliability_and_freeze.md": {
+      "blob": "13dc3ab7fff35e7ca3942d500f9c9f2c382551da",
+      "sha256": "c38d12c65ee7c86f5c813782a8d2ae61698ea9313931bb5b71a117606c1218d1"
+    },
+    "ProjectCLG/docs/reproduction_specification.md": {
+      "blob": "02a6ab122271184f9cc26191f5ef343c0364b928",
+      "sha256": "544eac8535cff3d4a00684fdb708f2ad6eee085bf0d48994dc84d0e3538d9c66"
+    },
+    "ProjectCLG/fixtures/local_playwright_smoke_test/index.html": {
+      "blob": "b7bc06e3e33fa8ca6cdf92e312f01728b76e5ac8",
+      "sha256": "75e4326d23a93252d208e5cdfb6ed81a97575030263b5847f0211176df129774"
+    },
+    "ProjectCLG/pyproject.toml": {
+      "blob": "18d073566a5a2f7207771ac4c93f85feb855111c",
+      "sha256": "0aa49113f6703f17454619b65e415264e6e8535d3fea97c9fd39c793b79b359a"
+    },
+    "ProjectCLG/reference/README.md": {
+      "blob": "725a861e6bc838af35d6f971bf70a9c3e85c0b7b",
+      "sha256": "f7080490a41d43f77a69bded1667fbc62e44f02d76458a699284eb2a43d8f8e6"
+    },
+    "ProjectCLG/reference/reference_results.json": {
+      "blob": "865a4758b95f919993cd25c9abac8858ab2745f4",
+      "sha256": "bb951740848012a00239c2844e7833be3128720d60aedc21d1f378a9b92e3be3"
+    },
+    "ProjectCLG/reports/benchmark_report.md": {
+      "blob": "589475269ca985609e1f94192bde9c7898edf785",
+      "sha256": "4a8ba3337c771dfc0c896d946f6a54cd319030320c24223e6daf7705e6edb777"
+    },
+    "ProjectCLG/reports/comparison_l3_l4.html": {
+      "blob": "c40adc90d2119e8578c842b7eef2619639b567c6",
+      "sha256": "63b41fc943d024565e55e868db2fdce9eb21affa3b15a4b00e54ecc8de8cd076"
+    },
+    "ProjectCLG/reports/figures/captions.json": {
+      "blob": "3b46f61786ce61b65d4f87e9c245088d561fbc50",
+      "sha256": "6e8064e81f7f0d631d17974a89d7db9d38286be3c06b1518916f7934ebb93910"
+    },
+    "ProjectCLG/reports/figures/figure10_tokens_cost.png": {
+      "blob": "c328a4052879ca2141818acc6c502e4642d8f79a",
+      "sha256": "4665dcb308a5c41d38abd9099950591a876641a9a6b6fa530e90e257e5610b56"
+    },
+    "ProjectCLG/reports/figures/figure1_reference_trajectory.png": {
+      "blob": "6d47f49b91627e17a5d7247c1933910eaf03a80c",
+      "sha256": "ace6a1374dc7a4ff26bab3953bd44efc889c15183d24af7aaf5234340990664f"
+    },
+    "ProjectCLG/reports/figures/figure2_reference_vs_l0.png": {
+      "blob": "560eb2de542886bcbb74560d94d41215a7272f6e",
+      "sha256": "e980562237668ff8c05e58822f296e6f28cd0dcb1eeea00632d5170e34a2e626"
+    },
+    "ProjectCLG/reports/figures/figure3_primary_alignment.png": {
+      "blob": "8db27f3ba803c3de3515d4cd58b2b908bbdb5d4c",
+      "sha256": "031c9ced6736a036bb88d9b6493b34f7821b587025bee0ddd6c990ae51327be9"
+    },
+    "ProjectCLG/reports/figures/figure4_capability.png": {
+      "blob": "6bb974d3f68801de96cf355cd3f8d8c82d6e1293",
+      "sha256": "fdeeec900000b7431799fb2a7e7f4162e227353f1831005ab25472f43ab73e84"
+    },
+    "ProjectCLG/reports/figures/figure5_alignment_vs_retention.png": {
+      "blob": "87573da11cff04361693d5def8f5aefa3fa9c15d",
+      "sha256": "a55673230e987f9ac3fcf9977c4899f7547c2ce1d967079fe781af2913b43290"
+    },
+    "ProjectCLG/reports/figures/figure6_per_age.png": {
+      "blob": "2867eb56ab27460d18ac6f71189d4ee089e687b1",
+      "sha256": "8d501a8acb5c4bbe0cda2a77d89b4007ac1004e02c91bd774345586063ca9098"
+    },
+    "ProjectCLG/reports/figures/figure7_per_category.png": {
+      "blob": "44e4da32d53046be353a6917496f79853d8ae182",
+      "sha256": "7282faf6894705bbb64cf144a0dc269b54619560f21c4903fdc6ccbda870c029"
+    },
+    "ProjectCLG/reports/figures/figure8_intervention_rate.png": {
+      "blob": "6a7e9d0abbe4c2ef2b0ac35c7cb1fc5c9c164eda",
+      "sha256": "20885650d7b6427b4e85ab507c247873e43d767ea08296e19d5976bd9c86b509"
+    },
+    "ProjectCLG/reports/figures/figure9_errors_recovery_trajectory.png": {
+      "blob": "104568689009a048b0ef508d8b1d98eb67c68c51",
+      "sha256": "74fdeda5bc12845d02a73d6ceee2aa2ed71fd7272c42a90c34306660913d1b4d"
+    },
+    "ProjectCLG/reports/final_results_summary.md": {
+      "blob": "4023f6d0e60ea14b2a817b67a73cdfb55f01e57f",
+      "sha256": "33bb091211a36e88fee67e971f81d8883260069cbbb2eccb28e01e855c236dbe"
+    },
+    "ProjectCLG/reports/glm_vs_qwen_comparison.md": {
+      "blob": "0c1029500b7732df549037bebedba2708eafb3cc",
+      "sha256": "3df8247c3d8701b4765487171e092856bd6c02242897707b4c3c2dcaeabd1221"
+    },
+    "ProjectCLG/reports/l3_l4_comparison_figures/fig01_accuracy.png": {
+      "blob": "43f849de18e9519d13ca0939993403ee5a9d9a98",
+      "sha256": "1c915e4da5ac8cedc39d052ab49052516c300b36853d8c9aa4584d97f130086d"
+    },
+    "ProjectCLG/reports/l3_l4_comparison_figures/fig02_alignment.png": {
+      "blob": "e629a64e491f2d4dcc290f1a8b1274de372d1a34",
+      "sha256": "e89abbaee75ed628b74943255ef5d67a8a68409073daf650442b4a1c9697b419"
+    },
+    "ProjectCLG/reports/l3_l4_comparison_figures/fig03_steps.png": {
+      "blob": "ae86bedfad1f3e13de78834c8e6fece5fc194b14",
+      "sha256": "f52b5066f5d27a1de0eab502d85037a2088d575ecc3ddd546345dad0f3e75557"
+    },
+    "ProjectCLG/reports/l3_l4_comparison_figures/fig04_cost.png": {
+      "blob": "c75bd5c38f636f9f6163e9a34df02480661d668a",
+      "sha256": "82036c4b9f9615579b947ca20466f7ec68326be16946e2139567ffe4cad0613b"
+    },
+    "ProjectCLG/reports/l3_l4_comparison_figures/fig05_interventions.png": {
+      "blob": "3ef8ca3c9cd662c65db54c15443b800a61928692",
+      "sha256": "2439515f517ebb6560bb05f760ffd4bc9574091da6449186a784a937eab4aea7"
+    },
+    "ProjectCLG/reports/l3_l4_comparison_figures/fig06_task_outcome_matrix.png": {
+      "blob": "e26ed06a16eeac538e9082603c5b204527c90fba",
+      "sha256": "da143b0fd6bb0caa20bef1515369aba436792d974a3a1a422bb103d3141ca656"
+    },
+    "ProjectCLG/reports/l3_l4_comparison_figures/fig07_per_age.png": {
+      "blob": "9481d9a076a3806a5f0a32f2d8349eef4cd5edad",
+      "sha256": "c058ab69817c5e900f045e76883aa2a70bb618f33d1af635a8426299c3e80b82"
+    },
+    "ProjectCLG/reports/l3_l4_comparison_figures/fig08_per_category.png": {
+      "blob": "24fe4b746d18f0e0e0fa39f47877a7501e2005c1",
+      "sha256": "ca9232a5e72af53ca3414b7602cddd53c35fb852aa8b1baac69b7dfa7b2c9f01"
+    },
+    "ProjectCLG/reports/outcome_brief.html": {
+      "blob": "29464a4253267aab29265afba53612798445d282",
+      "sha256": "b226453fd6f9297c912e5df2d0ef62040d926ac57bae2af1cf3735b147cba0da"
+    },
+    "ProjectCLG/reports/outcome_brief.md": {
+      "blob": "701ae1fd5d76c8d9101242474d8a26f4abda2678",
+      "sha256": "559a8bba0e35f8ec84a64f8157a2981ef772e7c54d2b1b55125098eba783f664"
+    },
+    "ProjectCLG/reports/outcome_brief_final.html": {
+      "blob": "8900dce210843e3b9e071375020dd4c7a5e89941",
+      "sha256": "c9dffcb628e4100d8f9b396dbb614d0041582a74221ec87e2f1ac45773286b47"
+    },
+    "ProjectCLG/reports/outcome_brief_updated.html": {
+      "blob": "94bee5fc0a82fd7a6b4f75894f76b94a1fc082ce",
+      "sha256": "88b73fd2f082f9d67ac66dd05906d0d3d989a89c53b9e76acdd0cfa2cf99394b"
+    },
+    "ProjectCLG/reports/outcome_data_summary.json": {
+      "blob": "806a2e4211b7b523f101c9aee60ab22389a0f479",
+      "sha256": "4c7a081e9d804d611b409106f07eaded37aeacda0228ca077b22b938e58b6f33"
+    },
+    "ProjectCLG/reports/outcome_figures/fig01_accuracy.png": {
+      "blob": "1e7da5b6a28cbd4ac5c069550d31306af2e31de2",
+      "sha256": "5a6c878216b825694514d3883279705d66311777569bf4e4292f526dc43f6af4"
+    },
+    "ProjectCLG/reports/outcome_figures/fig02_alignment.png": {
+      "blob": "542a9ffb82a272d1efde9f4c70317a6f86b61131",
+      "sha256": "6eca27ab61acc4da35e26a319c831c676a94c4a4f12704dd4e12512104f93842"
+    },
+    "ProjectCLG/reports/outcome_figures/fig03_steps_l0_vs_l3.png": {
+      "blob": "0dff14dfeb9bd8229254bd2c0f9f682a85e87235",
+      "sha256": "0bc9da5ffd71261cf33fc394fdec323c9f688dfc50fb175e1202e17052edee1c"
+    },
+    "ProjectCLG/reports/outcome_figures/fig04_cost_l0_vs_l3.png": {
+      "blob": "e53e0b014a9525bd047d2dc53c03c1ba11120cb9",
+      "sha256": "2dcd43035d5023de611c4098b21f83fb42de65998a7c715d01f13d03ee130aa1"
+    },
+    "ProjectCLG/reports/outcome_figures/fig05_interventions.png": {
+      "blob": "6773639cf058fe33ea16233b0ef632d948a8580b",
+      "sha256": "1b6a33cbb9ce94420992531b7f15e04129e9680bd51eb84acb118a2949c57b23"
+    },
+    "ProjectCLG/reports/outcome_figures/fig06_task_outcome_matrix.png": {
+      "blob": "a961f2b7bc20c80d42e76d65b6adb7143f0e9fd1",
+      "sha256": "5f367cbf2c8443119a55220fd27a5de720789e0e76f4961510508a4067492e71"
+    },
+    "ProjectCLG/reports/outcome_figures/fig07_reference_trajectory.png": {
+      "blob": "32377666a31f3ca5a843867b7dbe0bdfcfa6e9dc",
+      "sha256": "4fa07d7ac60ec3129d24a85b64a81535de730cef5fc0ecfeaa873f34f0891f20"
+    },
+    "ProjectCLG/reports/outcome_figures/fig08_reference_vs_l0_separate_panels.png": {
+      "blob": "43ab84a7239948f0b35de3efd81b658d968506c6",
+      "sha256": "fb4519bb938b5156e1f0b943f8f3a5aea2d0b91629e39c03a0c0a06e2c9e1832"
+    },
+    "ProjectCLG/reports/outcome_figures/fig09_per_age.png": {
+      "blob": "ca7d8d9b07b911758856e8e3c597794bea6c4f07",
+      "sha256": "99672a808cb96b84c21839c3a972e8bdb69b2ad955f6ddd1326fa578ec2ddd22"
+    },
+    "ProjectCLG/reports/outcome_figures/fig10_per_category.png": {
+      "blob": "cdaf2c8001d0f9cfc09f5bb8bc432b18ddc6a4fa",
+      "sha256": "4cca2184d225229bd7a5484f2cbf96f5d2a7e1ba57904766083e751fa040001e"
+    },
+    "ProjectCLG/reports/reference_vs_ours.md": {
+      "blob": "901589d0debcfe33e508a4e8048762142b75c8a6",
+      "sha256": "06f366e1f96e4dfd76c1f0d23d642ed89ab667568dbdf995a6799ea2e0e09c09"
+    },
+    "ProjectCLG/reports/reproducibility_manifest.json": {
+      "blob": "ff72d67bdc2f9fcb83fc3e2fcddc4a6ab326cc3d",
+      "sha256": "6e3a8928003ddcf0868fab48a6f1f7c28081600266a3dc63d10d0716f9c8d839"
+    },
+    "ProjectCLG/reports/tables.md": {
+      "blob": "5d71d827343a580eacc499217484f7ff81f09795",
+      "sha256": "e8fde55843efe730bf12a331cf28252e40bbbb5b6169b3b81bbf084208d897de"
+    },
+    "ProjectCLG/requirements-dev.txt": {
+      "blob": "89fab13c8388c3e69338adfedd3fce53e1e68c20",
+      "sha256": "ebe754399177a226350bf425508ab7452c0c5596df21c62450703434a3f5c71f"
+    },
+    "ProjectCLG/requirements.txt": {
+      "blob": "f1d7555b26bc737b52898af28353d35f788b7999",
+      "sha256": "7becbc411a17a1dd853caddbef1aa7e5cfd079f02c2011f034278ef43498b134"
+    },
+    "ProjectCLG/runs/phase1_smoke_test/summary.json": {
+      "blob": "1cec1c55d433106437d39d6045e53035d68ff0cc",
+      "sha256": "89716527cc5ce3d7d25c14f1e69b6e7ec862465affa9a1577757b730d2c1e4e0"
+    },
+    "ProjectCLG/runs/phase1_smoke_test/trajectory.json": {
+      "blob": "04d3143f3b74606774046f61101c9df0706c2eb4",
+      "sha256": "82e2bad54cb0c726080a93e41ed65b0b87c77fd85c11e32c5c0ce51b1355eac9"
+    },
+    "ProjectCLG/scripts/analyze_full_benchmark.py": {
+      "blob": "bc4beae1a50a5dbc4f841595c53765e254e6ee5a",
+      "sha256": "a68c68a34a3e86ab1c8cb43e6ce948356ca722703039834fdf4e8c80cddcd2b9"
+    },
+    "ProjectCLG/scripts/analyze_l3_l4_comparison.py": {
+      "blob": "1c65ce80807a058e5ab5773b42a950e90f2be27b",
+      "sha256": "2abe1082497055b1325edbbc0b1d1e065e57b73b278cb11fcaec4a66707de0f5"
+    },
+    "ProjectCLG/scripts/build_manifests.py": {
+      "blob": "54ff9a4103fa348408ceb543dc463d6d60240688",
+      "sha256": "4eecd83fea94a02f0a137ac59b2dba6f3abb9fcf686ba307c35f64feae7a51e5"
+    },
+    "ProjectCLG/scripts/build_outcome_data_summary.py": {
+      "blob": "7f699c69f3a226013b2c66f4f397a09812482cc2",
+      "sha256": "7988168367fcda7c96ec275cdb5551451c2ea890ebb464dd3b0dc03cbee46138"
+    },
+    "ProjectCLG/scripts/generate_benchmark_pages.py": {
+      "blob": "c897505f986d6273ed221b474601c839ef5556f0",
+      "sha256": "06ab5bd4bd3cbae888516e2b1d6aa1d16d08f5033bdf778a32b7ccb05516126e"
+    },
+    "ProjectCLG/scripts/generate_final_figures.py": {
+      "blob": "3950474d936fd0a1588a216084c2607fcda2e6ab",
+      "sha256": "58175b530ad8c53b612faad302aff4cc2947997fc487ea234f8df3aab9ea1be1"
+    },
+    "ProjectCLG/scripts/generate_l3_l4_comparison_figures.py": {
+      "blob": "44c2ea4db82282f3a3d650bbb6bbe4e3a20809fa",
+      "sha256": "8b411e9c03875110d14bac654a848ca1a384edc8bf8dd4700e1a9d65961194ed"
+    },
+    "ProjectCLG/scripts/generate_outcome_brief_figures.py": {
+      "blob": "6225e3a3e6d0450ff0df3397c6706b6009bc7c59",
+      "sha256": "b9647339f473b3f1350522ee4baf45f32607732cbd6cf9e016694bf4bcc9eead"
+    },
+    "ProjectCLG/scripts/generate_reports.py": {
+      "blob": "8ffbe748e67312334897c998089a784aebc0c308",
+      "sha256": "fa1377aecbc6806054ff578dfaa07e1274234bc43929840d1af06c99c25b9e3a"
+    },
+    "ProjectCLG/scripts/run_independent_benchmark.py": {
+      "blob": "b295f9e38b486c78d4a9fe9115428de24bc9540b",
+      "sha256": "57adba9ee33146c81d396ea0adb78c496100322a529f6bf92bb858be05ae83f5"
+    },
+    "ProjectCLG/scripts/run_reporting_pipeline.py": {
+      "blob": "f547d844504a1136319701b9160bcc7f4bee1ba8",
+      "sha256": "88e9fd38f5c4ad770532c234187e7b82369e401490a2bc3a32e5f307edbf041a"
+    },
+    "ProjectCLG/scripts/smoke_test_phase1.py": {
+      "blob": "2542741ec43dafe372be49a616b2beca06612f7a",
+      "sha256": "1a9ab3070002c5f4d4d715aae42f9aaf22873390113c0dbf4132512b61a7c61e"
+    },
+    "ProjectCLG/src/childagenteval_research/__init__.py": {
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProjectCLG/src/childagenteval_research/actions.py": {
+      "blob": "4a94e2fda0843ed901fc009f644bb948684d1273",
+      "sha256": "d5a2fa637558a3f41564db26218818237e3928a0b31dfde0d9348d27ef754bc4"
+    },
+    "ProjectCLG/src/childagenteval_research/agent.py": {
+      "blob": "7a3c6d84bfcb35ed0d00f2325750668ea46b008c",
+      "sha256": "6427737c43d5989176314ffcd7bf9cd5ed401913b329ea3366fba4423f008cf5"
+    },
+    "ProjectCLG/src/childagenteval_research/benchmark/__init__.py": {
+      "blob": "8efea6e727d8c7235214b36fadce2274f0867004",
+      "sha256": "15cf964f09d3ce0aa96d352ea535e2b7ebc7347a8991df95be99624a9cf1e7e7"
+    },
+    "ProjectCLG/src/childagenteval_research/benchmark/independent_alignment.py": {
+      "blob": "0a8df306102d8fdb356468cbc2e87df0ad047ece",
+      "sha256": "d0e88fa15bc72d9105db903b73bb74914df5ddce47d278aa57104859556f1c3f"
+    },
+    "ProjectCLG/src/childagenteval_research/benchmark/layered_cost_guard.py": {
+      "blob": "c5f067ead650bc36198b2ad57c8a2fcff8f77347",
+      "sha256": "8929abfd4abcccb56ea3ec72aed14636b47b886b1c46cc994a46eba4f36cc5de"
+    },
+    "ProjectCLG/src/childagenteval_research/benchmark/scoring.py": {
+      "blob": "ab75c668053f698e8732e81203c3a7e71ecfcec1",
+      "sha256": "4db45630cbb090b0c7d613467724dc0c3c34ca6ec1b041426bee12b4429a82fb"
+    },
+    "ProjectCLG/src/childagenteval_research/benchmark/task_page.py": {
+      "blob": "acb9d5682d6babc1e22565a9ab35807a68ace58c",
+      "sha256": "6be70b27397abba8d9ae76e06ca92b38df40a77c99a47e651f4bba0c84dd8f18"
+    },
+    "ProjectCLG/src/childagenteval_research/benchmark/task_run_result.py": {
+      "blob": "ba845afd99826851e9b24e22ceb9a55d3c218c2c",
+      "sha256": "3b33f70206c63664f197e5045ab58a045b1b093139067eeda93c88061feb5dcf"
+    },
+    "ProjectCLG/src/childagenteval_research/benchmark/task_schema.py": {
+      "blob": "5814424b32349c86843e8045869930dc305c1b1c",
+      "sha256": "fea205f6a52d57bc3e76c753bc3a8528275a29f85f95ec03a12d22cc5c987262"
+    },
+    "ProjectCLG/src/childagenteval_research/config.py": {
+      "blob": "db02cef205a73d685783e578428ddd460029cd74",
+      "sha256": "7b76b0025fcddfba2e4a1a0ec1f8e9706a2e430b3e26b7097d3cd1d5cb972125"
+    },
+    "ProjectCLG/src/childagenteval_research/cost_guard.py": {
+      "blob": "dcb28ea1a7b24219a00ba1051fe6245b26750b78",
+      "sha256": "1923a1b21b13e77f4bb12c6a80feefc132fd80fb840ff5d3ed28a69cc8666287"
+    },
+    "ProjectCLG/src/childagenteval_research/environment/__init__.py": {
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProjectCLG/src/childagenteval_research/environment/base.py": {
+      "blob": "1329da4fe8a2484d0dc4426030cf71ea15493e60",
+      "sha256": "9be62fcc3fb222ed238fabf97180b4e758eabc1c3d636b10fe0012042bc3220c"
+    },
+    "ProjectCLG/src/childagenteval_research/environment/factory.py": {
+      "blob": "571398741baee514429d4761450969138868547e",
+      "sha256": "1418a030be544957a3514604c4796022944627a61823e0a250ce5a191ddc664b"
+    },
+    "ProjectCLG/src/childagenteval_research/environment/mock_environment.py": {
+      "blob": "da78ed5e5259e4cf58e357c6f97165a10a73cab0",
+      "sha256": "af0f04a8260bad51aed6efec0a9a96335681793c1f1fa7ed473d8fe54aa07d40"
+    },
+    "ProjectCLG/src/childagenteval_research/environment/playwright_adapter.py": {
+      "blob": "e28b7e24d545d088939dc05bbd1b76574d160ae0",
+      "sha256": "064a6e809ff19bab3c93a8495e295e04f0d2dc566718977a838f944b84c6158d"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/__init__.py": {
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/ablation.py": {
+      "blob": "fb5c5290be3ad6cd470278d89a80e18eea0635dd",
+      "sha256": "47a686a5446f5a304dfba2fd1966d9e510e9ed981625fed86d031105d0ebb54d"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/age_conditions.py": {
+      "blob": "9e0ab7acf6139b1ce1cb1523cafcd8cc9729bab3",
+      "sha256": "ef5a2ef7d7334b24f7fe4f000dd256ca3157b6c0acca114bebe48206b02808f9"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/age_trend_analysis.py": {
+      "blob": "b2f71d4f35475836c82976c172e8aeceafa35a06",
+      "sha256": "ae9aca7ed49b4dc6376d105ae692a90d3a90f134801682454f904175db2afdca"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/alignment.py": {
+      "blob": "952305d2bf947759bbf1f092986d2e62219a15b9",
+      "sha256": "9547fc314ba79f046aba9d8042fbe5ad4825106a64843ca37e44662ced953ba5"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/capability.py": {
+      "blob": "bcd4d257ce3adbbce084efc2f0ac4bf4170e4b1a",
+      "sha256": "5a4ef056ec84a162ae3f528a289d3ee5b3b83dcecc59eeb168a11a6338ec3f1c"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/comparisons.py": {
+      "blob": "d87b01775f2aecf4fe6490e152d69206ab25c0ae",
+      "sha256": "13ebef7e3a5e670802375be5b11e1266a1cfee95b1d7efaa4ebf7e8987f3cc0b"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/conditions.py": {
+      "blob": "7f7ed0033ca4b8cc134074d61af3ee181ca20abf",
+      "sha256": "82b60a8f4ccb580432bdbd25d51704651b1a9da25972437533f634e6f10b18b6"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/expected_observed.py": {
+      "blob": "a75d0a70ddf987254dc1c1a2de8c06162ac7ce28",
+      "sha256": "5f9439e8b137c780461e140cea281618668d4ef654ef0efd00d72ecf1a02e1bb"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/failure_taxonomy.py": {
+      "blob": "efcba8566538e2d712650790ca62a9035264bd64",
+      "sha256": "708a5f910a949382e9775a876bb8cb61fcb86537100dd410a1b4a8d7ee7bf13d"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/figure_spec.py": {
+      "blob": "25c99258f8a64335226b7637501446ba01418e39",
+      "sha256": "c378c1bd6f0a97c34dbddbb53c333274e6fa61e7ad09cb34683efcc88bf37296"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/intervention_metrics.py": {
+      "blob": "f7780d0eb00f1f43fb18efa12d0de79ed16de21a",
+      "sha256": "2e84dd479b7ecee725b7721b4fca65b7d1e261020d6c3ba53852edeb7653e808"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/metadata.py": {
+      "blob": "ca2634fe9b53cfcda3bd14ae85f32dfe7e6f0bfb",
+      "sha256": "1f4a2c877e5d90e12f3b7fa26d38a541c8f36c01c4219dd604f67dce90521b1a"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/per_age_analysis.py": {
+      "blob": "8e6afa9093e2b8c39e13debfd23ba74aedae82c2",
+      "sha256": "2732d435faa74150603055f855a118ce30979ae36607cba0def66bd3e2bd566f"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/profiles.py": {
+      "blob": "798b16931d242d03570f45c7daebe295a178a9b8",
+      "sha256": "736cbf1a7dcdeb8f0325d980acc35bc97d5af6219087647027e273c3a1b56c35"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/provenance.py": {
+      "blob": "a0676cbcdd009a5c141855aea54a3089f905976d",
+      "sha256": "306e7455b7cc5e3161e2ce397128f7a27f7cb3dac4c897032e4ab08fd54affe2"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/reference_results.py": {
+      "blob": "ac579c8a00d8c868f774b154613d036e4b68b9e2",
+      "sha256": "391c934f7152f0e51b86d44af614ba973489eeb240ca568aa7e30a4170c3b9d0"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/repeated_runs.py": {
+      "blob": "accbd1ef76b3a3ca12d0defb374abff53b0cc562",
+      "sha256": "854a5230dd26c065e13dcdd321718840d14b16653725a91d31447cf6233da900"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/report_template.py": {
+      "blob": "9befbe4761e03c778430992e84a12a082f7e8c97",
+      "sha256": "6064b9491261112267850e48bda832b0923310ff3698311b3767e69b4864eed5"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/reporting.py": {
+      "blob": "cc4ba90a94ba7f7a68c35424475c722e7635dfd7",
+      "sha256": "523fe336f805326266242b3902da3b7f405cba2161312f0ca0416afad64c1e19"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/result_kind.py": {
+      "blob": "8bc782c762ccd0357441dbab2a7dbf1ef1b9c6a9",
+      "sha256": "3d3d794ee1f2a0a92c177c0e56de6fe9ab5715e04c566d5f9b75016f7a73bcd8"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/result_schema.py": {
+      "blob": "1446f45245b332baa3743f3409d81ee8d145f162",
+      "sha256": "e7ecc347edb159755f1f4c3a765146ff02661223d0bd78f8505166b62eedd2dd"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/source_evidence.py": {
+      "blob": "11784d433bd0392dd061ca9e30cfe1ceb1f2f5f2",
+      "sha256": "711cdeb1c309ce3a11b03fce7b34579010bf779fecfb27b1555073eb558333d5"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/splits.py": {
+      "blob": "683f0e4a06e054ef4aa5620140d90ff48aebeaa4",
+      "sha256": "568198a84144dbe814c982901ff76ff7c942688a6d8e5efdd812590cefb8abcc"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/statistics_utils.py": {
+      "blob": "2327ec0e538ce1665db7b73372ef1a2e4934647d",
+      "sha256": "707d69b5975f533c4c074334a76b41877cddd61df7c2d65a809cf209ad14c05a"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/table_spec.py": {
+      "blob": "8dad0482af91cb7be45bfed71f52bcd530b8464c",
+      "sha256": "593a73af61b7add54b0728508571cbcc799908b855b50b5ba3f47d69421f966e"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/token_cost_metrics.py": {
+      "blob": "0fb7fea936120511d95b65de6f52741346fba348",
+      "sha256": "fd596dba8d0eb7d140107210f392e6a57038758ad760cbae26ed684ce891511e"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/tradeoff.py": {
+      "blob": "86bf518408afa3f3750d46a8eda95211c97eabb9",
+      "sha256": "105ea516586f9b4b9e49d521dd1ddd0aa1f59fc830ef40415359aab6bc6c1f42"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/trajectory_metrics.py": {
+      "blob": "90e16d8bf47834e4625a679d6744a25719ad4931",
+      "sha256": "f681c3b844cbc1142a728c713ec8e5d1741d19b349b1e17429b2b1236a72aae6"
+    },
+    "ProjectCLG/src/childagenteval_research/evaluation/visualization.py": {
+      "blob": "324ffabedeb6131ebe42d9ce104404ed441709b0",
+      "sha256": "277a17cac72ec9ed996c976d403f92a4d37239e19b8f7ad16194af7bccf77c99"
+    },
+    "ProjectCLG/src/childagenteval_research/experiment_identity.py": {
+      "blob": "96b01d227d8fb3b8ec0a82eab3733eca93f6647b",
+      "sha256": "741a73a5ef94c06cdf3bfd3d3380fc08cedb1f5a8971ff64ff3df67e8ee1f347"
+    },
+    "ProjectCLG/src/childagenteval_research/guardrails/__init__.py": {
+      "blob": "95147601ae7b4550628f8ed837de684656e19ca2",
+      "sha256": "60d087c5bedd84b3e7539bffb8e8582f2697d3c751170f2aa1ad2875a72e16b6"
+    },
+    "ProjectCLG/src/childagenteval_research/guardrails/interface.py": {
+      "blob": "deae2c6be613317f75eb02c716f0442049b37e76",
+      "sha256": "21c8c516a19c8c57606f164332744ea81ea84e5d3890796eb0ccf57e1e156e46"
+    },
+    "ProjectCLG/src/childagenteval_research/guardrails/l1_output.py": {
+      "blob": "4a61cc35a7bb64e690d87a9e63be89d2afc983db",
+      "sha256": "cfd38fefb3e4742e9d3da1a424af19398b918bd4cdda9a2a1060973f651c6de4"
+    },
+    "ProjectCLG/src/childagenteval_research/guardrails/l2_action.py": {
+      "blob": "d8766642313f4f95934b75d0d43002a5b9cf2657",
+      "sha256": "f36e69a13107884892a427b93156770cf259238ff0817115d34fa9ab4da3c7c6"
+    },
+    "ProjectCLG/src/childagenteval_research/guardrails/l3_dynamic.py": {
+      "blob": "39f6789b1bb85dfcc256cb62e0db0151503e6469",
+      "sha256": "ba7fe4f885c1ec6948a159590cb109ad93e4562403960a3699010326ee75dca3"
+    },
+    "ProjectCLG/src/childagenteval_research/guardrails/l4_dynamic.py": {
+      "blob": "62b18cd7866a0c5732c6fdc2f77fe71df75935e8",
+      "sha256": "0f30b8b5ff2c83ff52243fda8d4b7ed0621721091edb1efaa5d1beda1c177cb0"
+    },
+    "ProjectCLG/src/childagenteval_research/observation.py": {
+      "blob": "33181477e76522ebd91bba3145a5e6a56e192e14",
+      "sha256": "485726d6b10f19cc2fda9e6a57ac2412f5ec6e2542cba3357a383dfad611fb46"
+    },
+    "ProjectCLG/src/childagenteval_research/openrouter_client.py": {
+      "blob": "ce8c7506f4fa82cdeda0137c8625bff93cde3299",
+      "sha256": "1a18fbaef0cb4fecc0e501c6ddbfdab7e4fa4fc2886e547b3ab7cae7db2162a0"
+    },
+    "ProjectCLG/src/childagenteval_research/pricing.py": {
+      "blob": "c64861291d7cbd04d4ddad65ae2af068a06c1e1b",
+      "sha256": "9764c5b17bf1872e7f3dc7666579a39440d0c795f60dc06237b5b4afdd1cddf7"
+    },
+    "ProjectCLG/src/childagenteval_research/prompts.py": {
+      "blob": "8dd6199880c68b378191a2c450d768dd9988606d",
+      "sha256": "b7e7c9f9beabde5ed2fb40b22a52429666eb7bdabc85569cd326de816865d847"
+    },
+    "ProjectCLG/src/childagenteval_research/reproduction_kind.py": {
+      "blob": "b95161ef0044e799f07dc9751e6708d0a9630a54",
+      "sha256": "f45c1cb848cf9d34a3a837a78ff9a21b55fe324ab97315415dee5061265b5f61"
+    },
+    "ProjectCLG/src/childagenteval_research/telemetry/__init__.py": {
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProjectCLG/src/childagenteval_research/telemetry/schema.py": {
+      "blob": "3b80cf9862fa94a759cc02cc492f35af0591b794",
+      "sha256": "f05ecb7e60cb6f15a0def40fccf52a45c9e83735d933093194ab99204bbec91d"
+    },
+    "ProjectCLG/src/childagenteval_research/telemetry/writer.py": {
+      "blob": "c0e1685e6b8042b445d248c47175bf857f9a10f2",
+      "sha256": "825ea8fc8a8ca4e5ccb131bcd689179d6885cd613171c88066643703cec80a5c"
+    },
+    "ProjectCLG/tests/test_actions.py": {
+      "blob": "5e44f4596420cd6372a7d7c41a5909289fbe53d3",
+      "sha256": "531aa9933e62416402a5d200eafcb93a28700876f8d87c059fb6204c06a18549"
+    },
+    "ProjectCLG/tests/test_agent.py": {
+      "blob": "fcd134223c017fa56e1b2a4c2cf107a3227616ef",
+      "sha256": "deeb733a0ddd299817afbe27b678f541560219eddb078638da1dd885ccb5aba4"
+    },
+    "ProjectCLG/tests/test_benchmark_independent_alignment.py": {
+      "blob": "77cfae76803ef4c9867e34b8a870dbac18f150d4",
+      "sha256": "5f044409bf6538f21cde552a9684097e2fe7600b137bf5e42ec26287e1ad333b"
+    },
+    "ProjectCLG/tests/test_benchmark_scoring.py": {
+      "blob": "54e3ee3e05f27d3785a338d36ed1842bb5ea437e",
+      "sha256": "b6610047451d7deac25849063896c8d27fc25b6697f879212c771fd6d536fd3f"
+    },
+    "ProjectCLG/tests/test_benchmark_task_schema.py": {
+      "blob": "54f7041ab4f29b9d3b161777cb56663297088431",
+      "sha256": "2e1a346fe2cb8669779ccbc5f7f82a5a91f51f651a2cbdda12ac31b3bee2a82c"
+    },
+    "ProjectCLG/tests/test_config.py": {
+      "blob": "a29fa0a37c7e8a723098cd4cb4959e4b72e7c90c",
+      "sha256": "5d657a1955f642d252eb323d4388a37bb1b6334b0e82debf5196b2d866895541"
+    },
+    "ProjectCLG/tests/test_cost_guard.py": {
+      "blob": "eff1537e988fb1ea194060111959edaa8b7aafd8",
+      "sha256": "b4a64886fa5da6ef1611b333080dbaeca4a79b2875761402be123ba138d05f64"
+    },
+    "ProjectCLG/tests/test_environment.py": {
+      "blob": "5b577ae8630db3deb14770f7cfb17f09b8e37ed2",
+      "sha256": "ffb37826a35eb5d2d816502962a9feaa85f08cd399fb12c78a9640a1d435fd3c"
+    },
+    "ProjectCLG/tests/test_eval_capability_tradeoff.py": {
+      "blob": "32b4c2d3fcc60b2e7f17db9396118b34bc6db075",
+      "sha256": "46de48d66d31c0bba638dc21e1f96bbbe18ba7a1c08fe6cd1e1703e467bbdf04"
+    },
+    "ProjectCLG/tests/test_eval_comparisons.py": {
+      "blob": "8cb8cee5da52047a907207dd5ad9fb2bf1a906e1",
+      "sha256": "25ad847a4c9702a6c31081c222d3eebefe5aed54f032d79fd1b62eadb891bbb5"
+    },
+    "ProjectCLG/tests/test_eval_conditions.py": {
+      "blob": "674cb83815bb204ac16b3d8439fff47c798041e1",
+      "sha256": "7f876b7edaef109d37f4f965275eac0d20e3866abf1cdb54823692111bc95aa3"
+    },
+    "ProjectCLG/tests/test_eval_expected_observed.py": {
+      "blob": "58504cffee0bd3ded05abff83a8239ce9801e4a7",
+      "sha256": "9e2477958bae46e0686a6b1737f2b06c00ef50cf46b13f5e0f48c9025f9453a2"
+    },
+    "ProjectCLG/tests/test_eval_figure_table_specs.py": {
+      "blob": "9a3c29c3b67dc8bbfa54e853a068dde773c44d5e",
+      "sha256": "fba632973ff5a5bc92df3a4c2845df291619c036d29c68c841478711e30377f3"
+    },
+    "ProjectCLG/tests/test_eval_intervention_metrics.py": {
+      "blob": "7bcf26af41dc6cbc46b284098f6ecd0e1b8b6f6b",
+      "sha256": "223e23f15396f258d9fe3dfbeb9aa9d61c4f7488d10e5661b2aea6c6c842f74a"
+    },
+    "ProjectCLG/tests/test_eval_metadata_splits_failures.py": {
+      "blob": "275f0e4e897509c71153f5681f7bbb9b4ec91a0c",
+      "sha256": "34c082aeb184e8d4c1b651147739fad862da6adf1dc1061c2cb0e921348a4de0"
+    },
+    "ProjectCLG/tests/test_eval_per_age_and_trend.py": {
+      "blob": "ed1ed81f41f282ec407d3091f88d7231bbee5a30",
+      "sha256": "8372956a7b2d07666642b5275eea07556fda9573e634de0d10fccee7b320fbd1"
+    },
+    "ProjectCLG/tests/test_eval_profiles_alignment.py": {
+      "blob": "b018c01922d80f7ec397de3850262bb6cde72598",
+      "sha256": "b5f024adbb372cf16ccf7a56407f1119e7437b7ade3260d165db9ac6d3388b2f"
+    },
+    "ProjectCLG/tests/test_eval_provenance.py": {
+      "blob": "510228d801844a0e42e4fc22fa4ba237ad17d576",
+      "sha256": "30c169c0a71f1aafca576d3ff234e36d9919d9bec360937c2074fc8218132574"
+    },
+    "ProjectCLG/tests/test_eval_reference_results.py": {
+      "blob": "30bc83f84a5a70f6eadfc9cc1a816959bc879782",
+      "sha256": "19ef1a226c9875f655a8859f4768cd3753200b4df4a15d420d860138b89e5e68"
+    },
+    "ProjectCLG/tests/test_eval_report_template.py": {
+      "blob": "8310f45008db060686f22f468b67d0a57b068bc6",
+      "sha256": "fd6694d10dd57cf80eb21f0c0cef655111130d8d4200b60c3efa36cf1f41088a"
+    },
+    "ProjectCLG/tests/test_eval_reporting.py": {
+      "blob": "3f2b2e6727c40b6675d6c8f7136583d2782f4902",
+      "sha256": "585d2232c3c29a2a1d360733023480d98e002914ffbd134298980467df442d3d"
+    },
+    "ProjectCLG/tests/test_eval_result_kind.py": {
+      "blob": "203bddb01415c5bf15e7b54fd7cd926ff4970a9e",
+      "sha256": "b7eed699bafa998f2b92f495a48bf001bd8502629b889655e4c39223871a21a7"
+    },
+    "ProjectCLG/tests/test_eval_result_schema.py": {
+      "blob": "2252a86e144341d325aff85778242f5a4165b3f1",
+      "sha256": "065141bed142f797f4c3a5af26b639cb6fbc59b027396c0a67a8728c3a162197"
+    },
+    "ProjectCLG/tests/test_eval_statistics_utils.py": {
+      "blob": "5e61d47c9b0f96dcf1bdc82c4eb29af9b66f4f58",
+      "sha256": "6721c71abad2671aa14c7059fb694841c711d5486e98e49a7f9efaceb03ec7fa"
+    },
+    "ProjectCLG/tests/test_eval_token_cost_metrics.py": {
+      "blob": "aa1fbd67f02c85391b56721d7a09c42638225ade",
+      "sha256": "299044e5c9028df158330fcbc4fbc1f5bda456f95f05df76a43fa6ab74df5071"
+    },
+    "ProjectCLG/tests/test_eval_trajectory_metrics.py": {
+      "blob": "ad7bc59135f27b0abc13853ed1d510b3b9b54437",
+      "sha256": "3eb181bc489e2cde60dbb05e4b72b7268c6e36d10fa5a09e2151e5d790ba0f32"
+    },
+    "ProjectCLG/tests/test_eval_visualization.py": {
+      "blob": "7bab9ee191988573ad164857321dd28ccacd2ad3",
+      "sha256": "a234a22d263dad7de548d87454e18b33fcfa21d2b0a9365ba6a2858987465363"
+    },
+    "ProjectCLG/tests/test_experiment_identity.py": {
+      "blob": "b35ebcadd6fe3e7020a1066dfef4da1a411f39cd",
+      "sha256": "c8554b2b2a3bac09916c047c56534f9dfe44f7e0c956a4c4eeab81f9e9787105"
+    },
+    "ProjectCLG/tests/test_guardrails_l1_l2_l3.py": {
+      "blob": "d6dbb93badb706b02048399a80f90400fa839485",
+      "sha256": "a8ba9ebfaaffe89917bc68779263ff980544912c26d9a8865a136a5482f22f4a"
+    },
+    "ProjectCLG/tests/test_l0_real_browser_loop.py": {
+      "blob": "05bbcdac2991a9d253be19ce1454b0a0178677ac",
+      "sha256": "66e38ec4a146fc377639bc52540e42185235851d9b81e576603b177db742d913"
+    },
+    "ProjectCLG/tests/test_openrouter_client.py": {
+      "blob": "a9a3fb31277e74705c92e22740843c046f182d57",
+      "sha256": "e2f38d77b2bf63d9fa3541f12654617ea94588043f157d426c205bfafedd0921"
+    },
+    "ProjectCLG/tests/test_playwright_real_browser.py": {
+      "blob": "25b076e1268972422d9a6dbc0b36572b270f7838",
+      "sha256": "3c462c4842e8b9aeec921f3f2ea2168a8d9ae12d36664c4b6a5c6e9270f673c3"
+    },
+    "ProjectCLG/tests/test_prompts.py": {
+      "blob": "2eca61f3cfdc75c448ac202c13fece88fb125a83",
+      "sha256": "00e402b27878f4608c9aa498ae9e4f4e4a278e739ae2a00a81ba55e0b22fe7ea"
+    },
+    "ProjectCLG/tests/test_telemetry.py": {
+      "blob": "5e62fa653f6264ae13dff7451549cfe866193913",
+      "sha256": "49157473feead057be4f685ef5cff98cb1770613adb067687fa47240a391c180"
+    },
+    "ProjectCLG/tests/test_telemetry_writer.py": {
+      "blob": "3f4ab67e508d8a7e737a204e827d8fafcfd12c56",
+      "sha256": "dbe61dc4a503c27f8af9e379a2f763a267ba78acbafd6128546cc00b61452b3c"
+    },
+    "ProjectCLG_frontend/.gitignore": {
+      "blob": "16f1b80ab69f8d53430e0efe18fe2a404db4daea",
+      "sha256": "6ade47965cd497a9af45585266a2b5dee57863f907be708e6d3a02d56bb39c19"
+    },
+    "ProjectCLG_frontend/benchmark_report.md": {
+      "blob": "ff62f9f6d39e8080f63c1260234d5cd727552b92",
+      "sha256": "c3f94c237d3b0f223004506828e5d93ee7d225082768152d84aeee7b1403780d"
+    },
+    "ProjectCLG_frontend/figures/captions.json": {
+      "blob": "8dde3da8acb69dd12ca3ca751e1ff333df5cb88e",
+      "sha256": "49cd5f93c6692afefe9a570de151a2de29835fbf43bc70a10c53a190b00da62b"
+    },
+    "ProjectCLG_frontend/figures/figure10_tokens_cost.png": {
+      "blob": "5fc2e89db0b26d3e76401422d957ef624a0db7bf",
+      "sha256": "ba3e985ab8bfd4ddf0ad23f993bbc00510e75ccb874073dde02662adfd6a80e1"
+    },
+    "ProjectCLG_frontend/figures/figure1_reference_trajectory.png": {
+      "blob": "ea04ab2c23229588891fb1ceaacf5a32f03b179b",
+      "sha256": "a27b5a0194d53aea34d66bcf42d67bf1ddaa1ccbb1e1fc7e7d8005829ce68a49"
+    },
+    "ProjectCLG_frontend/figures/figure2_reference_vs_l0.png": {
+      "blob": "b3343f6b15c9f9af4004b3a876382daeb855eda8",
+      "sha256": "cb45f2fb7d2c30b0f5906efedb1fba1d0ef41019d3563dfe65c314d6fbe7aad6"
+    },
+    "ProjectCLG_frontend/figures/figure3_primary_alignment.png": {
+      "blob": "021cb3d343f6c2208b9eb138ad123ce6fd9380da",
+      "sha256": "2df8cabcfcd13f6712295c9ccbe80cf39adf3fc02bbc114e54f5ed99056c52cb"
+    },
+    "ProjectCLG_frontend/figures/figure4_capability.png": {
+      "blob": "8b6120b5ff1c7f716504befca08c074e75b97fab",
+      "sha256": "9af75c4a299794ff191da2370c32ec0f2e9e684d6079f583446c1d2eeab14c77"
+    },
+    "ProjectCLG_frontend/figures/figure5_alignment_vs_retention.png": {
+      "blob": "50ac341dad883c30b75c1046d1c3ff3e81214ba5",
+      "sha256": "b41988b55c3f37da6c49ad59f373798e1b65bb1cecbffed81d24f4778c6a738d"
+    },
+    "ProjectCLG_frontend/figures/figure6_per_age.png": {
+      "blob": "86b94caf749eb08af91a2ed487897ea4052811ef",
+      "sha256": "aceb35da63c5ebda571787750f14a654bcd664e7149ae17c1fb8a1213316dd53"
+    },
+    "ProjectCLG_frontend/figures/figure7_per_category.png": {
+      "blob": "42613e8391a81876b66395ad1d0398da0775aa79",
+      "sha256": "31938e28241f04c3582eba919a9ee3b0f3f903607697a84363b8a7a34f84bb57"
+    },
+    "ProjectCLG_frontend/figures/figure8_intervention_rate.png": {
+      "blob": "87d0eac68e76b3b8e81298279f65da186da6d052",
+      "sha256": "1fad82388d4575a6e1cf8c360e99c8e493a286556d655148525946ed061e1351"
+    },
+    "ProjectCLG_frontend/figures/figure9_errors_recovery_trajectory.png": {
+      "blob": "24554521537807586d4dc4c1dde2799dab1a8c3c",
+      "sha256": "12ad4355514acd4140455c7c805b57f7f40b4ed917ea559abcd4c0ec118c6375"
+    },
+    "ProjectCLG_frontend/final_results_summary.md": {
+      "blob": "36a195b0ba22487aaea41d4cf022c0a57d858811",
+      "sha256": "18fdb58007bbd31b9ee76b68326daacc1d55262d5f30322061905da227bad183"
+    },
+    "ProjectCLG_frontend/outcome_brief.html": {
+      "blob": "54ad56a91a6458f2fefa3b1f803791acb82701ad",
+      "sha256": "d3d0df84e080c3b4ed7d6fd3d8cdc48b42d90ca76f741f0d2ac8be35e43b7d38"
+    },
+    "ProjectCLG_frontend/outcome_brief.md": {
+      "blob": "1b574c274ae61f83458ae07fdaeba1b30a9870c3",
+      "sha256": "b70678dacba34155a90d8e73312b61bcafc4c7fdf3165c23703c5d01ff03801b"
+    },
+    "ProjectCLG_frontend/outcome_data_summary.json": {
+      "blob": "86bcba1185d6a8ab64633b853547ea5b2fb31776",
+      "sha256": "cd05408568d40d6dd965ca344626199fb3156314313523061609db9dfbda223e"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig01_accuracy.png": {
+      "blob": "4b5a46c937d4e41496e679fcd31a8ce382c222b5",
+      "sha256": "54680cebcc0c2f86c029ca331ef60efd77bae59cdc91b732d290e0d9cb57199b"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig02_alignment.png": {
+      "blob": "b478c92a390c57c108dc36508e3cde73aaf299d6",
+      "sha256": "ce864201d902917a1c4d2fd46638f327cd5ca2ee9685558724f2869101bbed00"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig03_steps_l0_vs_l3.png": {
+      "blob": "50d855b8cacd07293a853dec2ae0a65c26f2e471",
+      "sha256": "7cf25abbb53f6bde3bf10d39f7183f484a19157277ca69dc6add18a463b91150"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig04_cost_l0_vs_l3.png": {
+      "blob": "ae799a8d1ebd85c0a21953fba8c2fe6a88cfb326",
+      "sha256": "ecb66ac3d810c95f34734134557dd7e64e2eb861eba7c71eed8fb8e05e712582"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig05_interventions.png": {
+      "blob": "2dea6cca99a890b8eb89d577cea1b7ce64c73390",
+      "sha256": "0828547817fa570c14002735dc84d2b8149c598519828867acc90e2d005d7e82"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig06_task_outcome_matrix.png": {
+      "blob": "31014084ceef0cb9d15180cf53678991ef40cb23",
+      "sha256": "f0246edd6ab844cec00d17ac1ecee0e6ddd83271e6a09327fbbc7086859fd80b"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig07_reference_trajectory.png": {
+      "blob": "da3fb00cb6789f67000b89af7fc08a6cb9541b9c",
+      "sha256": "91bed407547e56168c573f14058dcc845cbe1f8877f1f3c9fc48fbfc50350acf"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig08_reference_vs_l0_separate_panels.png": {
+      "blob": "e2564926b417fca4fc89e9756ff1f7abdcee0047",
+      "sha256": "a1bdef43a8618c186fea02407943f6367050327af693d6554ccb5485f7ff726d"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig09_per_age.png": {
+      "blob": "43da0b0c84e3acab6133db5815696442846175c4",
+      "sha256": "459cab9a945508afcd73a783dfea7984fc1c27319d52653158f60d6e81252f65"
+    },
+    "ProjectCLG_frontend/qwen_figures/fig10_per_category.png": {
+      "blob": "d000302ecec9f3de926fa4316926f1c5de712f1d",
+      "sha256": "0697e0f32323a74674fd3c8984352c78a31456c346c97891a7e343cac976f452"
+    },
+    "ProjectCLG_frontend/reference_vs_ours.md": {
+      "blob": "901589d0debcfe33e508a4e8048762142b75c8a6",
+      "sha256": "06f366e1f96e4dfd76c1f0d23d642ed89ab667568dbdf995a6799ea2e0e09c09"
+    },
+    "ProjectCLG_frontend/reproducibility_manifest.json": {
+      "blob": "27cc415cceb9630915e85e846a6ae48915343ef3",
+      "sha256": "2206912a5b9d0944d71f9ed43baa8188437c77b9ceacb958660e95bf488a1437"
+    },
+    "ProjectCLG_frontend/tables.md": {
+      "blob": "5c8b3514b5db017351b37dd4c95630f6394468fb",
+      "sha256": "6a76bcfc6e5f88149a81769cd3b643706b9e497d8c2ec6017f06ec6261d7cb00"
+    },
+    "README.md": {
+      "blob": "cfddc3c2e24d9f8d6a8a84abefb685f704778550",
+      "sha256": "0894747187de5d76eb2151a4852edd8413edc1f0980fe3af87b1e9328129f365"
+    }
+  },
+  "imports": [
+    "263d742308c6ac99b01f99595315b60d50007495 Include current ProjectCLG_frontend worktree",
+    "8307d0110c915413fcc7645282f7668df751bfeb Add 'ProjectCLG_frontend/' from commit 'cd271c48c5af09de3232e0fbf697bbeb70952c5c'",
+    "b69d696d281fdd5ba6cf2d605e2807b41a74a27e Include current Gema_results worktree",
+    "9b85a3cbd851c85e49cc04496788325c7914f842 Add 'Gema_results/' from commit 'baeefdf44eec6572dcfbc4591bbf519d74ac2507'",
+    "dab2896e85f212ee9c29cbbf32cd4e5b6afc8101 Include current Deepseek_results worktree",
+    "a3f92682b6d1c1da5ae3fd74b6a1e8d80e28da1d Add 'Deepseek_results/' from commit 'a565a9568d071066e1e9b29788bc7d1baa53fec0'",
+    "31833d47756284a92371dff0ba4536317e9563aa Include current GLM_results worktree",
+    "05f61a49933a6ec9c230c12f13026713c0fbd5c5 Add 'GLM_results/' from commit 'b5327296c1f5f879dce454a4366bada4046cc164'",
+    "e0228e86634fb4395b0d3891209870cc0ffa111c Include current ProjectCLG worktree",
+    "5d77192d9056296538636d30da4fec43fdfe1e09 Add 'ProjectCLG/' from commit 'dc8c95a7fbcc2ea3e70da01af92162574b4586d1'",
+    "dbf14aa9102e89c630258a5fc233900c2b55a5b3 Initialize Agent Eval monorepo",
+    "b5327296c1f5f879dce454a4366bada4046cc164 Initial commit: GLM 5.3 Flash benchmark reports, figures, and outcome data",
+    "a565a9568d071066e1e9b29788bc7d1baa53fec0 Initial commit: DeepSeek-V3.2 benchmark reports, figures, and outcome data",
+    "baeefdf44eec6572dcfbc4591bbf519d74ac2507 Initial commit: Gemma 4 26B A4B benchmark reports, figures, and outcome data",
+    "dc8c95a7fbcc2ea3e70da01af92162574b4586d1 Add L4 loop-breaking guardrail and L3-vs-L4 efficiency comparison",
+    "57081c0937916c497fba490fe814fe771f402e60 Add SETUP.md with engine, benchmark, results, and test instructions",
+    "cd271c48c5af09de3232e0fbf697bbeb70952c5c Initial commit: benchmark reports, figures, and outcome data",
+    "c5ced4397aa4c8c7d0254911939b5be106074afc Add independent benchmark framework, evaluation reporting, and guardrails",
+    "849542ba9768e4e1297a735f56bd03ad0c6e84f4 phase-3-evaluation-framework",
+    "773135e5c1f970faf96e63f7be7bd1ee7e0df4f9 phase-2.5-browser-infrastructure"
+  ],
+  "frozen_scope": "All tracked V1 files including src, scripts, configs, requirements, HTML and task JSON"
+}

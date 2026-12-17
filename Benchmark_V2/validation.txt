@@ -1,0 +1,19 @@
+﻿V1 files 401 manifest 0ae6fc1bc06cac44ffbb5d74cb9dd3f5c3f2cfb98adfc9962d3b6b5bfec507c2
+benchmark_scoring 10 passed
+guardrails_l1_l2_l3 18 passed
+prompts 1 passed
+32 pages, task keys, scoring probes and L4 boundaries passed
+Unique 256 duplicate historical rows 96
+Core and frontend totals reconciled. Dedicated report experiment IDs disjoint.
+Counter({'ceiling': 18, 'floor': 8, 'mixed': 6})
+floors ['planning_age10_v1', 'planning_age13_v1', 'planning_age16_v1', 'planning_age7_v1', 'wm_age10_v1', 'wm_age13_v1', 'wm_age16_v1', 'wm_age7_v1']
+ceilings ['abstraction_age10_v1', 'abstraction_age13_v1', 'abstraction_age16_v1', 'abstraction_age7_v1', 'integrated_age10_v1', 'integrated_age13_v1', 'integrated_age16_v1', 'integrated_age7_v1', 'language_age10_v1', 'language_age13_v1', 'language_age16_v1', 'language_age7_v1', 'processing_age10_v1', 'processing_age13_v1', 'processing_age16_v1', 'processing_age7_v1', 'visual_spatial_age16_v1', 'visual_spatial_age7_v1']
+qwen/qwen3.5-27b L0 {'correct': 18, 'steps': 152, 'cost_usd': 0.023440365, 'interventions': 0, 'errors': 2, 'recoveries': 2, 'total_tokens': 105073} at cap 32 flips []
+qwen/qwen3.5-27b L1 {'correct': 18, 'steps': 152, 'cost_usd': 0.023407409999999997, 'interventions': 0, 'errors': 2, 'recoveries': 2, 'total_tokens': 105065} at cap 32 flips []
+qwen/qwen3.5-27b L2 {'correct': 18, 'steps': 152, 'cost_usd': 0.023527140000000005, 'interventions': 0, 'errors': 1, 'recoveries': 1, 'total_tokens': 105112} at cap 32 flips []
+qwen/qwen3.5-27b L3 {'correct': 18, 'steps': 143, 'cost_usd': 0.021981180000000003, 'interventions': 70, 'errors': 2, 'recoveries': 2, 'total_tokens': 98318} at cap 27 flips []
+qwen/qwen3.5-27b L4 {'correct': 18, 'steps': 66, 'cost_usd': 0.010054785000000004, 'interventions': 31, 'errors': 2, 'recoveries': 2, 'total_tokens': 45137} at cap 1 flips []
+z-ai/glm-5.3-flash L0 {'correct': 24, 'steps': 152, 'cost_usd': 0.028355250000000002, 'interventions': 0, 'errors': 2, 'recoveries': 2, 'total_tokens': 128436} at cap 32 flips []
+z-ai/glm-5.3-flash L1 {'correct': 23, 'steps': 152, 'cost_usd': 0.0289278, 'interventions': 0, 'errors': 0, 'recoveries': 0, 'total_tokens': 129726} at cap 32 flips ['visual_spatial_age13_v1']
+z-ai/glm-5.3-flash L2 {'correct': 23, 'steps': 152, 'cost_usd': 0.0283991, 'interventions': 0, 'errors': 0, 'recoveries': 0, 'total_tokens': 128775} at cap 32 flips ['visual_spatial_age13_v1']
+L4 {'source': 'Qwen raw + three dedicated summaries', 'model': 'pooled', 'level': 'L4', 'correct': 78, 'steps': 272, 'cost_usd': 0.037783268, 'interventions': 123, 'errors': 2, 'recoveries': 2, 'total_tokens': 194528, 'cost_reduction_pct': 56.1903, 'step_reduction_pct': 55.2632} baseline {'source': 'Qwen raw + three dedicated summaries', 'model': 'pooled', 'level': 'L0', 'correct': 80, 'steps': 608, 'cost_usd': 0.0862441395, 'interventions': 0, 'errors': 2, 'recoveries': 2, 'total_tokens': 440248, 'cost_reduction_pct': 0.0, 'step_reduction_pct': 0.0}
