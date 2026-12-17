@@ -1,0 +1,54 @@
+[
+  {
+    "config_id": "reference",
+    "version": "1",
+    "openrouter_id": null,
+    "display_name": "Scripted • direct",
+    "family": "script",
+    "route_allowlist": [
+      "offline"
+    ],
+    "fallback": false,
+    "reasoning_support": "unknown",
+    "reasoning_requested": null,
+    "reasoning_effective": null,
+    "verification": null,
+    "temperature": null,
+    "max_output": 256,
+    "max_reasoning": null,
+    "context_limit": null,
+    "pricing_id": "mock-v1",
+    "capabilities": {
+      "scripted": true
+    },
+    "screening_eligible": false,
+    "principal_eligible": false,
+    "policy": "direct"
+  },
+  {
+    "config_id": "alternate",
+    "version": "1",
+    "openrouter_id": null,
+    "display_name": "Scripted • alternate",
+    "family": "script",
+    "route_allowlist": [
+      "offline"
+    ],
+    "fallback": false,
+    "reasoning_support": "unknown",
+    "reasoning_requested": null,
+    "reasoning_effective": null,
+    "verification": null,
+    "temperature": null,
+    "max_output": 256,
+    "max_reasoning": null,
+    "context_limit": null,
+    "pricing_id": "mock-v1",
+    "capabilities": {
+      "scripted": true
+    },
+    "screening_eligible": false,
+    "principal_eligible": false,
+    "policy": "alternate"
+  }
+]

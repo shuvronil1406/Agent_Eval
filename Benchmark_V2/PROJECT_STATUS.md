@@ -48,3 +48,6 @@ All 29 directly invoked existing tests passed (10 scorer, 18 guardrails, one pro
 
 Stage 1 made zero API calls and spent $0.00. The specified $9.41 allocation remains untouched, including $1.41 reserve. No external balance check. Future caps are $0.50 integration, $1 pilot, $5 principal and $1.50 separately approved repeats. No paid activity authorized.
 
+## Combined Stages 3 and 4 · implementation log
+
+Authorized offline implementation only. Gate 1 passed python -B slice.py on F1-2 before expansion. Fifteen actual Chromium episodes, five levels, identical reset hashes, positive, spaced and invalid probes, live frame, replay and report checks. Direct L3 substituted wait and L4 forced finish. All spaced paths succeeded. No browser requests. V1 hashes intact.
