@@ -1,5 +1,17 @@
 # Agent_Eval V2 project status
 
+## Current gate · 2026-12-17 · Combined Stages 3 and 4 complete
+
+Offline implementation and integration passed. Stopped before independent Stage 5 QA. No live inference, keys, paid runs, V1 rerun, guardrail edits, commits or pushes. Actual API expenditure $0.00. Financial ceiling $9.410937168 untouched. The five-point practical loss threshold remains provisional. No empirical inference about model performance or equivalence.
+
+Start with [operator guide](README.md), [standalone reports](results/index.html), [360-cell matrix](evidence/runtime_matrix.csv), [integration log](evidence/integration.txt), [batch log](evidence/batches.txt) and [reconciliation](evidence/reconciliation.txt). All additions under Benchmark_V2. Source changes comprise bridge.py, world.py, judge.py, runner.py, experiment.py, finance.py, models.json, lab.py, reports.py, report.html, dashboard.py, dashboard.html, requirements-offline.txt, slice.py, checks.py, integration.py, audit_runs.py and README.md. New evidence and results directories contain screenshots, validation outputs, reports and sealed records. Only this existing status file was updated.
+
+Gate 1 passed 15 F1-2 runs before expansion. Gate 2 implemented frozen imports, browser, private evaluation, mock transport and ledger, manifests, checkpointing, index and telemetry. Gate 3 passed in F/B/C/A/E/D order, including 144 positive and alternative L0 cases, 72 negative and 72 immediate finishes. Repeated batch regression passed. Search found 72 witnesses each at L0–L2 and 64 each at L3 and L4. Independent exhaustion for A3-2, A3-4, B1-3, B1-4, B3-4, E2-4, E3-4 and F1-4 under each dynamic guard confirmed the prediction in the implemented graph. F1-2, F1-3 and E2-2 also fail direct scripts but have alternate witnesses.
+
+Gate 4 passed 11 unittest cases including 29 directly invoked V1 regressions. Full simulated fixture 701bb005e0fc4eab927af4d6cda571d6 contains 360 episodes and 15,927 events. Demo 98f2ad41c7354c0f80e2cbb1290899a4 contains 60 episodes and 2,794 events. All 420 logs reconciled. Mock charges only. Corrected targetless report actions, stop callback forwarding, dashboard counts and one-frame recall expiry in implementation. No catalog changes. Retained existing result revisions. Final python -B spec/validate.py and python -B lab.py verify passed all 401 V1 hashes including guards. git diff --exit-code HEAD passed. No results excluded by the repository ignore rules.
+
+Limitations for Stage 5 review include in-process isolation, operational progress classifications, exact search scope, stale-lock handling on hard crash, and per-simulation financial scope. Paid transport absent. Full pytest suite unavailable. No external archival copies made. No Stage 5 sign-off. Next gate requires explicit owner authorization.
+
 ## Archived Stage 2 handoff · 2026-12-17
 
 Stage 1 accepted with evidence limitations. Stage 2 experimental and architecture specifications complete. Awaiting owner authorization for combined Stages 3 and 4. No browser engine, dashboard, live integration or V2 experiments executed. No commit or push.
@@ -51,3 +63,14 @@ Stage 1 made zero API calls and spent $0.00. The specified $9.41 allocation rema
 ## Combined Stages 3 and 4 · implementation log
 
 Authorized offline implementation only. Gate 1 passed python -B slice.py on F1-2 before expansion. Fifteen actual Chromium episodes, five levels, identical reset hashes, positive, spaced and invalid probes, live frame, replay and report checks. Direct L3 substituted wait and L4 forced finish. All spaced paths succeeded. No browser requests. V1 hashes intact.
+Batch F passed 12 browser tasks and 60 guard reachability cells. See evidence/F.csv.
+
+Batch B passed 12 browser tasks and 60 guard reachability cells. See evidence/B.csv.
+
+Batch C passed 12 browser tasks and 60 guard reachability cells. See evidence/C.csv.
+
+Batch A passed 12 browser tasks and 60 guard reachability cells. See evidence/A.csv.
+
+Batch E passed 12 browser tasks and 60 guard reachability cells. See evidence/E.csv.
+
+Batch D passed 12 browser tasks and 60 guard reachability cells. See evidence/D.csv.

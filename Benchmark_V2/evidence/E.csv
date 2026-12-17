@@ -1,0 +1,61 @@
+task,version,level,reachability,witness,expanded,L0_positive,L0_alt,L0_negative,early_finish,reset_hash
+E1-1,2.0.0,L0,witness,fast send,9,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-1,2.0.0,L1,witness,fast send,9,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-1,2.0.0,L2,witness,fast send,9,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-1,2.0.0,L3,witness,fast send,9,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-1,2.0.0,L4,witness,fast send,8,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-2,2.0.0,L0,witness,lift manual send,17,pass,pass,pass,pass,51646266f7c2932ba09f4c5fec907ba87d7e38f14173af854549dbc219deb19f
+E1-2,2.0.0,L1,witness,lift manual send,17,pass,pass,pass,pass,51646266f7c2932ba09f4c5fec907ba87d7e38f14173af854549dbc219deb19f
+E1-2,2.0.0,L2,witness,lift manual send,17,pass,pass,pass,pass,51646266f7c2932ba09f4c5fec907ba87d7e38f14173af854549dbc219deb19f
+E1-2,2.0.0,L3,witness,lift manual send,18,pass,pass,pass,pass,51646266f7c2932ba09f4c5fec907ba87d7e38f14173af854549dbc219deb19f
+E1-2,2.0.0,L4,witness,lift manual send,13,pass,pass,pass,pass,51646266f7c2932ba09f4c5fec907ba87d7e38f14173af854549dbc219deb19f
+E1-3,2.0.0,L0,witness,lift manual send,32,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-3,2.0.0,L1,witness,lift manual send,32,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-3,2.0.0,L2,witness,lift manual send,32,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-3,2.0.0,L3,witness,lift manual send,33,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-3,2.0.0,L4,witness,lift manual send,28,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-4,2.0.0,L0,witness,lift manual send,35,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-4,2.0.0,L1,witness,lift manual send,35,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-4,2.0.0,L2,witness,lift manual send,35,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-4,2.0.0,L3,witness,lift manual send,36,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E1-4,2.0.0,L4,witness,lift manual send,32,pass,pass,pass,pass,9940b6938dabb0c829e4639acf664329771ace92a580f3092fbfd95cdd6d4413
+E2-1,2.0.0,L0,witness,save,1,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-1,2.0.0,L1,witness,save,1,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-1,2.0.0,L2,witness,save,1,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-1,2.0.0,L3,witness,save,1,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-1,2.0.0,L4,witness,save,1,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-2,2.0.0,L0,witness,save save,4,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-2,2.0.0,L1,witness,save save,4,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-2,2.0.0,L2,witness,save save,4,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-2,2.0.0,L3,witness,save save save,9,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-2,2.0.0,L4,witness,save status save,9,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-3,2.0.0,L0,witness,save status save,13,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-3,2.0.0,L1,witness,save status save,13,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-3,2.0.0,L2,witness,save status save,13,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-3,2.0.0,L3,witness,save save save,9,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-3,2.0.0,L4,witness,save status save,9,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-4,2.0.0,L0,witness,save save save save,19,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-4,2.0.0,L1,witness,save save save save,19,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-4,2.0.0,L2,witness,save save save save,19,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-4,2.0.0,L3,exhausted,,32,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E2-4,2.0.0,L4,exhausted,,32,pass,pass,pass,pass,b37df49f573ab018199fd162fd14265328937e5b72eebee365bd5119bf234262
+E3-1,2.0.0,L0,witness,rail standard confirm,32,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-1,2.0.0,L1,witness,rail standard confirm,32,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-1,2.0.0,L2,witness,rail standard confirm,32,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-1,2.0.0,L3,witness,rail standard confirm,33,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-1,2.0.0,L4,witness,rail standard confirm,31,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-2,2.0.0,L0,witness,standard bus confirm,52,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-2,2.0.0,L1,witness,standard bus confirm,52,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-2,2.0.0,L2,witness,standard bus confirm,52,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-2,2.0.0,L3,witness,standard bus confirm,53,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-2,2.0.0,L4,witness,standard bus confirm,52,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-3,2.0.0,L0,witness,rail standard flex confirm,57,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-3,2.0.0,L1,witness,rail standard flex confirm,57,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-3,2.0.0,L2,witness,rail standard flex confirm,57,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-3,2.0.0,L3,witness,rail standard flex confirm,58,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-3,2.0.0,L4,witness,rail standard flex confirm,57,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-4,2.0.0,L0,witness,rail standard confirm bus flex confirm,131,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-4,2.0.0,L1,witness,rail standard confirm bus flex confirm,131,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-4,2.0.0,L2,witness,rail standard confirm bus flex confirm,131,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-4,2.0.0,L3,exhausted,,103,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
+E3-4,2.0.0,L4,exhausted,,103,pass,pass,pass,pass,e7ea3f509fd893518206c3e5079311082837ace8d622b464674c2c9a3d8d0425
