@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.1.0",
+  "purpose": "principal generation budget",
+  "state": "qwen_screen_passed_multimodel_pending",
+  "live_enabled": false,
+  "principal_authorized": false,
+  "selected_max_tokens": 2048,
+  "next_validation_candidate": null,
+  "tiers": [
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "scope": "common across included model, route and reasoning configurations",
+  "selection": {
+    "contexts": "PLAN.json",
+    "context_plan_sha256": "f77279a448eb84fc70ac79887c381535b30d44b4fe56842b8af0e0cd89b3d751",
+    "responses_per_configuration": 12,
+    "min_nonblank": 12,
+    "min_schema_valid": 12,
+    "max_length_stops": 0,
+    "uses_task_outcomes": false,
+    "require_observed_pass_at_common_limit": true,
+    "stop_at_first_common_pass": true,
+    "unverified_or_incompatible": "hold"
+  },
+  "accounting": {
+    "unit": "generated tokens including reasoning",
+    "visible_proxy": "generated minus reasoning where supported",
+    "unknown": null,
+    "required_log": [
+      "generated_tokens",
+      "reasoning_tokens",
+      "visible_tokens",
+      "finish_reason",
+      "parser_valid",
+      "latency_ms",
+      "provider_route",
+      "reasoning_mode",
+      "max_tokens"
+    ]
+  },
+  "execution": {
+    "inherit_frozen_parameters_except_generation_limit": true,
+    "bind_output_validation_and_reservation_to_selected_limit": true,
+    "require_context_and_price_preflight": true,
+    "max_request_nano_usd": null,
+    "inference_retries": 0,
+    "max_in_flight": 1,
+    "min_spacing_seconds": 30,
+    "financial_authority": "none",
+    "require_explicit_principal_limits": true,
+    "generation_parameter": "max_tokens"
+  },
+  "validation_scope": {
+    "model": "qwen/qwen3.5-35b-a3b",
+    "route": "deepinfra/fp8",
+    "contexts": 12,
+    "M5": 11,
+    "M4": 1,
+    "other_models_validated": false
+  },
+  "principal_preconditions": [
+    "Check each included model, route and reasoning mode at the common cap",
+    "Verify context capacity, token accounting, pricing and separately authorized principal exposure limits",
+    "Obtain principal execution authorization"
+  ]
+}

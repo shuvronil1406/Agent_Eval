@@ -1,0 +1,8 @@
+{
+  "simulated": true,
+  "slots": 24,
+  "reuse_blocked": true,
+  "changed_context_blocked": true,
+  "restart_blocked": true,
+  "plan": "a2730e37c81863978806b951ed3111d86de4978633df853910e51f8fffa9f701"
+}

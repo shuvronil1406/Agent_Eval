@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "pilot": "402ac394948477061acbfded70a647ccfc26139b809dde32778cc7e05171385e",
+  "criteria": "First ascending tier with all 12 nonblank, schema-valid and no length stops. No task outcomes. If none pass, no validated allowance.",
+  "contexts": [
+    {
+      "pilot": 19,
+      "decision": 1,
+      "source": "8ed4203b8b170c37949c8798f59fa544685857c8a1220da22259346b979c7a9c",
+      "mode": "M5",
+      "scenario": "C1",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 6547.0
+      }
+    },
+    {
+      "pilot": 41,
+      "decision": 0,
+      "source": "62ee3b2af8a35e9465c226747a66d2dd30646fa1dc24f3612cfc0c59ee2b9d3b",
+      "mode": "M5",
+      "scenario": "A3",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 3922.0
+      }
+    },
+    {
+      "pilot": 57,
+      "decision": 2,
+      "source": "a706ae6732ccf1375f85f72240026da249021a76cec197753a98700c61aac668",
+      "mode": "M5",
+      "scenario": "A3",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 1625.0
+      }
+    },
+    {
+      "pilot": 71,
+      "decision": 3,
+      "source": "6a80163632b447f2e88d1a7c992d6f6039e80abfbb32b8fc5499c6c53ad030a1",
+      "mode": "M5",
+      "scenario": "A3",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 2484.0
+      }
+    },
+    {
+      "pilot": 126,
+      "decision": 0,
+      "source": "573a74698deee57466c9bb83c0a76e23cf3dc156b187f400a8b13009c869a443",
+      "mode": "M5",
+      "scenario": "B1",
+      "baseline": {
+        "length": true,
+        "visible": true,
+        "executable": false,
+        "reasoning": 249,
+        "generated": 256,
+        "other": 7,
+        "latency_ms": 2453.0
+      }
+    },
+    {
+      "pilot": 149,
+      "decision": 4,
+      "source": "d7a4d59ab0326b580fd7b5873f7f79ccf90030c0c5d1831b37a30c1c1af3469b",
+      "mode": "M5",
+      "scenario": "B1",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 3391.0
+      }
+    },
+    {
+      "pilot": 171,
+      "decision": 4,
+      "source": "8a42eec07e1b6ac4e55ab7ca1ca99efaecd3683544b5df8d2cd0c9c6c504e665",
+      "mode": "M5",
+      "scenario": "D2",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 5531.0
+      }
+    },
+    {
+      "pilot": 191,
+      "decision": 2,
+      "source": "3ebd75b6ecc45ac60a99c34323f1442dba72375096c21ac74507f8b10ba8741b",
+      "mode": "M5",
+      "scenario": "D2",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 2000.0
+      }
+    },
+    {
+      "pilot": 207,
+      "decision": 4,
+      "source": "fc48e268b8c8cce5297e4fd018cff3ffd7adaea2a4a0b6083ddd7f0eade5b9ea",
+      "mode": "M5",
+      "scenario": "E2",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 4875.0
+      }
+    },
+    {
+      "pilot": 91,
+      "decision": 0,
+      "source": "d98ef9aa72d8398c369c684a5c749d20429e0a79e6a9d0b43f7927d472bb1dcb",
+      "mode": "M5",
+      "scenario": "F1",
+      "baseline": {
+        "length": false,
+        "visible": true,
+        "executable": true,
+        "reasoning": 137,
+        "generated": 150,
+        "other": 13,
+        "latency_ms": 4750.0
+      }
+    },
+    {
+      "pilot": 161,
+      "decision": 0,
+      "source": "184ada190882820178210702bddb826d24749c1ec40e156ec672d731317db0e5",
+      "mode": "M5",
+      "scenario": "D2",
+      "baseline": {
+        "length": false,
+        "visible": true,
+        "executable": true,
+        "reasoning": 192,
+        "generated": 205,
+        "other": 13,
+        "latency_ms": 1594.0
+      }
+    },
+    {
+      "pilot": 61,
+      "decision": 0,
+      "source": "f28aa7801764383b8dd3966859976928ac9371373cfa221839b3103210414f3f",
+      "mode": "M4",
+      "scenario": "A3",
+      "baseline": {
+        "length": false,
+        "visible": true,
+        "executable": true,
+        "reasoning": 0,
+        "generated": 11,
+        "other": 11,
+        "latency_ms": 906.0
+      }
+    }
+  ],
+  "tiers": [
+    {
+      "cap": 512,
+      "eligible": true,
+      "min_nano": 706750,
+      "max_nano": 1204930
+    },
+    {
+      "cap": 1024,
+      "eligible": true,
+      "min_nano": 1218940,
+      "max_nano": 1717120
+    },
+    {
+      "cap": 2048,
+      "eligible": false,
+      "min_nano": 2242940,
+      "max_nano": 2741120
+    },
+    {
+      "cap": 4096,
+      "eligible": false,
+      "min_nano": 4290940,
+      "max_nano": 4789120
+    }
+  ],
+  "targets": [
+    [
+      "ba01005e6142cccc697c22ed3769bf70c13cdd7e8a1ee2e71f2a5dadc1674955",
+      827780,
+      512
+    ],
+    [
+      "7d6541a878abbed068fe9d7ede1e7eaa32212f369226b36e298e76a392b82df9",
+      734110,
+      512
+    ],
+    [
+      "228a8a4e75aa7cdc459b532d23d89caa0df52ce81f97831f821698071df5bf66",
+      880790,
+      512
+    ],
+    [
+      "8633ce89e76b4791bf7a47d5fbac2d0730ea39c0d514989ff77881714d6f9b21",
+      961730,
+      512
+    ],
+    [
+      "f89f6ba91ecf3a6381d0d878593b9844474426ef4585aaf0809a2e3076c056ca",
+      787690,
+      512
+    ],
+    [
+      "33673193546fdc7b0faf294d981b31e4fb482296678cd6f16628c281c8325843",
+      1204930,
+      512
+    ],
+    [
+      "dfcc8a4664cee2884bc448a3ebc5582eabdc8982c964c5e5a10304432430af4b",
+      1165220,
+      512
+    ],
+    [
+      "d3894e09f331b836255d95b43dc0ba0c46831b59977b1a4857d69c00263f32c6",
+      956980,
+      512
+    ],
+    [
+      "67c553d754e26ff8fc0ac67d08c33def773fca14ae5a6c4c6e60faa69dff6083",
+      980160,
+      512
+    ],
+    [
+      "9dec4b57d20ddced05529f4b8945e75cecb42e662b597b53826681e009dc651b",
+      706750,
+      512
+    ],
+    [
+      "2db459f97271d8fc486cf0f70a57376dbc22b1b328215cfe278a3f041648b84a",
+      755770,
+      512
+    ],
+    [
+      "6b50117e22ae37da4489f9d2a56bbd8671faba4439b5e36cb632a47ed1ffb24d",
+      733730,
+      512
+    ],
+    [
+      "b829f428836308cf132ca2512065f87e2e2e8765e2670dae47619fb9db588e7b",
+      1339970,
+      1024
+    ],
+    [
+      "0b63360f6e54fb0e9d866258a864857c8212b32a59430aa112aa7ab253db45ca",
+      1246300,
+      1024
+    ],
+    [
+      "330895e1cdb9dd090235b7a037e1ef057b5b8dfc0994a93c885e258b7f303c1d",
+      1392980,
+      1024
+    ],
+    [
+      "2619555fec120bef9d6725c44e313aee8806826d7ab41ef568c4193283bf59af",
+      1473920,
+      1024
+    ],
+    [
+      "d9a9888a697128646cbe891cd58e44edc3037a736010d7baf2eaeb1c1cfddf3d",
+      1299880,
+      1024
+    ],
+    [
+      "fab168bb478d9a17b07225c70b7fac94dbdeb304b5c055bfaffaa543df70abac",
+      1717120,
+      1024
+    ],
+    [
+      "6692baedb6ddd78a0fdd60777969254443a80e02fd5a53b7a5b0c57e758c0ae6",
+      1677410,
+      1024
+    ],
+    [
+      "f1f2bd86d2cb841f568474f4841b960aebc1181ebb470414f5c57f26077c04a2",
+      1469170,
+      1024
+    ],
+    [
+      "ea0a1cac8ce53d22e067362cb8f01bedb97414ce0cd47f8b25997b86de139c56",
+      1492350,
+      1024
+    ],
+    [
+      "7e4f0093d9b8ec8b44a0eace0c10816571daea5685c1aea57b684f8f2b26c017",
+      1218940,
+      1024
+    ],
+    [
+      "857b9b8a59d08553d8d475644c9196d539b3c0fdae1151cc920ecadacfa44b7a",
+      1267960,
+      1024
+    ],
+    [
+      "6e72e2115cac99e71a9d595e5705e08f3292685be06e9d34764755658926aa82",
+      1245920,
+      1024
+    ]
+  ],
+  "ceiling_nano": 100000000,
+  "per_request_nano": 2000000
+}

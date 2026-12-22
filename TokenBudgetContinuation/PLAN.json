@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "pilot": "402ac394948477061acbfded70a647ccfc26139b809dde32778cc7e05171385e",
+  "criteria": "First ascending tier with all 12 nonblank, schema-valid and no length stops. No task outcomes. If none pass, no validated allowance.",
+  "contexts": [
+    {
+      "pilot": 19,
+      "decision": 1,
+      "source": "8ed4203b8b170c37949c8798f59fa544685857c8a1220da22259346b979c7a9c",
+      "mode": "M5",
+      "scenario": "C1",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 6547.0
+      }
+    },
+    {
+      "pilot": 41,
+      "decision": 0,
+      "source": "62ee3b2af8a35e9465c226747a66d2dd30646fa1dc24f3612cfc0c59ee2b9d3b",
+      "mode": "M5",
+      "scenario": "A3",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 3922.0
+      }
+    },
+    {
+      "pilot": 57,
+      "decision": 2,
+      "source": "a706ae6732ccf1375f85f72240026da249021a76cec197753a98700c61aac668",
+      "mode": "M5",
+      "scenario": "A3",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 1625.0
+      }
+    },
+    {
+      "pilot": 71,
+      "decision": 3,
+      "source": "6a80163632b447f2e88d1a7c992d6f6039e80abfbb32b8fc5499c6c53ad030a1",
+      "mode": "M5",
+      "scenario": "A3",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 2484.0
+      }
+    },
+    {
+      "pilot": 126,
+      "decision": 0,
+      "source": "573a74698deee57466c9bb83c0a76e23cf3dc156b187f400a8b13009c869a443",
+      "mode": "M5",
+      "scenario": "B1",
+      "baseline": {
+        "length": true,
+        "visible": true,
+        "executable": false,
+        "reasoning": 249,
+        "generated": 256,
+        "other": 7,
+        "latency_ms": 2453.0
+      }
+    },
+    {
+      "pilot": 149,
+      "decision": 4,
+      "source": "d7a4d59ab0326b580fd7b5873f7f79ccf90030c0c5d1831b37a30c1c1af3469b",
+      "mode": "M5",
+      "scenario": "B1",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 3391.0
+      }
+    },
+    {
+      "pilot": 171,
+      "decision": 4,
+      "source": "8a42eec07e1b6ac4e55ab7ca1ca99efaecd3683544b5df8d2cd0c9c6c504e665",
+      "mode": "M5",
+      "scenario": "D2",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 5531.0
+      }
+    },
+    {
+      "pilot": 191,
+      "decision": 2,
+      "source": "3ebd75b6ecc45ac60a99c34323f1442dba72375096c21ac74507f8b10ba8741b",
+      "mode": "M5",
+      "scenario": "D2",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 2000.0
+      }
+    },
+    {
+      "pilot": 207,
+      "decision": 4,
+      "source": "fc48e268b8c8cce5297e4fd018cff3ffd7adaea2a4a0b6083ddd7f0eade5b9ea",
+      "mode": "M5",
+      "scenario": "E2",
+      "baseline": {
+        "length": true,
+        "visible": false,
+        "executable": false,
+        "reasoning": 256,
+        "generated": 256,
+        "other": 0,
+        "latency_ms": 4875.0
+      }
+    },
+    {
+      "pilot": 91,
+      "decision": 0,
+      "source": "d98ef9aa72d8398c369c684a5c749d20429e0a79e6a9d0b43f7927d472bb1dcb",
+      "mode": "M5",
+      "scenario": "F1",
+      "baseline": {
+        "length": false,
+        "visible": true,
+        "executable": true,
+        "reasoning": 137,
+        "generated": 150,
+        "other": 13,
+        "latency_ms": 4750.0
+      }
+    },
+    {
+      "pilot": 161,
+      "decision": 0,
+      "source": "184ada190882820178210702bddb826d24749c1ec40e156ec672d731317db0e5",
+      "mode": "M5",
+      "scenario": "D2",
+      "baseline": {
+        "length": false,
+        "visible": true,
+        "executable": true,
+        "reasoning": 192,
+        "generated": 205,
+        "other": 13,
+        "latency_ms": 1594.0
+      }
+    },
+    {
+      "pilot": 61,
+      "decision": 0,
+      "source": "f28aa7801764383b8dd3966859976928ac9371373cfa221839b3103210414f3f",
+      "mode": "M4",
+      "scenario": "A3",
+      "baseline": {
+        "length": false,
+        "visible": true,
+        "executable": true,
+        "reasoning": 0,
+        "generated": 11,
+        "other": 11,
+        "latency_ms": 906.0
+      }
+    }
+  ],
+  "tiers": [
+    {
+      "cap": 2048,
+      "eligible": true,
+      "min_nano": 2242940,
+      "max_nano": 2741120
+    },
+    {
+      "cap": 4096,
+      "eligible": true,
+      "min_nano": 4290940,
+      "max_nano": 4789120
+    }
+  ],
+  "targets": [
+    [
+      "38c2dc42992764360d4a7b0b556300d04c3aa1fdd37abda20b5cd174ae26b1fb",
+      2363970,
+      2048
+    ],
+    [
+      "7eb279b750a4046c47e0940c52047bd28ff1945ac96312d6403de8937a859139",
+      2270300,
+      2048
+    ],
+    [
+      "2d88ed6bc05f7cfbf5d72b0f47b3228fe75c0733e37cbc2d8ed19b092d5578c9",
+      2416980,
+      2048
+    ],
+    [
+      "562a944bdced57038d8293662a0ba8981c9eb4bee3b84683525f56c27815c29a",
+      2497920,
+      2048
+    ],
+    [
+      "733a61bdfa3598606c835631f59ea72bf480840a4ed94040452df5efc2a9d5ef",
+      2323880,
+      2048
+    ],
+    [
+      "978fca07debcbdeef79c2cfb2ff7e9203d9056997b6fdbc41116b3a3e09819a9",
+      2741120,
+      2048
+    ],
+    [
+      "362d0fee6dd1271140149151eb8bd7adf415876dde0dee632823dbf72b1bdf3e",
+      2701410,
+      2048
+    ],
+    [
+      "5c07fe8c1eab56d61c4f7d935a007e22221f1c831cd48524d1f7d81e96342c13",
+      2493170,
+      2048
+    ],
+    [
+      "13f0110a645a111020cc27b61bbf273a4e9a07624d8ff07b028dd56f78254f3f",
+      2516350,
+      2048
+    ],
+    [
+      "92d9e20f1717d6b4d1c4fa10cafa1d209e49d8619f74f3e2ea4a21f01dad5612",
+      2242940,
+      2048
+    ],
+    [
+      "0b682e240f4392b7bc674fafd4838f280b3f14a369a10562529bac91cb91674a",
+      2291960,
+      2048
+    ],
+    [
+      "7e82e7c2babaf67f4d0dffb549c806d8be205f13c03a1ec7c8a9e93fe2df5865",
+      2269920,
+      2048
+    ],
+    [
+      "f21391858e27dd5bce2caf502a54e2d6b541acad8617d0fda21882dd926128b7",
+      4411970,
+      4096
+    ],
+    [
+      "e8c90410620659272926cb0f9e57c51470e8454fff6200c13c5abe93d5071b4f",
+      4318300,
+      4096
+    ],
+    [
+      "4bf8fcc22be31d55e100d59353f14d3c0728ae3354c2dfd1ac7b8ea89adf25df",
+      4464980,
+      4096
+    ],
+    [
+      "ac211b140b8618f54667064ca4a482edccb7ac19840263760dfb9f8ae93170e9",
+      4545920,
+      4096
+    ],
+    [
+      "b17c70d77d333e670f6aaf7c1d3ece247a086324db9d5c9eb109fe647cf44fc5",
+      4371880,
+      4096
+    ],
+    [
+      "03e53ef3349b165ffcb636ad7f37eb753049f502cfd79ee4f3e586cf10b3cdda",
+      4789120,
+      4096
+    ],
+    [
+      "1db8554db2000777ea95b528d66fe278800800a5322ec87c4e73c95c8907c2c1",
+      4749410,
+      4096
+    ],
+    [
+      "c480ec0bdce9b142619dfa2e8d9806660baca52266795483f4b81726b2ad9adc",
+      4541170,
+      4096
+    ],
+    [
+      "890cb8cec4a6917e5f2c19b574f91d75e18a82b4a545a4297f3280a15903dacd",
+      4564350,
+      4096
+    ],
+    [
+      "34da95abac50d648b942ae5ef6a65d8773c165bc1c4b035f8ebff7ee9ee1afeb",
+      4290940,
+      4096
+    ],
+    [
+      "f658b3e632779b05b3e4e713c1da2cebf98f79739d7d1e8d44bf19a1321ac3e2",
+      4339960,
+      4096
+    ],
+    [
+      "6d7dfd846d952028059047bbae64a754eca0c8528c0935df32e0393c7f27e6fb",
+      4317920,
+      4096
+    ]
+  ],
+  "ceiling_nano": 90823240,
+  "per_request_nano": {
+    "2048": 3000000,
+    "4096": 6000000
+  }
+}
