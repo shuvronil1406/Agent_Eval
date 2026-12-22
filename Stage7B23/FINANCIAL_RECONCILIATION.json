@@ -1,0 +1,588 @@
+{
+  "previous_admitted": 101805740,
+  "previous_posted": 25269840,
+  "total": {
+    "requests": 0,
+    "admitted_nano": 0,
+    "posted_nano": 0,
+    "expected_nano": 0,
+    "outstanding_nano": 0,
+    "reasoning_available": 0,
+    "truncated": 0,
+    "refusals": 0,
+    "empty": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "reasoning_tokens": 0,
+    "cached_tokens": 0,
+    "cache_write_tokens": 0
+  },
+  "configurations": {
+    "M5": {
+      "requests": 0,
+      "admitted_nano": 0,
+      "posted_nano": 0,
+      "expected_nano": 0,
+      "outstanding_nano": 0,
+      "reasoning_available": 0,
+      "truncated": 0,
+      "refusals": 0,
+      "empty": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "reasoning_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "M4": {
+      "requests": 0,
+      "admitted_nano": 0,
+      "posted_nano": 0,
+      "expected_nano": 0,
+      "outstanding_nano": 0,
+      "reasoning_available": 0,
+      "truncated": 0,
+      "refusals": 0,
+      "empty": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "reasoning_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    }
+  },
+  "integration_posted_usd": "0.000166980",
+  "project_remaining_usd": "9.385500348",
+  "pilot_remaining_usd": "0.974730160",
+  "pilot_admission_remaining_usd": "0.898194260",
+  "live_enabled": false,
+  "per_position": [
+    {
+      "position": 11,
+      "requests": 12,
+      "expected_nano": 3128700,
+      "posted_nano": 601840,
+      "admitted_nano": 6796950,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 12,
+      "requests": 12,
+      "expected_nano": 3128280,
+      "posted_nano": 602260,
+      "admitted_nano": 6796380,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 13,
+      "requests": 11,
+      "expected_nano": 2861640,
+      "posted_nano": 551220,
+      "admitted_nano": 6221940,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 14,
+      "requests": 6,
+      "expected_nano": 1529000,
+      "posted_nano": 292940,
+      "admitted_nano": 3350500,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 15,
+      "requests": 5,
+      "expected_nano": 1265160,
+      "posted_nano": 241620,
+      "admitted_nano": 2779860,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 16,
+      "requests": 12,
+      "expected_nano": 3127160,
+      "posted_nano": 2374340,
+      "admitted_nano": 6794860,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 17,
+      "requests": 2,
+      "expected_nano": 466500,
+      "posted_nano": 422400,
+      "admitted_nano": 1058250,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 18,
+      "requests": 12,
+      "expected_nano": 3127300,
+      "posted_nano": 2558200,
+      "admitted_nano": 6795050,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 19,
+      "requests": 6,
+      "expected_nano": 1525780,
+      "posted_nano": 1237120,
+      "admitted_nano": 3346130,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 20,
+      "requests": 4,
+      "expected_nano": 998660,
+      "posted_nano": 870760,
+      "admitted_nano": 2205610,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 21,
+      "requests": 12,
+      "expected_nano": 6059040,
+      "posted_nano": 3322900,
+      "admitted_nano": 10773840,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 22,
+      "requests": 12,
+      "expected_nano": 6072900,
+      "posted_nano": 3175900,
+      "admitted_nano": 10792650,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 23,
+      "requests": 6,
+      "expected_nano": 2017320,
+      "posted_nano": 1477880,
+      "admitted_nano": 4013220,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 24,
+      "requests": 6,
+      "expected_nano": 2018580,
+      "posted_nano": 1541880,
+      "admitted_nano": 4014930,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 25,
+      "requests": 4,
+      "expected_nano": 1119620,
+      "posted_nano": 873980,
+      "admitted_nano": 2369770,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 26,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 27,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 28,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 29,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 30,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 31,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 32,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 33,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 34,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 35,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 36,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 37,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 38,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 39,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 40,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    }
+  ],
+  "pair_delta_nano": [
+    {
+      "base": 9,
+      "comparison": 6,
+      "difference": 0
+    },
+    {
+      "base": 4,
+      "comparison": 1,
+      "difference": 2000
+    },
+    {
+      "base": 9,
+      "comparison": 4,
+      "difference": 579880
+    },
+    {
+      "base": 7,
+      "comparison": 2,
+      "difference": 566880
+    },
+    {
+      "base": 8,
+      "comparison": 3,
+      "difference": 681880
+    },
+    {
+      "base": 10,
+      "comparison": 5,
+      "difference": 548880
+    },
+    {
+      "base": 6,
+      "comparison": 1,
+      "difference": 581880
+    },
+    {
+      "base": 27,
+      "comparison": 29,
+      "difference": null
+    },
+    {
+      "base": 22,
+      "comparison": 24,
+      "difference": -1634020
+    },
+    {
+      "base": 27,
+      "comparison": 22,
+      "difference": null
+    },
+    {
+      "base": 30,
+      "comparison": 25,
+      "difference": null
+    },
+    {
+      "base": 26,
+      "comparison": 21,
+      "difference": null
+    },
+    {
+      "base": 28,
+      "comparison": 23,
+      "difference": null
+    },
+    {
+      "base": 29,
+      "comparison": 24,
+      "difference": null
+    },
+    {
+      "base": 31,
+      "comparison": 33,
+      "difference": null
+    },
+    {
+      "base": 36,
+      "comparison": 38,
+      "difference": null
+    },
+    {
+      "base": 31,
+      "comparison": 36,
+      "difference": null
+    },
+    {
+      "base": 34,
+      "comparison": 39,
+      "difference": null
+    },
+    {
+      "base": 35,
+      "comparison": 40,
+      "difference": null
+    },
+    {
+      "base": 32,
+      "comparison": 37,
+      "difference": null
+    },
+    {
+      "base": 33,
+      "comparison": 38,
+      "difference": null
+    },
+    {
+      "base": 13,
+      "comparison": 15,
+      "difference": null
+    },
+    {
+      "base": 18,
+      "comparison": 20,
+      "difference": -1687440
+    },
+    {
+      "base": 13,
+      "comparison": 18,
+      "difference": null
+    },
+    {
+      "base": 11,
+      "comparison": 16,
+      "difference": 1772500
+    },
+    {
+      "base": 12,
+      "comparison": 17,
+      "difference": null
+    },
+    {
+      "base": 14,
+      "comparison": 19,
+      "difference": 944180
+    },
+    {
+      "base": 15,
+      "comparison": 20,
+      "difference": 629140
+    }
+  ],
+  "units": [
+    {
+      "task": "C1-4",
+      "config": "both",
+      "posted": 9752700,
+      "admitted": 46145530,
+      "limit": 240000000,
+      "per_success": null,
+      "per_complete": 1219087.5
+    },
+    {
+      "task": "C1-4",
+      "config": "M4",
+      "posted": 2289880,
+      "admitted": 25945630,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": 572470.0
+    },
+    {
+      "task": "C1-4",
+      "config": "M5",
+      "posted": 7462820,
+      "admitted": 20199900,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": 1865705.0
+    },
+    {
+      "task": "C1-2",
+      "config": "both",
+      "posted": 10392540,
+      "admitted": 31964410,
+      "limit": 240000000,
+      "per_success": null,
+      "per_complete": 2598135.0
+    },
+    {
+      "task": "C1-2",
+      "config": "M4",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-2",
+      "config": "M5",
+      "posted": 10392540,
+      "admitted": 31964410,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": 2598135.0
+    },
+    {
+      "task": "C1-3",
+      "config": "both",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 240000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-3",
+      "config": "M4",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-3",
+      "config": "M5",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": null
+    }
+  ],
+  "denomination": "nano-USD except fields ending in _usd",
+  "pilot_admitted": 101805740,
+  "pilot_posted": 25269840,
+  "settlement": {
+    "slot": 60,
+    "position": 17,
+    "original": "uncertain",
+    "reserved": 571780,
+    "prior": "5622862ceb4e9820b6e36493b86586e7a636b95931800bb71706aa63d7b08e4a",
+    "history": [
+      [
+        1,
+        "pending",
+        1797602850.60385
+      ],
+      [
+        2,
+        "pending",
+        1797602853.7055087
+      ],
+      [
+        3,
+        null,
+        1797602858.127319
+      ]
+    ],
+    "review_reads": 1,
+    "state": "confirmed",
+    "identity": {
+      "model": "qwen/qwen3.5-35b-a3b-20260224",
+      "provider": "DeepInfra",
+      "service_tier": "default",
+      "quantization": null,
+      "revision": null
+    },
+    "charge": 284040,
+    "usage": {
+      "prompt": 286,
+      "completion": 244,
+      "cached": 0,
+      "reasoning": 231
+    }
+  },
+  "note": "Posted amounts exclude uncertain charges. Pair differences require both complete. Additional admission is cumulative.",
+  "polling": [],
+  "prior_admissions": [
+    23695800,
+    19815270,
+    13983470,
+    44311200
+  ],
+  "prior_charges": [
+    5124600,
+    1703720,
+    51600,
+    3047260,
+    284040,
+    15058620
+  ]
+}

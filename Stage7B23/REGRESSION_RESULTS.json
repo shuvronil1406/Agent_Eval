@@ -1,0 +1,235 @@
+{
+  "failed": 0,
+  "tests": {
+    "cases": [
+      [
+        "routes",
+        "missing"
+      ],
+      [
+        "routes",
+        "null"
+      ],
+      [
+        "routes",
+        "malformed"
+      ],
+      [
+        "reasoning",
+        "missing"
+      ],
+      [
+        "reasoning",
+        "null"
+      ],
+      [
+        "reasoning",
+        "malformed"
+      ],
+      [
+        "catalog",
+        "missing"
+      ],
+      [
+        "catalog",
+        "null"
+      ],
+      [
+        "catalog",
+        "malformed"
+      ],
+      [
+        "catalog.id",
+        "missing"
+      ],
+      [
+        "catalog.id",
+        "null"
+      ],
+      [
+        "catalog.id",
+        "malformed"
+      ],
+      [
+        "catalog.canonical_slug",
+        "missing"
+      ],
+      [
+        "catalog.canonical_slug",
+        "null"
+      ],
+      [
+        "catalog.canonical_slug",
+        "malformed"
+      ],
+      [
+        "reasoning.mandatory",
+        "missing"
+      ],
+      [
+        "reasoning.mandatory",
+        "null"
+      ],
+      [
+        "reasoning.mandatory",
+        "malformed"
+      ],
+      [
+        "route.tag",
+        "missing"
+      ],
+      [
+        "route.tag",
+        "null"
+      ],
+      [
+        "route.tag",
+        "malformed"
+      ],
+      [
+        "route.pricing",
+        "missing"
+      ],
+      [
+        "route.pricing",
+        "null"
+      ],
+      [
+        "route.pricing",
+        "malformed"
+      ],
+      [
+        "route.pricing.prompt",
+        "missing"
+      ],
+      [
+        "route.pricing.prompt",
+        "null"
+      ],
+      [
+        "route.pricing.prompt",
+        "malformed"
+      ],
+      [
+        "route.pricing.input_cache_read",
+        "missing"
+      ],
+      [
+        "route.pricing.input_cache_read",
+        "null"
+      ],
+      [
+        "route.pricing.input_cache_read",
+        "malformed"
+      ],
+      [
+        "route.context_length",
+        "missing"
+      ],
+      [
+        "route.context_length",
+        "null"
+      ],
+      [
+        "route.context_length",
+        "malformed"
+      ],
+      [
+        "route.quantization",
+        "missing"
+      ],
+      [
+        "route.quantization",
+        "null"
+      ],
+      [
+        "route.quantization",
+        "malformed"
+      ],
+      [
+        "route.supported_parameters",
+        "missing"
+      ],
+      [
+        "route.supported_parameters",
+        "null"
+      ],
+      [
+        "route.supported_parameters",
+        "malformed"
+      ],
+      [
+        "route.service_tier",
+        "missing"
+      ],
+      [
+        "route.service_tier",
+        "malformed"
+      ],
+      [
+        "key_checked",
+        "missing"
+      ],
+      [
+        "key_checked",
+        "null"
+      ],
+      [
+        "key_checked",
+        "malformed"
+      ],
+      [
+        "utc_epoch",
+        "missing"
+      ],
+      [
+        "utc_epoch",
+        "null"
+      ],
+      [
+        "utc_epoch",
+        "malformed"
+      ],
+      [
+        "utc_epoch",
+        "stale"
+      ],
+      [
+        "reasoning",
+        "contradictory"
+      ],
+      [
+        "catalog",
+        "contradictory"
+      ]
+    ],
+    "pre_and_post_dashboard": [
+      "11ea0e0610d836b28aadcd7a2ea66b2047e923ea23fb0749b7427d932ec4c43c",
+      "11ea0e0610d836b28aadcd7a2ea66b2047e923ea23fb0749b7427d932ec4c43c",
+      "11ea0e0610d836b28aadcd7a2ea66b2047e923ea23fb0749b7427d932ec4c43c"
+    ],
+    "seal_failure": true,
+    "zero_grants": true
+  },
+  "rerun": "Stage7B22 seal, check_report, test_unit (11), validate, diagnose. Stage7B23 test_unit (11) including 15 synthetic cells.",
+  "inherited": "Older historical suites and live records",
+  "files": {
+    "boundary.py": "e69450878b261ed381463af511af558104980f2123e4cf06471cd5d045b71948",
+    "disposition.py": "73b848a3353c367350058d252115c48a5cdb3694fb489de90c5586b755e4898e",
+    "validate.py": "aa40d1d84067c981795958e712eae4bb3a630a1c7254dc3533cbb7e4fb13fc33",
+    "fixture.py": "6bb7bae9b03ea6ae37793f486944aa6edeb1f4f52955bd786604d12049cbaa44",
+    "session.py": "2201f39dbdf8b000fbde4e5637c38542ff2aa9c4f3f64a7a6be29317db129bb7",
+    "port.py": "39b3307aad4b4e078904c0aca5c5baecbfaf0dcaa4516351eda813f14bdbbd7e",
+    "control.py": "5943d17b056ca3f5e6b69acc15b66424a5dad89ad31bae9ebf3e1f99e8668d17",
+    "provider.py": "346f0509b9417b7485ad011286e8c128ea254b4b5256ab1f3aa4e9846dd33d2e",
+    "identity.py": "86f229ad9d65704a4400fcfdf59aee42d0c9c17fe789f8cd674cf13c1f9d03d7",
+    "run.py": "3f3f9a3f9bee2ac776c7a313d1ffbb304e4800b2457748c6e36a8058f156ffcd",
+    "wire.py": "5bb6c317766cae01ad2d5816b5dede9e90d63bd6411db0a146ea86602e19d16a",
+    "observer.py": "549e31449222ac6efc99ae5c2cdac727ecdd64b7266877aa2ed00d8265855b05",
+    "billing.py": "8d5f361e38f21fb16c74e8548488257a1a67189243e95f3b30d79319b5d7e982",
+    "test_unit.py": "70c2ca2efb6357386272092466c1631e3c293d01d7016c38e5ec5c82bbc17769",
+    "SCOPED_PLAN.json": "85a5f1100485ec93bc44979381ce50e1f4c860b672f6a5b39061b47a7ccb9757",
+    "BASELINE_VERIFICATION.json": "fc631b93c55818be8dc048289d0accf3dbd879b8ea2100346bc4fb1c7fbfae09",
+    "INTERRUPTION_25.json": "7c71d09f381f5a2bb74532326a2d33865e4713e19e290d9721393b4e98ab9bda"
+  }
+}

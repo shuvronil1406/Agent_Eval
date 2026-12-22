@@ -1,0 +1,2114 @@
+[
+  {
+    "position": 41,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 183,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 41,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 306,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 41,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 429,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 41,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 552,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 41,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 675,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 41,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 798,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 42,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 183,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 42,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 306,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 183,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 306,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 429,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 552,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 675,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 798,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 921,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1044,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1167,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1290,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1413,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 43,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1536,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 183,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 306,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 429,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 552,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 675,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 798,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 921,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1044,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1167,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1290,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1413,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 44,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1536,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 183,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 306,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 429,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 552,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 675,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 798,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 921,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1044,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1167,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1290,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1413,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 45,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1536,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 56,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 186,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 56,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 312,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 186,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 312,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 438,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 564,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 690,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 816,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 942,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1068,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1194,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1320,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1446,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 57,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1572,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 186,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 312,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 438,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 564,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 690,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 816,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 942,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1068,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1194,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1320,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1446,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 58,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1572,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 186,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 312,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 438,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 564,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 690,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 816,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 942,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1068,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1194,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1320,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1446,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 59,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1572,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 60,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 186,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 60,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 312,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 60,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 438,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 60,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 564,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 60,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 690,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 60,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 816,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 182,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 304,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 426,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 548,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 670,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 792,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 914,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1036,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1158,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1280,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1402,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 66,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1524,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 182,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 304,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 426,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 548,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 670,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 792,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 914,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1036,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1158,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1280,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1402,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 67,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1524,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 182,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 304,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 426,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 548,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 670,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 792,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 914,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1036,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1158,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1280,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1402,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 68,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1524,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 69,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 182,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 69,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 304,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 69,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 426,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 69,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 548,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 69,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 670,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 69,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 792,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 70,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 182,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 70,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 304,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 192,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 324,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 456,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 588,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 720,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 852,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 984,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1116,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1248,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1380,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1512,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 71,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1644,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 192,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 324,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 456,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 588,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 720,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 852,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 984,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1116,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1248,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1380,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1512,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 72,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1644,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 73,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 192,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 73,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 324,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 73,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 456,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 73,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 588,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 73,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 720,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 73,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 852,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 74,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 192,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 74,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 324,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 0,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 192,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 1,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 324,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 2,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 456,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 3,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 588,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 4,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 720,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 5,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 852,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 6,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 984,
+      "completion": 256,
+      "cached": 0,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 7,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1116,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 8,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1248,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 9,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1380,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 10,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1512,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  },
+  {
+    "position": 75,
+    "decision": 11,
+    "finish": "length",
+    "visible_characters": 0,
+    "native": {
+      "prompt": 1644,
+      "completion": 256,
+      "cached": 1056,
+      "reasoning": 256
+    }
+  }
+]

@@ -1,0 +1,281 @@
+{
+  "passed": true,
+  "synthetic": true,
+  "count": 38,
+  "cases": [
+    {
+      "case": "explicit unlimited",
+      "outcome": "ok",
+      "attempts": [
+        "ok"
+      ]
+    },
+    {
+      "case": "finite limit",
+      "outcome": "ok",
+      "attempts": [
+        "ok"
+      ]
+    },
+    {
+      "case": "absent limit",
+      "outcome": "missing",
+      "attempts": [
+        "missing"
+      ]
+    },
+    {
+      "case": "absent limit_remaining",
+      "outcome": "missing",
+      "attempts": [
+        "missing"
+      ]
+    },
+    {
+      "case": "absent usage",
+      "outcome": "missing",
+      "attempts": [
+        "missing"
+      ]
+    },
+    {
+      "case": "absent effective_budget",
+      "outcome": "missing",
+      "attempts": [
+        "missing"
+      ]
+    },
+    {
+      "case": "usage null",
+      "outcome": "null",
+      "attempts": [
+        "null"
+      ]
+    },
+    {
+      "case": "usage type",
+      "outcome": "type",
+      "attempts": [
+        "type"
+      ]
+    },
+    {
+      "case": "usage invalid_amount",
+      "outcome": "invalid_amount",
+      "attempts": [
+        "invalid_amount"
+      ]
+    },
+    {
+      "case": "limit contradiction",
+      "outcome": "contradiction",
+      "attempts": [
+        "contradiction"
+      ]
+    },
+    {
+      "case": "effective_budget missing",
+      "outcome": "missing",
+      "attempts": [
+        "missing"
+      ]
+    },
+    {
+      "case": "effective_budget insufficient",
+      "outcome": "insufficient",
+      "attempts": [
+        "insufficient"
+      ]
+    },
+    {
+      "case": "zero",
+      "outcome": "insufficient",
+      "attempts": [
+        "insufficient"
+      ]
+    },
+    {
+      "case": "partial concurrent credits failure",
+      "outcome": "missing",
+      "attempts": [
+        "missing"
+      ]
+    },
+    {
+      "case": "transient unreachable",
+      "outcome": "ok",
+      "attempts": [
+        "unreachable",
+        "ok"
+      ]
+    },
+    {
+      "case": "non-network OS error",
+      "outcome": "os_error",
+      "attempts": [
+        "os_error"
+      ]
+    },
+    {
+      "case": "protocol failure",
+      "outcome": "protocol",
+      "attempts": [
+        "protocol"
+      ]
+    },
+    {
+      "case": "auth",
+      "outcome": "authentication",
+      "attempts": [
+        "authentication"
+      ]
+    },
+    {
+      "case": "scope",
+      "outcome": "authorization_scope",
+      "attempts": [
+        "authorization_scope"
+      ]
+    },
+    {
+      "case": "permanent",
+      "outcome": "http",
+      "attempts": [
+        "http"
+      ]
+    },
+    {
+      "case": "certificate",
+      "outcome": "tls",
+      "attempts": [
+        "tls"
+      ]
+    },
+    {
+      "case": "internal",
+      "outcome": "adapter",
+      "attempts": [
+        "adapter"
+      ]
+    },
+    {
+      "case": "invalid JSON",
+      "outcome": "invalid_json",
+      "attempts": [
+        "invalid_json"
+      ]
+    },
+    {
+      "case": "missing model",
+      "outcome": "unsupported",
+      "attempts": [
+        "unsupported"
+      ]
+    },
+    {
+      "case": "malformed route",
+      "outcome": "null",
+      "attempts": [
+        "null"
+      ]
+    },
+    {
+      "case": "expiry during backoff",
+      "outcome": "service",
+      "attempts": [
+        "rate_limit",
+        "service"
+      ]
+    },
+    {
+      "case": "retry after too long",
+      "outcome": "rate_limit",
+      "attempts": [
+        "rate_limit"
+      ]
+    },
+    {
+      "case": "network exhaustion",
+      "outcome": "network",
+      "attempts": [
+        "network",
+        "network",
+        "network"
+      ]
+    },
+    {
+      "case": "service exhaustion",
+      "outcome": "service",
+      "attempts": [
+        "service",
+        "service",
+        "service"
+      ]
+    },
+    {
+      "case": "transient recovery",
+      "outcome": "ok",
+      "attempts": [
+        "timeout",
+        "timeout",
+        "ok"
+      ]
+    },
+    {
+      "case": "429 recovery",
+      "outcome": "ok",
+      "attempts": [
+        "rate_limit",
+        "ok"
+      ]
+    },
+    {
+      "case": "partial then recovered",
+      "outcome": "ok",
+      "attempts": [
+        "service",
+        "ok"
+      ]
+    },
+    {
+      "case": "timeout exhaustion",
+      "outcome": "timeout",
+      "attempts": [
+        "timeout",
+        "timeout",
+        "timeout"
+      ]
+    },
+    {
+      "case": "empty balance",
+      "outcome": "insufficient",
+      "attempts": [
+        "insufficient"
+      ]
+    },
+    {
+      "case": "key and catalog recovered independently",
+      "attempts": {
+        "key": 2,
+        "credits": 1,
+        "catalog": 2,
+        "endpoint": 1
+      }
+    },
+    {
+      "case": "recovered",
+      "grants": 1,
+      "outcome": "ok"
+    },
+    {
+      "case": "failed",
+      "grants": 0,
+      "outcome": "ok"
+    },
+    {
+      "case": "changed",
+      "grants": 0,
+      "outcome": "ok"
+    }
+  ]
+}

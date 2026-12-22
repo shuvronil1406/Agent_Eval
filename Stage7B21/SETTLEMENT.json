@@ -1,0 +1,25 @@
+{
+  "identity": {
+    "model": "qwen/qwen3.5-35b-a3b-20260224",
+    "provider": "DeepInfra",
+    "quantization": null,
+    "revision": null,
+    "service_tier": "default"
+  },
+  "independent_nano": 51600,
+  "new_lookups": 1,
+  "original": "uncertain",
+  "original_cause": "unknown",
+  "position": 13,
+  "previous": "ad3eeab2eb7230dbd71931781bf6b64643fe948f868b822a1159aaef5f9ef152",
+  "prior_lookup_upper_bound": 4,
+  "reserved": 573680,
+  "slot": 35,
+  "state": "confirmed",
+  "usage": {
+    "cached": 0,
+    "completion": 11,
+    "prompt": 290,
+    "reasoning": 0
+  }
+}

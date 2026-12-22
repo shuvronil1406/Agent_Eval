@@ -1,0 +1,16 @@
+{
+  "parent": "bf37d97f2936e9a8b7f4d46ff174e3415acbb0d4f0bedf25661a01d490ffcbfc",
+  "position": 128,
+  "slot": 59,
+  "http": 429,
+  "original_status": "censored",
+  "charge": null,
+  "held": 660130,
+  "posted": 143892340,
+  "available": 855447530,
+  "admitted_history": 605245400,
+  "unit_attempts": 65,
+  "unit_exposure": 13868350,
+  "m5_exposure": 9452630,
+  "reason": "No generation ID or attributable billing record. Carry full maximum without a settlement. No balance inference."
+}

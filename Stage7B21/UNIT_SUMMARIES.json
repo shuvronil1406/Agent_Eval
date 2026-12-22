@@ -1,0 +1,64 @@
+[
+  {
+    "task": "C1-1",
+    "positions": [
+      1,
+      10
+    ],
+    "counts": {
+      "complete": 10
+    },
+    "attempts": 40,
+    "decisions": 40,
+    "met": 10,
+    "missed": 0,
+    "interventions": 0
+  },
+  {
+    "task": "C1-4",
+    "positions": [
+      11,
+      20
+    ],
+    "counts": {
+      "complete": 5,
+      "censored": 2,
+      "unlaunched": 3
+    },
+    "attempts": 60,
+    "decisions": 58,
+    "met": 0,
+    "missed": 5,
+    "interventions": 3
+  },
+  {
+    "task": "C1-2",
+    "positions": [
+      21,
+      30
+    ],
+    "counts": {
+      "unlaunched": 10
+    },
+    "attempts": 0,
+    "decisions": 0,
+    "met": 0,
+    "missed": 0,
+    "interventions": 0
+  },
+  {
+    "task": "C1-3",
+    "positions": [
+      31,
+      40
+    ],
+    "counts": {
+      "unlaunched": 10
+    },
+    "attempts": 0,
+    "decisions": 0,
+    "met": 0,
+    "missed": 0,
+    "interventions": 0
+  }
+]

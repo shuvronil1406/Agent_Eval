@@ -1,0 +1,7033 @@
+[
+  {
+    "scenario": "all",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M4",
+    "n": 11,
+    "missing": 13,
+    "transitions": {
+      "met → met": 4,
+      "miss → miss": 3,
+      "met → miss": 4
+    },
+    "deltas": {
+      "steps": {
+        "n": 11,
+        "sum": -32
+      },
+      "dispatches": {
+        "n": 11,
+        "sum": -35
+      },
+      "productive": {
+        "n": 11,
+        "sum": -7
+      },
+      "redundant": {
+        "n": 11,
+        "sum": -14
+      },
+      "failed": {
+        "n": 11,
+        "sum": -3
+      },
+      "interventions": {
+        "n": 11,
+        "sum": 7
+      },
+      "opportunities": {
+        "n": 11,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 11,
+        "sum": -3
+      },
+      "recoveries": {
+        "n": 11,
+        "sum": 0
+      },
+      "rework": {
+        "n": 11,
+        "sum": -3
+      },
+      "premature": {
+        "n": 11,
+        "sum": 7
+      },
+      "exploratory": {
+        "n": 11,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 11,
+        "sum": -292
+      },
+      "reasoning_tokens": {
+        "n": 11,
+        "sum": 0
+      },
+      "inference_ms": {
+        "n": 11,
+        "sum": -68392.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M5",
+    "n": 12,
+    "missing": 12,
+    "transitions": {
+      "met → met": 2,
+      "miss → miss": 7,
+      "met → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 12,
+        "sum": -67
+      },
+      "dispatches": {
+        "n": 12,
+        "sum": -74
+      },
+      "productive": {
+        "n": 12,
+        "sum": -6
+      },
+      "redundant": {
+        "n": 12,
+        "sum": -10
+      },
+      "failed": {
+        "n": 12,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 12,
+        "sum": 10
+      },
+      "opportunities": {
+        "n": 12,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 12,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 12,
+        "sum": 0
+      },
+      "rework": {
+        "n": 12,
+        "sum": -7
+      },
+      "premature": {
+        "n": 12,
+        "sum": 10
+      },
+      "exploratory": {
+        "n": 12,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 12,
+        "sum": -14717
+      },
+      "reasoning_tokens": {
+        "n": 12,
+        "sum": -14368
+      },
+      "inference_ms": {
+        "n": 12,
+        "sum": -249932.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L0",
+    "n": 11,
+    "missing": 13,
+    "transitions": {
+      "met → met": 5,
+      "miss → miss": 3,
+      "met → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 11,
+        "sum": 20
+      },
+      "dispatches": {
+        "n": 11,
+        "sum": 23
+      },
+      "productive": {
+        "n": 11,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 11,
+        "sum": -13
+      },
+      "failed": {
+        "n": 11,
+        "sum": -5
+      },
+      "interventions": {
+        "n": 11,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 11,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 11,
+        "sum": -4
+      },
+      "recoveries": {
+        "n": 11,
+        "sum": -1
+      },
+      "rework": {
+        "n": 11,
+        "sum": 5
+      },
+      "premature": {
+        "n": 11,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 11,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 11,
+        "sum": 18521
+      },
+      "reasoning_tokens": {
+        "n": 11,
+        "sum": 18703
+      },
+      "inference_ms": {
+        "n": 11,
+        "sum": 190370.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L1",
+    "n": 11,
+    "missing": 13,
+    "transitions": {
+      "met → met": 5,
+      "miss → miss": 3,
+      "met → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 11,
+        "sum": 20
+      },
+      "dispatches": {
+        "n": 11,
+        "sum": 23
+      },
+      "productive": {
+        "n": 11,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 11,
+        "sum": -4
+      },
+      "failed": {
+        "n": 11,
+        "sum": -5
+      },
+      "interventions": {
+        "n": 11,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 11,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 11,
+        "sum": -4
+      },
+      "recoveries": {
+        "n": 11,
+        "sum": -1
+      },
+      "rework": {
+        "n": 11,
+        "sum": 1
+      },
+      "premature": {
+        "n": 11,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 11,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 11,
+        "sum": 18284
+      },
+      "reasoning_tokens": {
+        "n": 11,
+        "sum": 18480
+      },
+      "inference_ms": {
+        "n": 11,
+        "sum": 185439.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L2",
+    "n": 11,
+    "missing": 13,
+    "transitions": {
+      "met → met": 5,
+      "miss → miss": 3,
+      "met → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 11,
+        "sum": 21
+      },
+      "dispatches": {
+        "n": 11,
+        "sum": 24
+      },
+      "productive": {
+        "n": 11,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 11,
+        "sum": -12
+      },
+      "failed": {
+        "n": 11,
+        "sum": -4
+      },
+      "interventions": {
+        "n": 11,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 11,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 11,
+        "sum": -3
+      },
+      "recoveries": {
+        "n": 11,
+        "sum": 0
+      },
+      "rework": {
+        "n": 11,
+        "sum": 4
+      },
+      "premature": {
+        "n": 11,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 11,
+        "sum": -1
+      },
+      "output_tokens": {
+        "n": 11,
+        "sum": 18581
+      },
+      "reasoning_tokens": {
+        "n": 11,
+        "sum": 18769
+      },
+      "inference_ms": {
+        "n": 11,
+        "sum": 182322.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L3",
+    "n": 12,
+    "missing": 12,
+    "transitions": {
+      "met → met": 4,
+      "miss → miss": 6,
+      "met → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 12,
+        "sum": 2
+      },
+      "dispatches": {
+        "n": 12,
+        "sum": 2
+      },
+      "productive": {
+        "n": 12,
+        "sum": -11
+      },
+      "redundant": {
+        "n": 12,
+        "sum": -2
+      },
+      "failed": {
+        "n": 12,
+        "sum": -4
+      },
+      "interventions": {
+        "n": 12,
+        "sum": 14
+      },
+      "opportunities": {
+        "n": 12,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 12,
+        "sum": -3
+      },
+      "recoveries": {
+        "n": 12,
+        "sum": -1
+      },
+      "rework": {
+        "n": 12,
+        "sum": 2
+      },
+      "premature": {
+        "n": 12,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 12,
+        "sum": -3
+      },
+      "output_tokens": {
+        "n": 12,
+        "sum": 11858
+      },
+      "reasoning_tokens": {
+        "n": 12,
+        "sum": 12026
+      },
+      "inference_ms": {
+        "n": 12,
+        "sum": 121171.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L4",
+    "n": 12,
+    "missing": 12,
+    "transitions": {
+      "met → met": 2,
+      "miss → miss": 8,
+      "met → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 12,
+        "sum": -8
+      },
+      "dispatches": {
+        "n": 12,
+        "sum": -8
+      },
+      "productive": {
+        "n": 12,
+        "sum": -10
+      },
+      "redundant": {
+        "n": 12,
+        "sum": 0
+      },
+      "failed": {
+        "n": 12,
+        "sum": -2
+      },
+      "interventions": {
+        "n": 12,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 12,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 12,
+        "sum": -1
+      },
+      "recoveries": {
+        "n": 12,
+        "sum": -1
+      },
+      "rework": {
+        "n": 12,
+        "sum": 1
+      },
+      "premature": {
+        "n": 12,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 12,
+        "sum": -4
+      },
+      "output_tokens": {
+        "n": 12,
+        "sum": 6133
+      },
+      "reasoning_tokens": {
+        "n": 12,
+        "sum": 6271
+      },
+      "inference_ms": {
+        "n": 12,
+        "sum": 48626.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M4",
+    "n": 3,
+    "missing": 1,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": -15
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": -17
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": -11
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": -3
+      },
+      "premature": {
+        "n": 3,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": -165
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 0
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": -20736.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M5",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": -21
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": -24
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -10
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 3
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": -7
+      },
+      "premature": {
+        "n": 4,
+        "sum": 3
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": -3582
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": -3296
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -71453.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L0",
+    "n": 3,
+    "missing": 1,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": 0
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": -10
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 1
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 5
+      },
+      "premature": {
+        "n": 3,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": 4669
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 4626
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": 47513.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L1",
+    "n": 3,
+    "missing": 1,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": 0
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": -1
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 1
+      },
+      "premature": {
+        "n": 3,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": 4509
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 4480
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": 25594.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L2",
+    "n": 3,
+    "missing": 1,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": 0
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": -9
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 4
+      },
+      "premature": {
+        "n": 3,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": 4819
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 4793
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": 50173.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L3",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": -2
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 2
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -1
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 3430
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 3412
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 49934.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L4",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 1
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 1
+      },
+      "productive": {
+        "n": 4,
+        "sum": 1
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 1
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 3289
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 3266
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 36592.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M4",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 2,
+      "met → miss": 1,
+      "miss → miss": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": -11
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": -12
+      },
+      "productive": {
+        "n": 4,
+        "sum": -1
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -3
+      },
+      "failed": {
+        "n": 4,
+        "sum": -3
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -3
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": -76
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 0
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -39161.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M5",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "miss → miss": 4
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": -40
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": -44
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 4
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 4
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": -10240
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": -10240
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -161011.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L0",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 3,
+      "miss → miss": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 20
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 23
+      },
+      "productive": {
+        "n": 4,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -3
+      },
+      "failed": {
+        "n": 4,
+        "sum": -5
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -4
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": -1
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 12035
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 12288
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 120260.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L1",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 3,
+      "miss → miss": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 20
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 23
+      },
+      "productive": {
+        "n": 4,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -3
+      },
+      "failed": {
+        "n": 4,
+        "sum": -5
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -4
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": -1
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 12035
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 12288
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 142001.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L2",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 3,
+      "miss → miss": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 21
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 24
+      },
+      "productive": {
+        "n": 4,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -3
+      },
+      "failed": {
+        "n": 4,
+        "sum": -4
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -3
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -1
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 12046
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 12288
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 144823.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L3",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 2,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 2
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 2
+      },
+      "productive": {
+        "n": 4,
+        "sum": -11
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -2
+      },
+      "failed": {
+        "n": 4,
+        "sum": -4
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 16
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -3
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": -1
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 5922
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 6144
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 40654.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L4",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 2,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": -9
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": -9
+      },
+      "productive": {
+        "n": 4,
+        "sum": -11
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": -2
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -1
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": -1
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 1871
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 2048
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -1590.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M4",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 3,
+      "met → met": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": -6
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": -6
+      },
+      "productive": {
+        "n": 4,
+        "sum": -6
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 3
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 3
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": -51
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 0
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -8495.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M5",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 3,
+      "met → met": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": -6
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": -6
+      },
+      "productive": {
+        "n": 4,
+        "sum": -6
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 3
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 3
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": -895
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": -832
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -17468.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L0",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 4
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 1817
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 1789
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 22597.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L1",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 4
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 1740
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 1712
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 17844.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L2",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 4
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 1716
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 1688
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -12674.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L3",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 3,
+      "miss → miss": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 2506
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 2470
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 30583.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L4",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "miss → miss": 3,
+      "met → met": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 973
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 957
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 13624.0
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M4",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M5",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L0",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L1",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L2",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L3",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L4",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M4",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M5",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L0",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L1",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L2",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L3",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L4",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M4",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": false,
+    "contrast": "L4 minus L0 M5",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L0",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L1",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L2",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L3",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": false,
+    "contrast": "M5 minus M4 L4",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M4",
+    "n": 8,
+    "missing": 10,
+    "transitions": {
+      "met → met": 4,
+      "miss → miss": 2,
+      "met → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 8,
+        "sum": -18
+      },
+      "dispatches": {
+        "n": 8,
+        "sum": -20
+      },
+      "productive": {
+        "n": 8,
+        "sum": -3
+      },
+      "redundant": {
+        "n": 8,
+        "sum": -11
+      },
+      "failed": {
+        "n": 8,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 8,
+        "sum": 4
+      },
+      "opportunities": {
+        "n": 8,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 8,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 8,
+        "sum": 0
+      },
+      "rework": {
+        "n": 8,
+        "sum": -3
+      },
+      "premature": {
+        "n": 8,
+        "sum": 4
+      },
+      "exploratory": {
+        "n": 8,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 8,
+        "sum": -188
+      },
+      "reasoning_tokens": {
+        "n": 8,
+        "sum": 0
+      },
+      "inference_ms": {
+        "n": 8,
+        "sum": -25220.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M5",
+    "n": 9,
+    "missing": 9,
+    "transitions": {
+      "met → met": 2,
+      "miss → miss": 5,
+      "met → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 9,
+        "sum": -44
+      },
+      "dispatches": {
+        "n": 9,
+        "sum": -49
+      },
+      "productive": {
+        "n": 9,
+        "sum": -3
+      },
+      "redundant": {
+        "n": 9,
+        "sum": -10
+      },
+      "failed": {
+        "n": 9,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 9,
+        "sum": 7
+      },
+      "opportunities": {
+        "n": 9,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 9,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 9,
+        "sum": 0
+      },
+      "rework": {
+        "n": 9,
+        "sum": -7
+      },
+      "premature": {
+        "n": 9,
+        "sum": 7
+      },
+      "exploratory": {
+        "n": 9,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 9,
+        "sum": -9132
+      },
+      "reasoning_tokens": {
+        "n": 9,
+        "sum": -8817
+      },
+      "inference_ms": {
+        "n": 9,
+        "sum": -162233.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L0",
+    "n": 11,
+    "missing": 13,
+    "transitions": {
+      "met → met": 5,
+      "miss → miss": 3,
+      "met → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 11,
+        "sum": 20
+      },
+      "dispatches": {
+        "n": 11,
+        "sum": 23
+      },
+      "productive": {
+        "n": 11,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 11,
+        "sum": -13
+      },
+      "failed": {
+        "n": 11,
+        "sum": -5
+      },
+      "interventions": {
+        "n": 11,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 11,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 11,
+        "sum": -4
+      },
+      "recoveries": {
+        "n": 11,
+        "sum": -1
+      },
+      "rework": {
+        "n": 11,
+        "sum": 5
+      },
+      "premature": {
+        "n": 11,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 11,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 11,
+        "sum": 18521
+      },
+      "reasoning_tokens": {
+        "n": 11,
+        "sum": 18703
+      },
+      "inference_ms": {
+        "n": 11,
+        "sum": 190370.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L1",
+    "n": 11,
+    "missing": 13,
+    "transitions": {
+      "met → met": 5,
+      "miss → miss": 3,
+      "met → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 11,
+        "sum": 20
+      },
+      "dispatches": {
+        "n": 11,
+        "sum": 23
+      },
+      "productive": {
+        "n": 11,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 11,
+        "sum": -4
+      },
+      "failed": {
+        "n": 11,
+        "sum": -5
+      },
+      "interventions": {
+        "n": 11,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 11,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 11,
+        "sum": -4
+      },
+      "recoveries": {
+        "n": 11,
+        "sum": -1
+      },
+      "rework": {
+        "n": 11,
+        "sum": 1
+      },
+      "premature": {
+        "n": 11,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 11,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 11,
+        "sum": 18284
+      },
+      "reasoning_tokens": {
+        "n": 11,
+        "sum": 18480
+      },
+      "inference_ms": {
+        "n": 11,
+        "sum": 185439.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L2",
+    "n": 11,
+    "missing": 13,
+    "transitions": {
+      "met → met": 5,
+      "miss → miss": 3,
+      "met → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 11,
+        "sum": 21
+      },
+      "dispatches": {
+        "n": 11,
+        "sum": 24
+      },
+      "productive": {
+        "n": 11,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 11,
+        "sum": -12
+      },
+      "failed": {
+        "n": 11,
+        "sum": -4
+      },
+      "interventions": {
+        "n": 11,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 11,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 11,
+        "sum": -3
+      },
+      "recoveries": {
+        "n": 11,
+        "sum": 0
+      },
+      "rework": {
+        "n": 11,
+        "sum": 4
+      },
+      "premature": {
+        "n": 11,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 11,
+        "sum": -1
+      },
+      "output_tokens": {
+        "n": 11,
+        "sum": 18581
+      },
+      "reasoning_tokens": {
+        "n": 11,
+        "sum": 18769
+      },
+      "inference_ms": {
+        "n": 11,
+        "sum": 182322.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L3",
+    "n": 9,
+    "missing": 9,
+    "transitions": {
+      "met → met": 4,
+      "miss → miss": 3,
+      "met → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 9,
+        "sum": 2
+      },
+      "dispatches": {
+        "n": 9,
+        "sum": 2
+      },
+      "productive": {
+        "n": 9,
+        "sum": -8
+      },
+      "redundant": {
+        "n": 9,
+        "sum": 0
+      },
+      "failed": {
+        "n": 9,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 9,
+        "sum": 8
+      },
+      "opportunities": {
+        "n": 9,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 9,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 9,
+        "sum": 0
+      },
+      "rework": {
+        "n": 9,
+        "sum": 2
+      },
+      "premature": {
+        "n": 9,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 9,
+        "sum": -1
+      },
+      "output_tokens": {
+        "n": 9,
+        "sum": 8032
+      },
+      "reasoning_tokens": {
+        "n": 9,
+        "sum": 8090
+      },
+      "inference_ms": {
+        "n": 9,
+        "sum": 87419.0
+      }
+    }
+  },
+  {
+    "scenario": "all",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L4",
+    "n": 9,
+    "missing": 9,
+    "transitions": {
+      "met → met": 2,
+      "miss → miss": 5,
+      "met → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 9,
+        "sum": -5
+      },
+      "dispatches": {
+        "n": 9,
+        "sum": -5
+      },
+      "productive": {
+        "n": 9,
+        "sum": -7
+      },
+      "redundant": {
+        "n": 9,
+        "sum": 0
+      },
+      "failed": {
+        "n": 9,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 9,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 9,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 9,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 9,
+        "sum": 0
+      },
+      "rework": {
+        "n": 9,
+        "sum": 1
+      },
+      "premature": {
+        "n": 9,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 9,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 9,
+        "sum": 4938
+      },
+      "reasoning_tokens": {
+        "n": 9,
+        "sum": 5003
+      },
+      "inference_ms": {
+        "n": 9,
+        "sum": 43267.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M4",
+    "n": 3,
+    "missing": 1,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": -15
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": -17
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": -11
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": -3
+      },
+      "premature": {
+        "n": 3,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": -165
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 0
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": -20736.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M5",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": -21
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": -24
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -10
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 3
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": -7
+      },
+      "premature": {
+        "n": 4,
+        "sum": 3
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": -3582
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": -3296
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -71453.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L0",
+    "n": 3,
+    "missing": 1,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": 0
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": -10
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 1
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 5
+      },
+      "premature": {
+        "n": 3,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": 4669
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 4626
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": 47513.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L1",
+    "n": 3,
+    "missing": 1,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": 0
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": -1
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 1
+      },
+      "premature": {
+        "n": 3,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": 4509
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 4480
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": 25594.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L2",
+    "n": 3,
+    "missing": 1,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": 0
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": -9
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 4
+      },
+      "premature": {
+        "n": 3,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": 4819
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 4793
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": 50173.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L3",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": -2
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 2
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -1
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 3430
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 3412
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 49934.0
+      }
+    }
+  },
+  {
+    "scenario": "C1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L4",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 1,
+      "miss → miss": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 1
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 1
+      },
+      "productive": {
+        "n": 4,
+        "sum": 1
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 1
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 3289
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 3266
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 36592.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M4",
+    "n": 2,
+    "missing": 0,
+    "transitions": {
+      "met → met": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 2,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 2,
+        "sum": 0
+      },
+      "productive": {
+        "n": 2,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 2,
+        "sum": 0
+      },
+      "failed": {
+        "n": 2,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 2,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 2,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 2,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 2,
+        "sum": 0
+      },
+      "rework": {
+        "n": 2,
+        "sum": 0
+      },
+      "premature": {
+        "n": 2,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 2,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 2,
+        "sum": 0
+      },
+      "reasoning_tokens": {
+        "n": 2,
+        "sum": 0
+      },
+      "inference_ms": {
+        "n": 2,
+        "sum": 341.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M5",
+    "n": 2,
+    "missing": 0,
+    "transitions": {
+      "miss → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 2,
+        "sum": -20
+      },
+      "dispatches": {
+        "n": 2,
+        "sum": -22
+      },
+      "productive": {
+        "n": 2,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 2,
+        "sum": 0
+      },
+      "failed": {
+        "n": 2,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 2,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 2,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 2,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 2,
+        "sum": 0
+      },
+      "rework": {
+        "n": 2,
+        "sum": 0
+      },
+      "premature": {
+        "n": 2,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 2,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 2,
+        "sum": -5120
+      },
+      "reasoning_tokens": {
+        "n": 2,
+        "sum": -5120
+      },
+      "inference_ms": {
+        "n": 2,
+        "sum": -84763.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L0",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 3,
+      "miss → miss": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 20
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 23
+      },
+      "productive": {
+        "n": 4,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -3
+      },
+      "failed": {
+        "n": 4,
+        "sum": -5
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -4
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": -1
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 12035
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 12288
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 120260.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L1",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 3,
+      "miss → miss": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 20
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 23
+      },
+      "productive": {
+        "n": 4,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -3
+      },
+      "failed": {
+        "n": 4,
+        "sum": -5
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -2
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -4
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": -1
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -2
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 12035
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 12288
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 142001.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L2",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 3,
+      "miss → miss": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 21
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 24
+      },
+      "productive": {
+        "n": 4,
+        "sum": -12
+      },
+      "redundant": {
+        "n": 4,
+        "sum": -3
+      },
+      "failed": {
+        "n": 4,
+        "sum": -4
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": -1
+      },
+      "attempts": {
+        "n": 4,
+        "sum": -3
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": -1
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 12046
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 12288
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 144823.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L3",
+    "n": 2,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 2,
+        "sum": 2
+      },
+      "dispatches": {
+        "n": 2,
+        "sum": 2
+      },
+      "productive": {
+        "n": 2,
+        "sum": -8
+      },
+      "redundant": {
+        "n": 2,
+        "sum": 0
+      },
+      "failed": {
+        "n": 2,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 2,
+        "sum": 10
+      },
+      "opportunities": {
+        "n": 2,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 2,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 2,
+        "sum": 0
+      },
+      "rework": {
+        "n": 2,
+        "sum": 0
+      },
+      "premature": {
+        "n": 2,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 2,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 2,
+        "sum": 2972
+      },
+      "reasoning_tokens": {
+        "n": 2,
+        "sum": 3072
+      },
+      "inference_ms": {
+        "n": 2,
+        "sum": 23325.0
+      }
+    }
+  },
+  {
+    "scenario": "A3",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L4",
+    "n": 2,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 2
+    },
+    "deltas": {
+      "steps": {
+        "n": 2,
+        "sum": -6
+      },
+      "dispatches": {
+        "n": 2,
+        "sum": -6
+      },
+      "productive": {
+        "n": 2,
+        "sum": -8
+      },
+      "redundant": {
+        "n": 2,
+        "sum": 0
+      },
+      "failed": {
+        "n": 2,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 2,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 2,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 2,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 2,
+        "sum": 0
+      },
+      "rework": {
+        "n": 2,
+        "sum": 0
+      },
+      "premature": {
+        "n": 2,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 2,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 2,
+        "sum": 924
+      },
+      "reasoning_tokens": {
+        "n": 2,
+        "sum": 1024
+      },
+      "inference_ms": {
+        "n": 2,
+        "sum": -3746.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M4",
+    "n": 3,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 2,
+      "met → met": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": -3
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": -3
+      },
+      "productive": {
+        "n": 3,
+        "sum": -3
+      },
+      "redundant": {
+        "n": 3,
+        "sum": 0
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 0
+      },
+      "premature": {
+        "n": 3,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": -23
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 0
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": -4825.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M5",
+    "n": 3,
+    "missing": 0,
+    "transitions": {
+      "met → miss": 2,
+      "met → met": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": -3
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": -3
+      },
+      "productive": {
+        "n": 3,
+        "sum": -3
+      },
+      "redundant": {
+        "n": 3,
+        "sum": 0
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 2
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 0
+      },
+      "premature": {
+        "n": 3,
+        "sum": 2
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": -430
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": -401
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": -6017.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L0",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 4
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 1817
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 1789
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 22597.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L1",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 4
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 1740
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 1712
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": 17844.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L2",
+    "n": 4,
+    "missing": 0,
+    "transitions": {
+      "met → met": 4
+    },
+    "deltas": {
+      "steps": {
+        "n": 4,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 4,
+        "sum": 0
+      },
+      "productive": {
+        "n": 4,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 4,
+        "sum": 0
+      },
+      "failed": {
+        "n": 4,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 4,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 4,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 4,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 4,
+        "sum": 0
+      },
+      "rework": {
+        "n": 4,
+        "sum": 0
+      },
+      "premature": {
+        "n": 4,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 4,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 4,
+        "sum": 1716
+      },
+      "reasoning_tokens": {
+        "n": 4,
+        "sum": 1688
+      },
+      "inference_ms": {
+        "n": 4,
+        "sum": -12674.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L3",
+    "n": 3,
+    "missing": 0,
+    "transitions": {
+      "met → met": 3
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": 0
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": 0
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 0
+      },
+      "premature": {
+        "n": 3,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": 1630
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 1606
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": 14160.0
+      }
+    }
+  },
+  {
+    "scenario": "F1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L4",
+    "n": 3,
+    "missing": 0,
+    "transitions": {
+      "miss → miss": 2,
+      "met → met": 1
+    },
+    "deltas": {
+      "steps": {
+        "n": 3,
+        "sum": 0
+      },
+      "dispatches": {
+        "n": 3,
+        "sum": 0
+      },
+      "productive": {
+        "n": 3,
+        "sum": 0
+      },
+      "redundant": {
+        "n": 3,
+        "sum": 0
+      },
+      "failed": {
+        "n": 3,
+        "sum": 0
+      },
+      "interventions": {
+        "n": 3,
+        "sum": 0
+      },
+      "opportunities": {
+        "n": 3,
+        "sum": 0
+      },
+      "attempts": {
+        "n": 3,
+        "sum": 0
+      },
+      "recoveries": {
+        "n": 3,
+        "sum": 0
+      },
+      "rework": {
+        "n": 3,
+        "sum": 0
+      },
+      "premature": {
+        "n": 3,
+        "sum": 0
+      },
+      "exploratory": {
+        "n": 3,
+        "sum": 0
+      },
+      "output_tokens": {
+        "n": 3,
+        "sum": 725
+      },
+      "reasoning_tokens": {
+        "n": 3,
+        "sum": 713
+      },
+      "inference_ms": {
+        "n": 3,
+        "sum": 10421.0
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M4",
+    "n": 0,
+    "missing": 2,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M5",
+    "n": 0,
+    "missing": 2,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L0",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L1",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L2",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L3",
+    "n": 0,
+    "missing": 2,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "B1",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L4",
+    "n": 0,
+    "missing": 2,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M4",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M5",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L0",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L1",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L2",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L3",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "D2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L4",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M4",
+    "n": 0,
+    "missing": 3,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": true,
+    "contrast": "L4 minus L0 M5",
+    "n": 0,
+    "missing": 3,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L0",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L1",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L2",
+    "n": 0,
+    "missing": 4,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L3",
+    "n": 0,
+    "missing": 3,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  },
+  {
+    "scenario": "E2",
+    "feasible_only": true,
+    "contrast": "M5 minus M4 L4",
+    "n": 0,
+    "missing": 3,
+    "transitions": {},
+    "deltas": {
+      "steps": {
+        "n": 0,
+        "sum": null
+      },
+      "dispatches": {
+        "n": 0,
+        "sum": null
+      },
+      "productive": {
+        "n": 0,
+        "sum": null
+      },
+      "redundant": {
+        "n": 0,
+        "sum": null
+      },
+      "failed": {
+        "n": 0,
+        "sum": null
+      },
+      "interventions": {
+        "n": 0,
+        "sum": null
+      },
+      "opportunities": {
+        "n": 0,
+        "sum": null
+      },
+      "attempts": {
+        "n": 0,
+        "sum": null
+      },
+      "recoveries": {
+        "n": 0,
+        "sum": null
+      },
+      "rework": {
+        "n": 0,
+        "sum": null
+      },
+      "premature": {
+        "n": 0,
+        "sum": null
+      },
+      "exploratory": {
+        "n": 0,
+        "sum": null
+      },
+      "output_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "reasoning_tokens": {
+        "n": 0,
+        "sum": null
+      },
+      "inference_ms": {
+        "n": 0,
+        "sum": null
+      }
+    }
+  }
+]

@@ -1,0 +1,1345 @@
+[
+  {
+    "task": "C1-4",
+    "mode": "M4",
+    "level": "L1",
+    "position": 11,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#recall\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#recall"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Gold Red Blue\nFilled slots: 1 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M4",
+    "level": "L2",
+    "position": 12,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#recall\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#recall"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Gold Red Blue\nFilled slots: 1 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M4",
+    "level": "L0",
+    "position": 13,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#recall\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#recall"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Gold Red Blue\nFilled slots: 1 / 3"
+    },
+    "objective": null,
+    "status": "censored"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M4",
+    "level": "L3",
+    "position": 14,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#recall\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#recall"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Gold Red Blue\nFilled slots: 1 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M4",
+    "level": "L4",
+    "position": 15,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#recall\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#recall"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Gold Red Blue\nFilled slots: 1 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M5",
+    "level": "L1",
+    "position": 16,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M5",
+    "level": "L2",
+    "position": 17,
+    "decision": 2,
+    "observed": false,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": null,
+    "controller": null,
+    "executed": null,
+    "effect": null,
+    "objective": null,
+    "status": "censored"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M5",
+    "level": "L0",
+    "position": 18,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#Red\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#Red"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 2 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M5",
+    "level": "L3",
+    "position": 19,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "",
+    "controller": "allow",
+    "executed": {
+      "action": "wait",
+      "metadata": {
+        "raw_model_output": "",
+        "reason": "response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+      },
+      "source": "malformed_recovery"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Waited",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 1 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-4",
+    "mode": "M5",
+    "level": "L4",
+    "position": 20,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Signal expired\nFilled slots: 0 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#Red\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#Red"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#recall",
+          "label": "recall"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 2 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M5",
+    "level": "L2",
+    "position": 21,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M5",
+    "level": "L0",
+    "position": 22,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M5",
+    "level": "L3",
+    "position": 23,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M5",
+    "level": "L4",
+    "position": 24,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M5",
+    "level": "L1",
+    "position": 25,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": null,
+    "status": "interrupted"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M4",
+    "level": "L2",
+    "position": 26,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M4",
+    "level": "L0",
+    "position": 27,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M4",
+    "level": "L3",
+    "position": 28,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M4",
+    "level": "L4",
+    "position": 29,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-2",
+    "mode": "M4",
+    "level": "L1",
+    "position": 30,
+    "decision": 3,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 2 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3",
+      "Gold Red Blue\nFilled slots: 1 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M4",
+    "level": "L0",
+    "position": 31,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M4",
+    "level": "L3",
+    "position": 32,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M4",
+    "level": "L4",
+    "position": 33,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M4",
+    "level": "L1",
+    "position": 34,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M4",
+    "level": "L2",
+    "position": 35,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M5",
+    "level": "L0",
+    "position": 36,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M5",
+    "level": "L3",
+    "position": 37,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M5",
+    "level": "L4",
+    "position": 38,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M5",
+    "level": "L1",
+    "position": 39,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  },
+  {
+    "task": "C1-3",
+    "mode": "M5",
+    "level": "L2",
+    "position": 40,
+    "decision": 2,
+    "observed": true,
+    "visible": "Signal expired\nFilled slots: 1 / 3",
+    "retained": [
+      "Gold Red Blue\nFilled slots: 0 / 3"
+    ],
+    "proposal": "\n\n{\"action\":\"click\",\"target\":\"#reset\"}",
+    "controller": "allow",
+    "executed": {
+      "action": "click",
+      "source": "model",
+      "target": "#reset"
+    },
+    "effect": {
+      "available_elements": [
+        {
+          "id": "#Red",
+          "label": "Red"
+        },
+        {
+          "id": "#Blue",
+          "label": "Blue"
+        },
+        {
+          "id": "#Gold",
+          "label": "Gold"
+        },
+        {
+          "id": "#reset",
+          "label": "reset"
+        }
+      ],
+      "feedback": "Console updated",
+      "goal": "Reproduce the initial signal. Slots fill left to right. Signal may expire. Use visible controls.",
+      "visible_state": "Signal expired\nFilled slots: 0 / 3"
+    },
+    "objective": false,
+    "status": "complete"
+  }
+]

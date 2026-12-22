@@ -1,0 +1,63 @@
+{
+  "previous_admitted": 727727940,
+  "previous_posted": 174928540,
+  "total": {
+    "requests": 95,
+    "admitted_nano": 76212420,
+    "posted_nano": 23949960,
+    "expected_nano": 41276520,
+    "outstanding_nano": 0,
+    "reasoning_available": 95,
+    "truncated": 35,
+    "refusals": 0,
+    "empty": 34,
+    "input_tokens": 52244,
+    "output_tokens": 17111,
+    "total_tokens": 69355,
+    "reasoning_tokens": 16423,
+    "cached_tokens": 5280,
+    "cache_write_tokens": 0
+  },
+  "configurations": {
+    "M5": {
+      "requests": 75,
+      "admitted_nano": 64252420,
+      "posted_nano": 22923360,
+      "expected_nano": 35596520,
+      "outstanding_nano": 0,
+      "reasoning_available": 75,
+      "truncated": 35,
+      "refusals": 0,
+      "empty": 34,
+      "input_tokens": 46304,
+      "output_tokens": 16916,
+      "total_tokens": 63220,
+      "reasoning_tokens": 16423,
+      "cached_tokens": 5280,
+      "cache_write_tokens": 0
+    },
+    "M4": {
+      "requests": 20,
+      "admitted_nano": 11960000,
+      "posted_nano": 1026600,
+      "expected_nano": 5680000,
+      "outstanding_nano": 0,
+      "reasoning_available": 20,
+      "truncated": 0,
+      "refusals": 0,
+      "empty": 0,
+      "input_tokens": 5940,
+      "output_tokens": 195,
+      "total_tokens": 6135,
+      "reasoning_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    }
+  },
+  "integration_posted_usd": "0.000166980",
+  "project_remaining_usd": "9.210274268",
+  "pilot_remaining_usd": "0.799504080",
+  "prior_hold_nano": 1617420,
+  "admission_history_only": true,
+  "live_enabled": false
+}

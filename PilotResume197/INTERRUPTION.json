@@ -1,0 +1,14 @@
+{
+  "stage": "internal",
+  "field": "key",
+  "category": "adapter",
+  "position": 210,
+  "decision": 4,
+  "digest": "8d3c8a862f528edbb9fd1c7459a8ae651fc6e42f5df81ae6a53b16fc49c47c21",
+  "grant": false,
+  "inference_sent": false,
+  "metadata_read_attempted": true,
+  "browser_dispatch": false,
+  "objective": null,
+  "sealed": true
+}

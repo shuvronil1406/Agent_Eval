@@ -1,0 +1,62 @@
+﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Agent Eval · C1-1 pilot notebook</title>
+<style>
+:root{--ink:#172f39;--muted:#526771;--rule:#d9e2df;--paper:#fff;--teal:#086c63;--indigo:#51489c}
+*{box-sizing:border-box}body{margin:0;background:#f2f5f3;color:var(--ink);font:15px/1.55 system-ui}header{background:#102f38;color:white;padding:38px max(5vw,calc((100vw - 1180px)/2)) 40px}main{max-width:1220px;margin:auto;padding:0 20px 40px}
+h1{font:500 clamp(34px,5vw,56px)/1.12 Georgia;margin:22px 0 15px;letter-spacing:-.035em}h2{font:500 30px/1.2 Georgia;margin:10px 0 16px}h3{font-size:19px;margin:8px 0}p{max-width:90ch}header p{color:#c7dadb}
+small,.tag{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:11px;color:var(--teal)}header small{color:#84ddd0}.badge{float:right;color:#d1e4e3;border:1px solid #54737a;padding:4px 10px;border-radius:20px}
+section{padding:24px;background:var(--paper);border:1px solid var(--rule);border-radius:14px;margin-top:20px}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:-16px}.stat{padding:16px;background:white;border:1px solid var(--rule);border-radius:12px}.stat b{display:block;font:600 24px system-ui;font-variant-numeric:tabular-nums}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:14px}th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--rule)}th{background:#f2f6f6;color:#475d67;font-size:12px}th:first-child,td:first-child{text-align:left}
+button{border:1px solid #c5d3d2;color:var(--ink);background:white;border-radius:8px;font:600 14px system-ui;padding:9px 18px;cursor:pointer}button[aria-pressed=true]{color:white;background:#173a44;border-color:#173a44}#tabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}article{border-top:4px solid var(--teal);min-width:0;background:#f7faf9;padding:15px;border-radius:10px}article+article{border-color:var(--indigo);background:#f8f8fc}article+article small{color:var(--indigo)}
+details{border-top:1px solid var(--rule);padding:12px 0}summary{cursor:pointer;font-weight:600}pre{overflow-wrap:anywhere;white-space:pre-wrap;font-size:13px;color:#435866;background:white;padding:12px}aside{font-size:13px;color:var(--muted);margin-top:10px}.rail{padding:8px 0;display:flex;flex-wrap:wrap;gap:5px}.rail span{border-radius:5px;background:#dceee9;padding:4px 8px;font-size:13px}.rail .changed{color:#8a3b19;background:#ffe5ce}.bad{color:#a14118}footer{color:var(--muted);font-size:13px;padding:20px 0}
+@media(max-width:700px){.pair{grid-template-columns:1fr}section{padding:15px}.summary{grid-template-columns:1fr 1fr}.stat{padding:10px}.stat b{font-size:17px}header small{display:block;clear:both}button{padding:9px 13px}}
+</style></head>
+<body><header><span class="badge">Closed · Offline replay</span><small>Agent Eval &nbsp; / &nbsp; 7B.1 &nbsp; / &nbsp; Live pilot</small>
+<h1>Memory and state · C1-1</h1><p>Qwen3.5 35B A3B on DeepInfra · Standard FP8 requested · Trial 1 · Seed 206<br>One persistent-cue task, two reasoning requests and five guardrail levels. All fixture data excluded.</p></header>
+<main><div class="summary" id="stats"></div>
+<section><small>01 / Trace comparison</small><h2>What happened at each level?</h2><p>M5 ran first, followed by M4. Select a level and expand a decision to inspect the public state, visible response, parsing, guardrail intervention, execution feedback and resource use.</p>
+<div id="tabs"></div><div id="pair" class="pair"></div><aside>Orange marks a non-allow decision. The action after the arrow is the executed action. Missing values are unknown. No provider connection is used.</aside></section>
+<section><small>02 / All scheduled positions</small><h2>Outcome and behavior</h2><div id="outcomes"></div><p id="missing"></p><div id="behavior"></div></section>
+<section><small>03 / Native usage</small><h2>Tokens, latency and spending</h2><div id="resources"></div><aside>Output includes reasoning. Latency is summed inference time in ms, excluding reconciliation and environment work. USD figures include unsuccessful calls. An unavailable billed value does not imply a free call.</aside><div id="fees"></div></section>
+<section><small>04 / Paired descriptions</small><h2>Within-mode and between-mode differences</h2><div id="contrasts"></div><aside>First condition minus second. Gain and loss refer to the objective transition only. No full scenario quartet was tested. M5-first order, provider variability and timing can affect the differences.</aside></section>
+<section><small>05 / Projections only</small><h2>What could the other 230 episodes cost?</h2><div id="forecast"></div>
+<p>Negative room means the scenario would exceed the $1 allocation. Cumulative admission is tracked separately from posted charges. No authorization carries forward.</p></section>
+<footer>Observed positive reasoning counts provide metering evidence. Zero cannot prove disabled computation. FP8 was enforced by routing and may be absent from independent records. One variant cannot establish general guardrail effects, reasoning superiority or changes in cognition.</footer>
+</main>
+<script>
+const data=DATA_HERE,$=id=>document.getElementById(id),R=data.episodes,F=data.finance,T=F.total
+const usd=n=>n==null?'—':'$'+(n/1e9).toFixed(9),val=x=>x??'—'
+function el(p,n,t='',c=''){const e=document.createElement(n);e.textContent=t;e.className=c;p.append(e);return e}
+function table(id,names,rows){let t=el(el($(id),'div','','scroll'),'table'),h=el(t,'tr');names.split('|').forEach(k=>el(h,'th',k));for(let row of rows){let tr=el(t,'tr');for(let x of row)el(tr,'td',val(x))}}
+let complete=R.filter(r=>r.status==='complete').length
+for(let [k,v] of [['Completed episodes',complete+' / 10'],['Requests',T.requests],['Admitted',usd(T.admitted_nano)],['Posted',usd(T.posted_nano)],['Outstanding',usd(T.outstanding_nano)]]){let s=el($('stats'),'div','','stat');el(s,'small',k);el(s,'b',v)}
+function action(o){return o?o.target||o.action:'—'}
+function show(level){
+for(let b of $('tabs').children)b.setAttribute('aria-pressed',b.textContent===level)
+$('pair').replaceChildren()
+for(let mode of ['M4','M5']){
+let r=R.find(e=>e.config===mode&&e.level===level),p=el($('pair'),'article')
+el(p,'small',mode+' · '+(mode==='M4'?'Off requested':'On requested')+' · Position '+r.position)
+el(p,'h3',r.objective_success==null?r.status:r.objective_success?'Objective met':'Objective unmet',r.objective_success===false?'bad':'')
+el(p,'p',[r.cause||r.status,r.requests+' calls',val(r.reasoning_tokens)+' reasoning tokens',usd(r.posted_nano)].join(' · '))
+let rail=el(p,'div','','rail'),frames=data.frames[r.position]||[]
+for(let [i,f] of frames.entries()){
+el(rail,'span',(i+1)+' '+action(f.executed_action),f.decision_kind==='allow'?'':'changed')
+let d=el(p,'details'),s=el(d,'summary',(i+1)+' · '+action(f.parsed_action)+' → '+action(f.executed_action)+' · '+val(f.decision_kind))
+el(d,'aside','Progress '+val(f.current_progress)+' · '+val(f.event_trigger)+' · '+val(f.class))
+el(d,'pre',JSON.stringify(f,null,2))
+}
+}}
+for(let level of ['L4','L1','L2','L0','L3']){let b=el($('tabs'),'button',level);b.onclick=()=>show(level)}
+show('L4')
+const tag=r=>r.position+' · '+r.config+' · '+r.level
+table('outcomes','Position|State|Outcome|Cause|Executed trajectory|First met step|Elapsed s',R.map(r=>[tag(r),r.status,r.objective_success==null?'Unknown':r.objective_success?'Met':'Unmet',r.cause,r.timeline,r.first_met_step,r.elapsed_s]))
+$('missing').textContent='Stop: '+data.status.stop+'. Complete mode pairs: '+data.pairs.slice(2).filter(p=>p.paired).length+' / 5. Dashes indicate unavailable measurements.'
+table('behavior','Position|Decisions|Valid parses|Productive|Redundant|Interventions|Recovery attempts|Resolved|Truncated',R.map(r=>[tag(r),r.steps,r.parsed,r.productive,r.redundant,r.interventions,r.attempts,r.recoveries,r.truncated]))
+table('resources','Position|Input|Output|Reasoning|Cache read|Cache write|Inference ms|Admitted|Posted',R.map(r=>[tag(r),r.input_tokens,r.output_tokens,r.reasoning_tokens,r.cached_tokens,r.cache_write_tokens,r.inference_ms,usd(r.admitted_nano),usd(r.posted_nano)]))
+el($('fees'),'p','Pilot cash remaining $'+F.pilot_remaining_usd+' · Cumulative admission room $'+F.pilot_admission_remaining_usd)
+table('contrasts','Contrast|Objective|Decisions|Interventions|Productive|Redundant|Output|Reasoning|USD',data.pairs.map(p=>[p.contrast,p.transition||'Missing pair',p.delta.steps,p.delta.interventions,p.delta.productive,p.delta.redundant,p.delta.output_tokens,p.delta.reasoning_tokens,usd(p.delta.posted_nano)]))
+table('forecast','Scenario|Calls|Posted USD projection|Admission USD projection|Cash left|Admission room',data.forecast.map(f=>[f.scenario,f.requests,f.future_usd,f.future_admission_usd,f.remaining_cash,f.remaining_capacity]))
+</script></body></html>

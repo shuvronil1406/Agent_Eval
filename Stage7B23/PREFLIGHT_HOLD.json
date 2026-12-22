@@ -1,0 +1,11 @@
+{
+  "stage": "preflight",
+  "position": 26,
+  "decision": 0,
+  "field": "account.key_checked",
+  "category": "missing",
+  "digest": "d1c24b2d3e9eda787c37ce02d2e5ed3c3ba72074795553751bb8a4e98896beb2",
+  "grant": false,
+  "inference_sent": false,
+  "browser_dispatch": false
+}

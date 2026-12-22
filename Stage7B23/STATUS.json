@@ -1,0 +1,9 @@
+{
+  "live_enabled": false,
+  "reason": "preflight hold",
+  "prior_closed": 25,
+  "next_unlaunched": 26,
+  "attempts": 0,
+  "checkpoints_reached": [],
+  "checkpoint20_verified": true
+}

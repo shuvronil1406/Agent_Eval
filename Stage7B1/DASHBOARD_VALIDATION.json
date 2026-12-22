@@ -1,0 +1,92 @@
+[
+  {
+    "position": 1,
+    "objective": true,
+    "events": 45,
+    "seconds": 63.4220000000023,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 2,
+    "objective": true,
+    "events": 45,
+    "seconds": 64.48500000000058,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 3,
+    "objective": true,
+    "events": 45,
+    "seconds": 72.5,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 4,
+    "objective": true,
+    "events": 45,
+    "seconds": 61.26600000000326,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 5,
+    "objective": true,
+    "events": 45,
+    "seconds": 63.43799999999828,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 6,
+    "objective": true,
+    "events": 45,
+    "seconds": 59.875,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 7,
+    "objective": true,
+    "events": 45,
+    "seconds": 57.82800000000134,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 8,
+    "objective": true,
+    "events": 45,
+    "seconds": 58.0779999999977,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 9,
+    "objective": true,
+    "events": 45,
+    "seconds": 57.34300000000076,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 10,
+    "objective": true,
+    "events": 45,
+    "seconds": 61.93800000000192,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  }
+]

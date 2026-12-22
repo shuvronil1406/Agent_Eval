@@ -1,0 +1,11 @@
+{
+  "simulated": true,
+  "zero_grants": [
+    "cancel_pacing",
+    "lost_after_pacing",
+    "lost_before_grant",
+    "stale_ack"
+  ],
+  "one_use": true,
+  "wrong_payload_blocked": true
+}

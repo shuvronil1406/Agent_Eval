@@ -1,0 +1,106 @@
+{
+  "live_enabled": false,
+  "planning_only": true,
+  "optional_alternative_only": true,
+  "allocation": "integration",
+  "ceiling_usd": "0.004",
+  "timeout_seconds": 25,
+  "concurrency": 1,
+  "retries": 0,
+  "encoding": "sorted compact ASCII JSON",
+  "requests": [
+    {
+      "id": "M2",
+      "config_hash": "e3124eaf5d796aed31e792cf96d6e3c05813955200147e59fc615eb4eb3f54e2",
+      "canonical": "google/gemma-4-26b-a4b-it-20260403",
+      "payload": {
+        "model": "google/gemma-4-26b-a4b-it",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "messages": [
+          {
+            "role": "system",
+            "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+          },
+          {
+            "role": "user",
+            "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "wire_sha256": "2718408861ce2c712571d061cf5cc683c6ef3df792938d917508c297614baf33",
+      "bytes": 754,
+      "tier_C_input": 946,
+      "token_only_usd": "0.000153260",
+      "exposure_cap_usd": "0.002",
+      "attempts": 1
+    },
+    {
+      "id": "M3",
+      "config_hash": "13a80384052553bedb94a0e80d14639e9b9c0760b7358c05cbd903053ad4c107",
+      "canonical": "google/gemma-4-26b-a4b-it-20260403",
+      "payload": {
+        "model": "google/gemma-4-26b-a4b-it",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "messages": [
+          {
+            "role": "system",
+            "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+          },
+          {
+            "role": "user",
+            "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+          }
+        ],
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "wire_sha256": "4c0a631a0788e22ed12a070d19530cf92fda52d7e5c91fa00a6fda5939738d05",
+      "bytes": 753,
+      "tier_C_input": 945,
+      "token_only_usd": "0.000153190",
+      "exposure_cap_usd": "0.002",
+      "attempts": 1
+    }
+  ],
+  "gate": "Separate approval and credible bound on omitted fees before any call. Stop on route, identity, pricing, usage, charge, action, truncation, exposure or delivery discrepancy. Reconcile before second call. No held-out observations."
+}

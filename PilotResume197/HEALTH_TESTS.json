@@ -1,0 +1,13 @@
+{
+  "simulated": true,
+  "integrated": [
+    "healthy",
+    "lost",
+    "pause_after_ack",
+    "browser",
+    "cancel",
+    "heartbeat_only"
+  ],
+  "idle_seconds": 3225,
+  "clock_changes_blocked": true
+}

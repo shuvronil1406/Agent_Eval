@@ -1,0 +1,263 @@
+{
+  "failed": 0,
+  "tests": {
+    "extended": {
+      "parity_groups": 16,
+      "carry": true,
+      "exact_cutoffs": true,
+      "duplicate": true,
+      "cooldown": true,
+      "thresholds": true,
+      "restart_disabled": true,
+      "partial_prefix": true,
+      "late": true,
+      "ambiguous": true
+    },
+    "boundary": {
+      "cases": [
+        [
+          "routes",
+          "missing"
+        ],
+        [
+          "routes",
+          "null"
+        ],
+        [
+          "routes",
+          "malformed"
+        ],
+        [
+          "reasoning",
+          "missing"
+        ],
+        [
+          "reasoning",
+          "null"
+        ],
+        [
+          "reasoning",
+          "malformed"
+        ],
+        [
+          "catalog",
+          "missing"
+        ],
+        [
+          "catalog",
+          "null"
+        ],
+        [
+          "catalog",
+          "malformed"
+        ],
+        [
+          "catalog.id",
+          "missing"
+        ],
+        [
+          "catalog.id",
+          "null"
+        ],
+        [
+          "catalog.id",
+          "malformed"
+        ],
+        [
+          "catalog.canonical_slug",
+          "missing"
+        ],
+        [
+          "catalog.canonical_slug",
+          "null"
+        ],
+        [
+          "catalog.canonical_slug",
+          "malformed"
+        ],
+        [
+          "reasoning.mandatory",
+          "missing"
+        ],
+        [
+          "reasoning.mandatory",
+          "null"
+        ],
+        [
+          "reasoning.mandatory",
+          "malformed"
+        ],
+        [
+          "route.tag",
+          "missing"
+        ],
+        [
+          "route.tag",
+          "null"
+        ],
+        [
+          "route.tag",
+          "malformed"
+        ],
+        [
+          "route.pricing",
+          "missing"
+        ],
+        [
+          "route.pricing",
+          "null"
+        ],
+        [
+          "route.pricing",
+          "malformed"
+        ],
+        [
+          "route.pricing.prompt",
+          "missing"
+        ],
+        [
+          "route.pricing.prompt",
+          "null"
+        ],
+        [
+          "route.pricing.prompt",
+          "malformed"
+        ],
+        [
+          "route.pricing.input_cache_read",
+          "missing"
+        ],
+        [
+          "route.pricing.input_cache_read",
+          "null"
+        ],
+        [
+          "route.pricing.input_cache_read",
+          "malformed"
+        ],
+        [
+          "route.context_length",
+          "missing"
+        ],
+        [
+          "route.context_length",
+          "null"
+        ],
+        [
+          "route.context_length",
+          "malformed"
+        ],
+        [
+          "route.quantization",
+          "missing"
+        ],
+        [
+          "route.quantization",
+          "null"
+        ],
+        [
+          "route.quantization",
+          "malformed"
+        ],
+        [
+          "route.supported_parameters",
+          "missing"
+        ],
+        [
+          "route.supported_parameters",
+          "null"
+        ],
+        [
+          "route.supported_parameters",
+          "malformed"
+        ],
+        [
+          "route.service_tier",
+          "missing"
+        ],
+        [
+          "route.service_tier",
+          "malformed"
+        ],
+        [
+          "key_checked",
+          "missing"
+        ],
+        [
+          "key_checked",
+          "null"
+        ],
+        [
+          "key_checked",
+          "malformed"
+        ],
+        [
+          "utc_epoch",
+          "missing"
+        ],
+        [
+          "utc_epoch",
+          "null"
+        ],
+        [
+          "utc_epoch",
+          "malformed"
+        ],
+        [
+          "utc_epoch",
+          "stale"
+        ],
+        [
+          "reasoning",
+          "contradictory"
+        ],
+        [
+          "catalog",
+          "contradictory"
+        ]
+      ],
+      "pre_and_post_dashboard": [
+        "6ac5280a218affd00bf6a2495872bf6ae7b427740ec2aa64998251999db05304",
+        "6ac5280a218affd00bf6a2495872bf6ae7b427740ec2aa64998251999db05304",
+        "6ac5280a218affd00bf6a2495872bf6ae7b427740ec2aa64998251999db05304"
+      ],
+      "seal_failure": true,
+      "zero_grants": true
+    }
+  },
+  "rerun": "Predecessor seal, fixture parity with prior adapter, 77 isolated simulated episodes, 8 checkpoints, metadata, boundary, rate rejection, carry and accounting.",
+  "inherited": "Earlier historical suites and observations",
+  "files": {
+    "boundary.py": "164820b292ccde4c67986b90c92bc4b1bac8171567d7fd1732278dabf32cfe40",
+    "disposition.py": "7c9ab336e9866c4c2a35d5ab5e87bc48c379f97d5f337d3585091f394f9a7a32",
+    "validate.py": "0e61dbc402885e159516e921b050902216638dd58f60503131f01e3d0bf529b6",
+    "fixture.py": "c3f251ae31e4b93aef080bdaac83b61c3c2735c63ccff37a0291db34cc1c2897",
+    "session.py": "771d8b44219b0f5c3fd4a07bf508988d061250919a98c3528bb7deaf57bd3151",
+    "port.py": "5392c21c7c2d06af345369a5eeed7dcb7587f2402a66da739bf93da24f03f9bf",
+    "control.py": "77aa7638f9e3face78c4764a38c9dbc1b89b20c894be6ca2689dc2f95c33689e",
+    "provider.py": "d47d6c8f26aadcb19b45bced6b9adaa062621baa130e56fe582b966d511deffc",
+    "identity.py": "86f229ad9d65704a4400fcfdf59aee42d0c9c17fe789f8cd674cf13c1f9d03d7",
+    "run.py": "a4ce0f06c4e0cf112f21c957887f31537eaf3da122bc85d8ee7f221adc126524",
+    "wire.py": "72b64134e480d4e20ae79823317677096da0d513be992aa8ac3aa3b1cc84a2b4",
+    "observer.py": "59c3d4d9072d26ab34b6abfb4050f883ea61b5e987da56e530abd0b23608c95e",
+    "billing.py": "0b671eb3a7fda309735218a389087811bb648ac24d0c0499a74c22b30cbd3037",
+    "test_unit.py": "6c61fc2a375433a01d89f336840001aa7ff62867f853b581dfb2f1e47c0b068e",
+    "SCOPED_PLAN.json": "905a072d83098ff57cc61ae09e6abb329f9622787e8522a13f3d5b412e231104",
+    "BASELINE_VERIFICATION.json": "0324a5bd6953bd2d6315811623519346ba06bf04445ec2bf3b7879b7ee376c18",
+    "PRIOR_REFERENCE.json": "ddfe4d8103db5a0299dae497f33e5057ef63d620a68f4c4ccb79648bbb4cb7cc",
+    "metadata_test.py": "f6544c029ff9c2c238a6485bd52c1fe68d0431adf680e703be4c9a987ca2bfa4",
+    "METADATA_TESTS.json": "88044113faa5075d39c533fdfe5a38df6287ed1545f000e46f093b9897d605f7",
+    "gates.py": "41be1d79e527d69391e3569ea56cd4fccd1fc7f1923a0d3994c7df6637433161",
+    "scenario.py": "3ab31db1c2bf878923205db40e1edfd249ed0e721349c81acb9cde73f3a4b731",
+    "evidence.py": "17f9fe493c414e855dabde9c275f67064d0979edc1cbaa1f12f0346919bd489c",
+    "verified.log": "d0901efcc521394a2e11901055b287e225a60c0780c1f327b8955733aafffdbb",
+    "CARRY.json": "b6183136fdb7edfcff1950d47dae4f5abd615cb34edb8425e3aa90821d094bbe",
+    "rate_test.py": "a1788e355620fb6ba4b472e4e1db75a1d547dafe3413a02d6ddb52b5d4c06d58",
+    "RATE_TEST.json": "6e932b2c03f8735a618be105549c4644535824ee9fcaa4d8439e6db2be9be508",
+    "supervision.py": "78ecf9a3115b162a7fcb3ef12c195b94ec5afdb0d43dd56182b2c9ca23afd009",
+    "watch.py": "635fd7f19a38b4723de854f0c9348b0c452e4651526d13fb53bbf628f96d7cd5",
+    "exchange.py": "5ceae3a2f0756e936d579b4a1516c7fa3b8465269c38a7f5207185d2215cc640",
+    "cancellation.py": "bbd2b8b14d021fb5b1c909c20a2012156acf21f440cd8cc4c87b87fcd928935b",
+    "CANCELLATION.json": "4089db7906bb2b93fba8f04ebdf90d2582b9e272b02c3284aa2e9f71d80163a6"
+  }
+}

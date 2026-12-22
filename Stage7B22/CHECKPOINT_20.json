@@ -1,0 +1,70 @@
+{
+  "last": 20,
+  "cursor": 21,
+  "closed": false,
+  "cells": [
+    {
+      "position": 11,
+      "origin": "Stage7B2",
+      "censored": false,
+      "seal": "dcf588c3a39e63742c3f78212d6493653d6efab2f3e9809bae532ed747c7816a"
+    },
+    {
+      "position": 12,
+      "origin": "Stage7B2",
+      "censored": false,
+      "seal": "5048b5fb5020112a25b16bbb90d44cf46a7bc9052490f392c78e43909af6b96e"
+    },
+    {
+      "position": 13,
+      "origin": "Stage7B2",
+      "censored": true,
+      "seal": "b1d520b86adace1c13e4d98afbd2fdd1d945886133719ff682b5ad1f73cd50a5"
+    },
+    {
+      "position": 14,
+      "origin": "Stage7B21",
+      "censored": false,
+      "seal": "df5abce746dc38e9a8ebe2dde895a6c0cb246171133289547bddaa1472a3a619"
+    },
+    {
+      "position": 15,
+      "origin": "Stage7B21",
+      "censored": false,
+      "seal": "62849896e47915c3be8029d55e4a5ca3a9b7dd25112636c523fd144b9788969a"
+    },
+    {
+      "position": 16,
+      "origin": "Stage7B21",
+      "censored": false,
+      "seal": "8465db9844ae4b7e4eecc20a0755c466244a0a0160d9e9d439269b12316095d1"
+    },
+    {
+      "position": 17,
+      "origin": "Stage7B21",
+      "censored": true,
+      "seal": "db53b5a237528ff3f3f75c47e382472d0bf2face3da808cab54daa5296fba1b3"
+    },
+    {
+      "position": 18,
+      "seal": "6005d229c6b31584b18759c846ad316507f713280f09b6ac40d011482cd8960a",
+      "attempts": 12,
+      "truncated": 0,
+      "parse_errors": 0
+    },
+    {
+      "position": 19,
+      "seal": "2a0a050958c4c1b06b9f243bceae095d3a77246f02062b3547a2e8fa335cc344",
+      "attempts": 6,
+      "truncated": 1,
+      "parse_errors": 1
+    },
+    {
+      "position": 20,
+      "seal": "d6c90e96fb884263d56e9480c611df415bcd31d55d172209d0201637bd51477b",
+      "attempts": 4,
+      "truncated": 0,
+      "parse_errors": 0
+    }
+  ]
+}

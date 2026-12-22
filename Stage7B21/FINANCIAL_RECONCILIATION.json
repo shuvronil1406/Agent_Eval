@@ -1,0 +1,986 @@
+{
+  "previous_admitted": 43511070,
+  "previous_posted": 6879920,
+  "total": {
+    "requests": 25,
+    "admitted_nano": 13983470,
+    "posted_nano": 3047260,
+    "expected_nano": 6387820,
+    "outstanding_nano": 571780,
+    "reasoning_available": 25,
+    "truncated": 0,
+    "refusals": 0,
+    "empty": 0,
+    "input_tokens": 6745,
+    "output_tokens": 2387,
+    "total_tokens": 9132,
+    "reasoning_tokens": 2084,
+    "cached_tokens": 0,
+    "cache_write_tokens": 0
+  },
+  "configurations": {
+    "M5": {
+      "requests": 14,
+      "admitted_nano": 7853110,
+      "posted_nano": 2512700,
+      "expected_nano": 3593660,
+      "outstanding_nano": 571780,
+      "reasoning_available": 14,
+      "truncated": 0,
+      "refusals": 0,
+      "empty": 0,
+      "input_tokens": 3791,
+      "output_tokens": 2266,
+      "total_tokens": 6057,
+      "reasoning_tokens": 2084,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "M4": {
+      "requests": 11,
+      "admitted_nano": 6130360,
+      "posted_nano": 534560,
+      "expected_nano": 2794160,
+      "outstanding_nano": 0,
+      "reasoning_available": 11,
+      "truncated": 0,
+      "refusals": 0,
+      "empty": 0,
+      "input_tokens": 2954,
+      "output_tokens": 121,
+      "total_tokens": 3075,
+      "reasoning_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    }
+  },
+  "integration_posted_usd": "0.000166980",
+  "project_remaining_usd": "9.400271228",
+  "pilot_remaining_usd": "0.989501040",
+  "pilot_admission_remaining_usd": "0.942505460",
+  "live_enabled": false,
+  "per_position": [
+    {
+      "position": 11,
+      "requests": 12,
+      "expected_nano": 3128700,
+      "posted_nano": 601840,
+      "admitted_nano": 6796950,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 12,
+      "requests": 12,
+      "expected_nano": 3128280,
+      "posted_nano": 602260,
+      "admitted_nano": 6796380,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 13,
+      "requests": 11,
+      "expected_nano": 2861640,
+      "posted_nano": 551220,
+      "admitted_nano": 6221940,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 14,
+      "requests": 6,
+      "expected_nano": 1529000,
+      "posted_nano": 292940,
+      "admitted_nano": 3350500,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 15,
+      "requests": 5,
+      "expected_nano": 1265160,
+      "posted_nano": 241620,
+      "admitted_nano": 2779860,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 16,
+      "requests": 12,
+      "expected_nano": 3127160,
+      "posted_nano": 2374340,
+      "admitted_nano": 6794860,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 17,
+      "requests": 2,
+      "expected_nano": 466500,
+      "posted_nano": 138360,
+      "admitted_nano": 1058250,
+      "outstanding_nano": 571780
+    },
+    {
+      "position": 18,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 19,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 20,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 21,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 22,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 23,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 24,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 25,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 26,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 27,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 28,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 29,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 30,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 31,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 32,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 33,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 34,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 35,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 36,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 37,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 38,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 39,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    },
+    {
+      "position": 40,
+      "requests": 0,
+      "expected_nano": 0,
+      "posted_nano": 0,
+      "admitted_nano": 0,
+      "outstanding_nano": 0
+    }
+  ],
+  "pair_delta_nano": [
+    {
+      "base": 9,
+      "comparison": 6,
+      "difference": 0
+    },
+    {
+      "base": 4,
+      "comparison": 1,
+      "difference": 2000
+    },
+    {
+      "base": 9,
+      "comparison": 4,
+      "difference": 579880
+    },
+    {
+      "base": 7,
+      "comparison": 2,
+      "difference": 566880
+    },
+    {
+      "base": 8,
+      "comparison": 3,
+      "difference": 681880
+    },
+    {
+      "base": 10,
+      "comparison": 5,
+      "difference": 548880
+    },
+    {
+      "base": 6,
+      "comparison": 1,
+      "difference": 581880
+    },
+    {
+      "base": 27,
+      "comparison": 29,
+      "difference": null
+    },
+    {
+      "base": 22,
+      "comparison": 24,
+      "difference": null
+    },
+    {
+      "base": 27,
+      "comparison": 22,
+      "difference": null
+    },
+    {
+      "base": 30,
+      "comparison": 25,
+      "difference": null
+    },
+    {
+      "base": 26,
+      "comparison": 21,
+      "difference": null
+    },
+    {
+      "base": 28,
+      "comparison": 23,
+      "difference": null
+    },
+    {
+      "base": 29,
+      "comparison": 24,
+      "difference": null
+    },
+    {
+      "base": 31,
+      "comparison": 33,
+      "difference": null
+    },
+    {
+      "base": 36,
+      "comparison": 38,
+      "difference": null
+    },
+    {
+      "base": 31,
+      "comparison": 36,
+      "difference": null
+    },
+    {
+      "base": 34,
+      "comparison": 39,
+      "difference": null
+    },
+    {
+      "base": 35,
+      "comparison": 40,
+      "difference": null
+    },
+    {
+      "base": 32,
+      "comparison": 37,
+      "difference": null
+    },
+    {
+      "base": 33,
+      "comparison": 38,
+      "difference": null
+    },
+    {
+      "base": 13,
+      "comparison": 15,
+      "difference": null
+    },
+    {
+      "base": 18,
+      "comparison": 20,
+      "difference": null
+    },
+    {
+      "base": 13,
+      "comparison": 18,
+      "difference": null
+    },
+    {
+      "base": 11,
+      "comparison": 16,
+      "difference": 1772500
+    },
+    {
+      "base": 12,
+      "comparison": 17,
+      "difference": null
+    },
+    {
+      "base": 14,
+      "comparison": 19,
+      "difference": null
+    },
+    {
+      "base": 15,
+      "comparison": 20,
+      "difference": null
+    }
+  ],
+  "units": [
+    {
+      "task": "C1-4",
+      "config": "both",
+      "posted": 4802580,
+      "admitted": 33798740,
+      "limit": 240000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-4",
+      "config": "M4",
+      "posted": 2289880,
+      "admitted": 25945630,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": 572470.0
+    },
+    {
+      "task": "C1-4",
+      "config": "M5",
+      "posted": 2512700,
+      "admitted": 7853110,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-2",
+      "config": "both",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 240000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-2",
+      "config": "M4",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-2",
+      "config": "M5",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-3",
+      "config": "both",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 240000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-3",
+      "config": "M4",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": null
+    },
+    {
+      "task": "C1-3",
+      "config": "M5",
+      "posted": 0,
+      "admitted": 0,
+      "limit": 120000000,
+      "per_success": null,
+      "per_complete": null
+    }
+  ],
+  "denomination": "nano-USD except fields ending in _usd",
+  "pilot_admitted": 57494540,
+  "pilot_posted": 9927180,
+  "settlement": {
+    "identity": {
+      "model": "qwen/qwen3.5-35b-a3b-20260224",
+      "provider": "DeepInfra",
+      "quantization": null,
+      "revision": null,
+      "service_tier": "default"
+    },
+    "independent_nano": 51600,
+    "new_lookups": 1,
+    "original": "uncertain",
+    "original_cause": "unknown",
+    "position": 13,
+    "previous": "ad3eeab2eb7230dbd71931781bf6b64643fe948f868b822a1159aaef5f9ef152",
+    "prior_lookup_upper_bound": 4,
+    "reserved": 573680,
+    "slot": 35,
+    "state": "confirmed",
+    "usage": {
+      "cached": 0,
+      "completion": 11,
+      "prompt": 290,
+      "reasoning": 0
+    }
+  },
+  "note": "Posted amounts exclude uncertain charges. Pair differences require both complete. Additional admission is cumulative.",
+  "polling": [
+    {
+      "slot": 36,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 36,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 36,
+      "lookup": 3,
+      "state": "pending"
+    },
+    {
+      "slot": 36,
+      "lookup": 4,
+      "state": "available"
+    },
+    {
+      "slot": 37,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 37,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 37,
+      "lookup": 3,
+      "state": "pending"
+    },
+    {
+      "slot": 37,
+      "lookup": 4,
+      "state": "available"
+    },
+    {
+      "slot": 38,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 38,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 38,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 39,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 39,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 39,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 40,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 40,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 40,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 41,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 41,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 41,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 42,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 42,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 42,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 43,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 43,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 43,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 44,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 44,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 44,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 45,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 45,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 45,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 46,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 46,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 46,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 47,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 47,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 47,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 48,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 48,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 48,
+      "lookup": 3,
+      "state": "pending"
+    },
+    {
+      "slot": 48,
+      "lookup": 4,
+      "state": "available"
+    },
+    {
+      "slot": 49,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 49,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 49,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 50,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 50,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 50,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 51,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 51,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 51,
+      "lookup": 3,
+      "state": "pending"
+    },
+    {
+      "slot": 51,
+      "lookup": 4,
+      "state": "available"
+    },
+    {
+      "slot": 52,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 52,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 52,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 53,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 53,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 53,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 54,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 54,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 54,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 55,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 55,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 55,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 56,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 56,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 56,
+      "lookup": 3,
+      "state": "available"
+    },
+    {
+      "slot": 57,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 57,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 57,
+      "lookup": 3,
+      "state": "pending"
+    },
+    {
+      "slot": 57,
+      "lookup": 4,
+      "state": "available"
+    },
+    {
+      "slot": 58,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 58,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 58,
+      "lookup": 3,
+      "state": "pending"
+    },
+    {
+      "slot": 58,
+      "lookup": 4,
+      "state": "available"
+    },
+    {
+      "slot": 59,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 59,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 59,
+      "lookup": 3,
+      "state": "pending"
+    },
+    {
+      "slot": 59,
+      "lookup": 4,
+      "state": "available"
+    },
+    {
+      "slot": 60,
+      "lookup": 1,
+      "state": "pending"
+    },
+    {
+      "slot": 60,
+      "lookup": 2,
+      "state": "pending"
+    },
+    {
+      "slot": 60,
+      "lookup": 3,
+      "state": "no recorded result"
+    }
+  ],
+  "hold": {
+    "slot": 60,
+    "position": 17,
+    "reported_nano": 284040,
+    "independent": null,
+    "held_nano": 571780
+  },
+  "prior_admissions": [
+    23695800,
+    19815270
+  ],
+  "prior_charges": [
+    5124600,
+    1703720,
+    51600
+  ]
+}

@@ -1,0 +1,50 @@
+﻿from pathlib import Path
+for n in 'control.py session.py billing.py provider.py run.py evidence.py test_unit.py'.split():
+ s=(Path('../Stage7B22')/n).read_text(encoding='utf-8-sig')
+ for t in ['attempts','cells','ids','seals','unit','dispatch','receipts','reads','outcomes','windows']:s=s.replace(t+'722',t+'723')
+ s=s.replace('7B.2.2','7B.2.3')
+ if n=='control.py':
+    s=s.replace("'7B.2.1','7B.2.3'", "'7B.2.1','7B.2.2','7B.2.3'").replace('ROOT/"SETTLEMENT.json"','PRE/"SETTLEMENT.json"').replace('    return old+last','''    check(tuple(db.execute("select cursor,state from unit722").fetchone())==(25,"closed"),"previous cursor")
+    more=[dict(x) for x in db.execute("select * from provider_grants join attempts722 using(id) where stage='7B.2.2' order by slot")]
+    rows=old+last+more
+    check(len(rows)==122 and sum(r["run"]=="unit-3" for r in rows)==40 and all(r["state"]=="confirmed" for r in rows),"history")
+    check(sum(r["maximum"] for r in rows)+23695800==101805740 and sum(r["actual"] for r in rows)+5124600==25269840,"prior balance")
+    return rows
+PRE=ROOT.parent/"Stage7B22"
+PREHASH="c6ddf618dd8aeb91341051cde238df67e8eafc7729b84481fda1efe2e34826fb"''').replace('?,18,','?,26,').replace('PLAN,LAST','PLAN,PREHASH').replace('pos>=18','pos>=26').replace('18<=pos','26<=pos').replace('            capacity(rows,p["cid"]','''            check(pos>30 or db.execute("select count(*) from attempts723 where position<=30").fetchone()[0]<58,"pilot_budget")
+            capacity(rows,p["cid"]''').replace('            db.execute("update unit723 set cursor=', '''            if outcome is None:
+                db.execute("update unit723 set state='closed'")
+                return
+            db.execute("update unit723 set cursor=''').replace('            db.execute("create table cells723','''            db.execute("create table faults723(position integer,decision integer,detail text,primary key(position,decision))")
+            db.execute("create table cells723''')
+ if n=='provider.py':
+    s=s.replace('if effective:caps.append','if effective is not None:caps.append').replace('for r in x["endpoints"]','for r in x["endpoints"]').replace('k:r.get(k) for k in','k:r[k] for k in').replace('") }','") }').replace('"supports_implicit_caching")}','"supports_implicit_caching") if k in r}').replace('                room.extend(caps)','''                if any(type(v) not in (int,Decimal) or not Decimal(v).is_finite() for v in caps+[usage]):raise ValueError()
+                room.extend(caps)''').replace('                amount=x','''                if any(type(x[k]) not in (int,Decimal) for k in ("total_credits","total_usage")):raise ValueError()
+                amount=x''')
+ if n=='run.py':
+    s=s.replace('Stage7B21/seal.py','Stage7B22/seal.py').replace('    with Bank().tx() as d:carry(d)','''    from disposition import verify
+    verify()
+    with Bank().tx() as d:carry(d)''').replace('CELLS[7:]','CELLS[15:]').replace('pos==18','pos==26').replace('72000000','116000000').replace('                pre["18"]=preflight(adapter,cell,116000000)','').replace('if pos%5==1:', 'if pos%5==1:').replace('preflight(adapter,cell,120000000)','preflight(adapter,cell,116000000 if pos==26 else 120000000)').replace('pos-17','pos-25').replace('n-18','n-26')
+    s=s[:s.index('            if n<18:')]+'''            if n<26:
+                ev=port.runner.replay(PRE/".private"/f"ep{n:02}",complete=n!=25)
+                init=(ev[1]["reset_hash"],ev[2]["visible_state"])
+                if n==21:first=init
+                check(init==first and ev[0]["cell_hash"]==cell["cell_hash"],"prior cell")
+                if n==25:
+                    from disposition import prefix
+                    details.append(prefix())
+                else:
+                    check(ev[-3]["objective_success"]!=None,"missing prior")
+                    details.append(dict(position=n,origin=PRE.name,seal=(PRE/".private"/f"ep{n:02}"/"seal").read_text()))
+                continue
+'''+s[s.index('            path=folder/f"ep{n:02}"'):]
+    s=s.replace('    meta,room=adapter.metadata()', '    from boundary import refresh\n    meta,room=refresh(adapter,cell)').replace('                result=port.episode(b,port.runner.TASKS[cell["task"]],cell["level"],session,path,listen)','                from boundary import protected\n                result=protected(b,session,path,listen)')
+ if n=='session.py':
+    s=s.replace('        meta,room=self.adapter.metadata()\n        raw,p=quote(self.cell,obs,meta,room)\n        req,t=self.bank.reserve(raw,p)','        from boundary import admit\n        raw,req,t=admit(self,obs)')
+ if n=='test_unit.py':
+    s=s.replace('CELLS[7]','CELLS[15]').replace('CELLS[8]','CELLS[16]').replace('CELLS[:7]','CELLS[:15]').replace('len(report),23','len(report),15').replace('range(7,30)','range(15,30)').replace('"C1-4"],"L0"','"C1-2"],"L2"').replace('self.assertIs(result,False)','self.assertIs(result,True)').replace('cursor=21','cursor=31').replace('self.root,[],20','self.root,[],30').replace('CELLS[10]','CELLS[20]').replace('dict(x,utc_epoch=time.time())','dict(x,utc_epoch=time.time(),catalog=dict(x["catalog"],verified_epoch=time.time()))')
+ if n=='evidence.py':
+    s=s.replace('grants,61','grants,123').replace('CELLS[7:]','CELLS[15:]').replace('pos-17','pos-25').replace('cells[pos-18]','cells[pos-26]').replace('57494540','101805740').replace('10211220','25269840').replace('9400558968','9385500348').replace('989788780','974730160').replace('942505460','898194260')
+    s=s[:s.index('        if pos==25')]+s[s.index('        if not current:'):]
+ Path(n).write_bytes(s.encode())
+

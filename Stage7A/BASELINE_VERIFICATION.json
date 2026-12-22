@@ -1,0 +1,392 @@
+{
+  "head": "2951ebecda47a47916ec9a06650a6ed9455b1752",
+  "identities": {
+    "Stage6B31/INTEGRATION_EXTENSION_MANIFEST.json": "a4b05335279c8f440389c489eceb5afe5587b1582dc400d3cfd131c0912d6ea4",
+    "Stage6B3/INTEGRATION_EXTENSION_MANIFEST.json": "186887c0708b5875bbde2a065c245bc25e3d635241ffaac00bdf5a01435eb714",
+    "Stage6B22/INTEGRATION_EXTENSION_MANIFEST.json": "9c749441156a527cbc6322c3f5404018104e5e1bdf4a424c345df3fe4c69d92e",
+    "Stage6B2R/INTEGRATION_EXTENSION_MANIFEST.json": "59ac9e551cfa0c3a006e7a7a46d9d1ec3a194784de7c37327068739f005f01d4",
+    "Stage6B2/INTEGRATION_EXTENSION_MANIFEST.json": "938bd9db1f012fad2801a74d5453e855a51bfede50ee3781cded49050ebe92c2",
+    "Stage6B1/INTEGRATION_EXTENSION_MANIFEST.json": "bdd5653071c08d9a282302315bb7c3412b8849801415879a58c42b1e751f4c41",
+    "Stage6A/INTEGRATION_SOURCE_MANIFEST.json": "b486d944d6d061bf0a54cc1bebb06209ff0c0bff9f73994af072e6886bf3408b",
+    "Benchmark_V2/BENCHMARK_FREEZE_MANIFEST.json": "18af777301ba4c9b9075a60c20054de3ce6cb0483af8cb4e6c8bbb80e3f8216b"
+  },
+  "verified_inputs": {
+    "../Codex_V2_Master_Prompts.md": {
+      "bytes": 15039,
+      "lines": 113,
+      "sha256": "5029ce1554a3d4a2ca4a83f90861117af459a26e5834cf724e5c6b7855ac1a57"
+    },
+    "Benchmark_V2/qa5b/CONSTRUCT_VALIDITY_REPORT.md": {
+      "bytes": 5580,
+      "lines": 23,
+      "sha256": "70188a3a7ca2f67849376be068fa43652d55e5a6302fb688d526555fe1157d50"
+    },
+    "Benchmark_V2/qa5b/FINANCIAL_SAFETY_ACCEPTANCE.md": {
+      "bytes": 2259,
+      "lines": 12,
+      "sha256": "3bc3af8221afd6fcae3f906cccafde047a0c7c02d21f13105caaa28bed65a483"
+    },
+    "Benchmark_V2/qa5b/INDEPENDENT_ORACLE_VALIDATION.md": {
+      "bytes": 3197,
+      "lines": 14,
+      "sha256": "e0b30b56b185076b3f6f5054a7acaf1a1b8cb6b7434e34513c6f6000b8fbb185"
+    },
+    "Benchmark_V2/qa5b/INFORMATION_ISOLATION_REPORT.md": {
+      "bytes": 2543,
+      "lines": 9,
+      "sha256": "63019156b4a60b6447663506234589dd570e70864d972ce790f3520f9ff2e4c0"
+    },
+    "Benchmark_V2/qa5b/METRIC_DEFINITIONS_FROZEN.md": {
+      "bytes": 5279,
+      "lines": 19,
+      "sha256": "67ad0e8ee38ef97a017fc5326d360796c09f39ed07ab4e96a6093e18379755d4"
+    },
+    "Benchmark_V2/qa5b/METRIC_RETEST.md": {
+      "bytes": 651,
+      "lines": 2,
+      "sha256": "cadc4ee4c6e4e60846fb305420a8a47fcdcad5e723a53e4b0eb20604acaaf03c"
+    },
+    "Benchmark_V2/qa5b/POLICY_RETEST.md": {
+      "bytes": 768,
+      "lines": 3,
+      "sha256": "274572ec6085c21246a7d7894531d629a10e4b588dcf1479f1170b8fc7d21347"
+    },
+    "Benchmark_V2/qa5b/PREDECLARATION.md": {
+      "bytes": 1339,
+      "lines": 4,
+      "sha256": "90c41898ac531e2e2b1071078dd1828016bad07b0e4aa2d29d38b6d7712f10f2"
+    },
+    "Benchmark_V2/qa5b/PROVENANCE_AND_ARCHIVE_REPORT.md": {
+      "bytes": 3112,
+      "lines": 11,
+      "sha256": "db3a0fbdcf274936f8fbcb506ecbdd33d27f3fe8480c151ee68a1a61e19ba082"
+    },
+    "Benchmark_V2/qa5b/STAGE_5B_QA_REPORT.md": {
+      "bytes": 11438,
+      "lines": 66,
+      "sha256": "c996f7e06be33dafea97a508efea76bb5dea43e42637eb9fc7a6a5a75ff11e5b"
+    },
+    "Benchmark_V2/qa5b/STAGE_6_INTEGRATION_PLAN.md": {
+      "bytes": 1924,
+      "lines": 9,
+      "sha256": "aeaa2b430adfc43783dd50fb96bdb196c8846a0e20219e0d01ba69de532c26f6"
+    },
+    "Benchmark_V2/qa5b/resolution/CONSTRUCT_VALIDITY_REPORT.md": {
+      "bytes": 2461,
+      "lines": 17,
+      "sha256": "956da7d52c39f743210214154776cc06022295eae4c4120bf600352f8b70f844"
+    },
+    "Benchmark_V2/qa5b/resolution/EXPERIMENTAL_PROTOCOL.md": {
+      "bytes": 2988,
+      "lines": 13,
+      "sha256": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522"
+    },
+    "Benchmark_V2/qa5b/resolution/METRIC_DEFINITIONS_FROZEN.md": {
+      "bytes": 3316,
+      "lines": 18,
+      "sha256": "dc21f8a9422fdd3dcdaab93b66bae3fdd91a968b96443bf5105e977c5343a9ac"
+    },
+    "Benchmark_V2/qa5b/resolution/STAGE_6_INTEGRATION_PLAN.md": {
+      "bytes": 1938,
+      "lines": 9,
+      "sha256": "4724fd4db9899f1f75029cfde4107b0a64a84b681eed453ae6ef63029b5f6699"
+    },
+    "Benchmark_V2/spec/ARCHITECTURE_SPECIFICATION.md": {
+      "bytes": 9032,
+      "lines": 38,
+      "sha256": "e354b81858873e50fb0711838c58d39d0ebacc63261b11542602cdd88c843ad3"
+    },
+    "Benchmark_V2/spec/EXPERIMENTAL_PROTOCOL.md": {
+      "bytes": 7031,
+      "lines": 37,
+      "sha256": "40659a6bb8dbb10da65d361e0d4312146cb69aae371628772b4fd9fcc57515ef"
+    },
+    "Benchmark_V2/spec/IMPLEMENTATION_ROADMAP.md": {
+      "bytes": 5970,
+      "lines": 33,
+      "sha256": "010195596c5a0ae7dc74ae4b8134f5089d78b7b63b5e58f8f5d0f26ad03017a8"
+    },
+    "Benchmark_V2/spec/REPORTING_DASHBOARD_REPLAY.md": {
+      "bytes": 5477,
+      "lines": 34,
+      "sha256": "c2dae1c75cd8a8ece27e674cfdf937e5e0ea1aa3fef9a3f63d6d16eb47fcb84e"
+    },
+    "Benchmark_V2/spec/SCORING_SPECIFICATION.md": {
+      "bytes": 6319,
+      "lines": 43,
+      "sha256": "497b2ef6d0c5c87705fb4963898665388ad51758c282089ef600558904e03d77"
+    },
+    "Benchmark_V2/spec/TASK_CATALOG.md": {
+      "bytes": 22029,
+      "lines": 327,
+      "sha256": "17619346b3f950a9b142ea4c4f11b35263f72d9faee520e41248b2a970fe87d5"
+    },
+    "Benchmark_V2/spec/V2_BENCHMARK_SPEC.md": {
+      "bytes": 7555,
+      "lines": 47,
+      "sha256": "b5c1ccd57343f613cbb7925279e0850178cf78e61a789ec0d450eb8abf473049"
+    },
+    "Benchmark_V2/qa5b/resolution/confirmation-matrix.csv": {
+      "bytes": 14921,
+      "lines": 73,
+      "sha256": "c5e841e1378af8d564aea271066306393d336dd3bb356a373fdbb1e691fa478f"
+    },
+    "Benchmark_V2/qa5b/resolution/confirmation-reach.csv": {
+      "bytes": 28395,
+      "lines": 721,
+      "sha256": "c4e3125b8503bfc4ad10d59b28056fad45f276c989fac74c2cde2834d9459c98"
+    },
+    "Benchmark_V2/qa5b/resolution/confirmation-signal.csv": {
+      "bytes": 1200,
+      "lines": 37,
+      "sha256": "551bfd598eff1cf7ff1c44a162108b154d7846c7b262841b32e5827e25cc9a78"
+    },
+    "Benchmark_V2/qa5b/resolution/SCIENTIFIC_ACCEPTANCE_MATRIX.csv": {
+      "bytes": 58186,
+      "lines": 73,
+      "sha256": "4788c99837bcd79021be356593f4de1af58f676ef34105af9531c354317f844f"
+    },
+    "Stage6A/CREDENTIAL_SETUP.md": {
+      "bytes": 1381,
+      "lines": 20,
+      "sha256": "de780a503c2b975442bee96ead5b832f3c9b2fb5a02088789b8fb4abc5a5fca7"
+    },
+    "Stage6A/LIVE_FINANCIAL_ENFORCEMENT.md": {
+      "bytes": 2300,
+      "lines": 15,
+      "sha256": "0ed681d701384362755c5553908c07b36d04ead079d3af1e52249d5b6a98bb87"
+    },
+    "Stage6A/OPENROUTER_INTEGRATION_SPEC.md": {
+      "bytes": 3022,
+      "lines": 17,
+      "sha256": "46e69e90cd7e30f95a3c50c5d7845b77877c15b232d8637d59334de793ed8970"
+    },
+    "Stage6A/PROJECT_STATUS.md": {
+      "bytes": 1249,
+      "lines": 11,
+      "sha256": "229d1af0aa1f2fb523b0f012bc6ca10faf677ac880a39fadac89fb696c803c80"
+    },
+    "Stage6A/REMEDIATION.md": {
+      "bytes": 972,
+      "lines": 5,
+      "sha256": "63680df9237685027f567db89c4ee61bfe0959d9ec5c38e91a4f120dfb45f9d4"
+    },
+    "Stage6A/STAGE_6B_LIVE_VERIFICATION_PLAN.md": {
+      "bytes": 3138,
+      "lines": 13,
+      "sha256": "da4c1e398249ae22bac020e0fe3342fae9e91f03d8da1d8f0c02187883858c96"
+    },
+    "Stage6A/TRANSPORT_VALIDATION_REPORT.md": {
+      "bytes": 2359,
+      "lines": 24,
+      "sha256": "1859ca3c17a1260e83b472efe54276d51bb6fcc5289e3f0dd093bc4b3a8c1b72"
+    },
+    "Stage6B1/LIVE_FINANCIAL_ACCEPTANCE.md": {
+      "bytes": 2452,
+      "lines": 16,
+      "sha256": "5c6867bae13c994a69a8ca608d16c5130ac2cce8b90a4df3cb96740a0ad8d93c"
+    },
+    "Stage6B1/PROJECT_STATUS.md": {
+      "bytes": 864,
+      "lines": 7,
+      "sha256": "f580c0c7a740a90f55b1b0c45c0d42822a64a04feee30aa086b15e00a557f1c7"
+    },
+    "Stage6B1/PROVIDER_DISCOVERY_REPORT.md": {
+      "bytes": 2225,
+      "lines": 11,
+      "sha256": "e5e705b46da93369153832da5cd31128110bcf33531cee9fd85ac15c74477960"
+    },
+    "Stage6B1/STAGE_6B2_COST_ESTIMATE.md": {
+      "bytes": 1021,
+      "lines": 7,
+      "sha256": "4f88acb06fa9a0f08104484f5a6f200956470d49f279361aab77ab4bf70fc5f5"
+    },
+    "Stage6B2/DASHBOARD_VALIDATION_REPORT.md": {
+      "bytes": 154,
+      "lines": 1,
+      "sha256": "2abb7427358859563e589e6f58093d36acd3deed7100c402808d9bfcf4ded73e"
+    },
+    "Stage6B2/LIVE_BROWSER_DIAGNOSTIC.md": {
+      "bytes": 90,
+      "lines": 1,
+      "sha256": "5cd4fe9ac926e7d1d18a33fc22799c331d96a5e1ae274c97148789393fb17f07"
+    },
+    "Stage6B2/LIVE_VERIFICATION_REPORT.md": {
+      "bytes": 1674,
+      "lines": 16,
+      "sha256": "922eb1f4587b03d3432c55f479e9db956e4f38f5ef9f9cf5472500b8d9dd39aa"
+    },
+    "Stage6B2/PROJECT_STATUS.md": {
+      "bytes": 266,
+      "lines": 1,
+      "sha256": "052eeca8469a8a7bc5bf89c5a076d479e7c0d8c3337191395caf5ed25ef72d88"
+    },
+    "Stage6B2/REASONING_CAPABILITY_REPORT.md": {
+      "bytes": 276,
+      "lines": 1,
+      "sha256": "4a665a6ee4c47e8c5d7a3ed06809fcc805f3b1ae1ecf204892d4b8135c52daf4"
+    },
+    "Stage6B22/EXPERIMENTAL_AFFORDABILITY_REPORT.md": {
+      "bytes": 9498,
+      "lines": 84,
+      "sha256": "c4eec5768608ba3e88ef62803ad30c69f036237026fa9260895049773c5080b3"
+    },
+    "Stage6B22/FINANCIAL_ADMISSION_POLICY_V3.md": {
+      "bytes": 4327,
+      "lines": 19,
+      "sha256": "08963be9a7ea2d2f66d0c970fee7e4d601f8504319b9ffbb3c2fd2bd9048f43a"
+    },
+    "Stage6B22/MODEL_AGNOSTIC_ARCHITECTURE.md": {
+      "bytes": 2951,
+      "lines": 12,
+      "sha256": "e1a9b091a48e9d99e5d57b1424fbfa271ebf5985340b8add3f7ca23049f1ef1d"
+    },
+    "Stage6B22/MODEL_CAPABILITY_MATRIX.md": {
+      "bytes": 6778,
+      "lines": 69,
+      "sha256": "44b6d4c00d289e9de3291f9ae3ccc8ce7cff23b108a99176b399d2c6534777fc"
+    },
+    "Stage6B22/MODEL_ELIGIBILITY_REPORT.md": {
+      "bytes": 2906,
+      "lines": 19,
+      "sha256": "4ee0a64142aa6e0fd8cbc418559a3a95585b096a5cf427973421c11982ae5075"
+    },
+    "Stage6B22/MULTI_MODEL_DASHBOARD_SPEC.md": {
+      "bytes": 1481,
+      "lines": 7,
+      "sha256": "cf56fa4d8fe07838925927af5a7e66052eb1f6c6ed976ea3a45ea8f4922edd29"
+    },
+    "Stage6B22/PROJECT_STATUS.md": {
+      "bytes": 2124,
+      "lines": 23,
+      "sha256": "d98bf39f01db881913df0bc3683fd0f679e7aa5a11a6d2a0231b6c986e307a96"
+    },
+    "Stage6B22/REASONING_CONTROL_SPEC.md": {
+      "bytes": 1851,
+      "lines": 10,
+      "sha256": "59ed5b246c871ece4b393b5872888c1137eda18f3070b5cf3f9c255620f9e758"
+    },
+    "Stage6B22/TOKEN_ESTIMATION_POLICY.md": {
+      "bytes": 2158,
+      "lines": 10,
+      "sha256": "63b2c278bebe1f51ff01eca21f744fd3d98f66b8a1c0687d6ecdc0850d36500b"
+    },
+    "Stage6B2R/FINANCIAL_ADMISSION_POLICY_V2.md": {
+      "bytes": 2549,
+      "lines": 11,
+      "sha256": "bdab20fc9a6c62cf67fd50e8a2a5f241a313528739a94cc9969d9aa100396256"
+    },
+    "Stage6B2R/PROJECT_STATUS.md": {
+      "bytes": 1197,
+      "lines": 14,
+      "sha256": "a35155c6fa51eb5c6a4fee0d93cf608664c39f472569be96047646ce2f7dce8b"
+    },
+    "Stage6B2R/PROVIDER_SPENDING_CONTROLS.md": {
+      "bytes": 1576,
+      "lines": 11,
+      "sha256": "1e8a3c6bd7b0c4bc4b5760fa2bd014e6a52caed3817a71aafb93164a43c7beae"
+    },
+    "Stage6B2R/TOKEN_ESTIMATION_REPORT.md": {
+      "bytes": 1548,
+      "lines": 7,
+      "sha256": "46ffc62df6ac5943c75c88de7206eaa94d9d923e185d814844f67e9720fccba1"
+    },
+    "Stage6B3/BROWSER_DIAGNOSTIC.md": {
+      "bytes": 981,
+      "lines": 5,
+      "sha256": "f7a358f4b7b75428a1ce18bbad7c45bc7c8e261a0053d8bde16cf78d780ac87e"
+    },
+    "Stage6B3/FINANCIAL_PREFLIGHT.md": {
+      "bytes": 2762,
+      "lines": 9,
+      "sha256": "986f3320fcf817eb20867d44ba60bffdaedba0d7bd2247bcd115f99d449192e7"
+    },
+    "Stage6B3/PROJECT_STATUS.md": {
+      "bytes": 2067,
+      "lines": 20,
+      "sha256": "712b8f7c5c918e6de6cd10e37a946d249b79663909e2cdb51a9ef38a4dc58fc8"
+    },
+    "Stage6B3/REASONING_FINDINGS.md": {
+      "bytes": 337,
+      "lines": 3,
+      "sha256": "caa623e6b9ff0dedb8a84f6813453a3d04d3972fb6273e9ae6ac23d01db7dbdc"
+    },
+    "Stage6B31/CANONICAL_IDENTITY_SPEC.md": {
+      "bytes": 1634,
+      "lines": 7,
+      "sha256": "412f20e23d14c93a502fca6ac840d8562385c8a63d749c10ae7f871a42afb92c"
+    },
+    "Stage6B31/IDENTITY_RESOLUTION_REPORT.md": {
+      "bytes": 927,
+      "lines": 5,
+      "sha256": "9d6ded75548ba7a8c2d51daa907719f66f673ff7262947af8ae631c270d3926b"
+    },
+    "Stage6B31/LIVE_BROWSER_DIAGNOSTIC.md": {
+      "bytes": 898,
+      "lines": 5,
+      "sha256": "8f590953fc84b022411aa4b958b3b25bde8a44b1b59aa6b3f5657e3990fa74aa"
+    },
+    "Stage6B31/LIVE_DASHBOARD_VALIDATION.md": {
+      "bytes": 1069,
+      "lines": 9,
+      "sha256": "00c5bbbd5e1fec74642bec2dd6835cfa80a536bb8b6aa486241facc57f93234d"
+    },
+    "Stage6B31/LIVE_VERIFICATION_REPORT.md": {
+      "bytes": 1725,
+      "lines": 14,
+      "sha256": "43237038a4a02a12f691be3ba26d30a07f65eab66f07c923a5e3398ac06d4d3f"
+    },
+    "Stage6B31/PROJECT_STATUS.md": {
+      "bytes": 1094,
+      "lines": 17,
+      "sha256": "a20e66a02bd961cbe3e9f63a74b1273bf4ad047909536cad9d3c31f706e9a877"
+    },
+    "Stage6B31/THINKING_MODE_COMPARISON.md": {
+      "bytes": 855,
+      "lines": 5,
+      "sha256": "1220a6dfb3e7be242cb8be8d8f7cd19918d4952ee9a2b3ff02220896b66877af"
+    },
+    "Stage6B31/UPDATED_AFFORDABILITY_REPORT.md": {
+      "bytes": 2082,
+      "lines": 17,
+      "sha256": "907fba281237ae0396798d76bf1735615a322b46e95fdc7dd3525cbf2b211b5f"
+    },
+    "Stage6B22/MOE_MODEL_REGISTRY.json": {
+      "bytes": 74334,
+      "lines": 2392,
+      "sha256": "6557d199a6b341a3c7f5de75527ff2cf37637eb7da71b633c10d1bccb7b7f8e8"
+    }
+  },
+  "checks": {
+    "python -B -O Benchmark_V2/qa5b/resolution/freeze.py": "Verified offline freeze 18af777301ba4c9b9075a60c20054de3ce6cb0483af8cb4e6c8bbb80e3f8216b 25 direct artifacts",
+    "python -B Stage6B2/verify.py": "Blocked preflight verified 938bd9db1f012fad2801a74d5453e855a51bfede50ee3781cded49050ebe92c2",
+    "python -B Stage6B22/verify.py --hashes": "Verified 9c749441156a527cbc6322c3f5404018104e5e1bdf4a424c345df3fe4c69d92e",
+    "python -B Stage6B31/check.py": "186887c0708b5875bbde2a065c245bc25e3d635241ffaac00bdf5a01435eb714\r\nVerified 9c749441156a527cbc6322c3f5404018104e5e1bdf4a424c345df3fe4c69d92e\r\na4b05335279c8f440389c489eceb5afe5587b1582dc400d3cfd131c0912d6ea4"
+  },
+  "closed_ledger": {
+    "requests": 4,
+    "actual_usd": "0.000166980",
+    "additional_usd": "0.000141840",
+    "episode_usd": "0.000059980",
+    "mean_usd": "0.000041745",
+    "median_usd": "0.000029990",
+    "estimated_usd": "0.000701580",
+    "exposure_usd": "0.001802430",
+    "admitted_usd": "0.040000000",
+    "retired_capacity_usd": "0.06",
+    "tranche_unspent_usd": "0.099833020",
+    "project_remaining_usd": "9.410770188",
+    "integration_remaining_usd": "0.499833020",
+    "protected_usd": "1.41",
+    "unallocated_usd": "0.000937168",
+    "pilot_usd": "1",
+    "principal_usd": "5",
+    "repeat_usd": "1.50",
+    "pending_usd": "0",
+    "uncertain_usd": "0",
+    "ledger_closed": true,
+    "resolution_adjustment_usd": "0"
+  },
+  "external_balance": null,
+  "live_enabled": false
+}

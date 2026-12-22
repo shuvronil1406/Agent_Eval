@@ -1,0 +1,18 @@
+{
+  "simulated": true,
+  "independent_process": true,
+  "integrated_handoffs": 100,
+  "earlier_files_open": true,
+  "duplicate_rejected": true,
+  "one_use": true,
+  "restart_rejected": true,
+  "zero_grants": [
+    "lost",
+    "stale",
+    "malformed",
+    "mismatch",
+    "cancel_wait",
+    "publication",
+    "expired"
+  ]
+}

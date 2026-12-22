@@ -1,0 +1,135 @@
+[
+  {
+    "contrast": "M5 L4 minus M5 L0",
+    "paired": true,
+    "transition": "preserved success",
+    "delta": {
+      "steps": 0,
+      "interventions": 0,
+      "productive": 0,
+      "redundant": 0,
+      "attempts": 0,
+      "recoveries": 0,
+      "unique": 0,
+      "input_tokens": 0,
+      "output_tokens": 2,
+      "reasoning_tokens": 2,
+      "posted_nano": 2000,
+      "inference_ms": 1844.0
+    }
+  },
+  {
+    "contrast": "M4 L4 minus M4 L0",
+    "paired": true,
+    "transition": "preserved success",
+    "delta": {
+      "steps": 0,
+      "interventions": 0,
+      "productive": 0,
+      "redundant": 0,
+      "attempts": 0,
+      "recoveries": 0,
+      "unique": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "posted_nano": 0,
+      "inference_ms": 1891.0
+    }
+  },
+  {
+    "contrast": "M5 L0 minus M4 L0",
+    "paired": true,
+    "transition": "preserved success",
+    "delta": {
+      "steps": 0,
+      "interventions": 0,
+      "productive": 0,
+      "redundant": 0,
+      "attempts": 0,
+      "recoveries": 0,
+      "unique": 0,
+      "input_tokens": -8,
+      "output_tokens": 581,
+      "reasoning_tokens": 573,
+      "posted_nano": 579880,
+      "inference_ms": 2938.0
+    }
+  },
+  {
+    "contrast": "M5 L1 minus M4 L1",
+    "paired": true,
+    "transition": "preserved success",
+    "delta": {
+      "steps": 0,
+      "interventions": 0,
+      "productive": 0,
+      "redundant": 0,
+      "attempts": 0,
+      "recoveries": 0,
+      "unique": 0,
+      "input_tokens": -8,
+      "output_tokens": 568,
+      "reasoning_tokens": 560,
+      "posted_nano": 566880,
+      "inference_ms": 7624.0
+    }
+  },
+  {
+    "contrast": "M5 L2 minus M4 L2",
+    "paired": true,
+    "transition": "preserved success",
+    "delta": {
+      "steps": 0,
+      "interventions": 0,
+      "productive": 0,
+      "redundant": 0,
+      "attempts": 0,
+      "recoveries": 0,
+      "unique": 0,
+      "input_tokens": -8,
+      "output_tokens": 683,
+      "reasoning_tokens": 675,
+      "posted_nano": 681880,
+      "inference_ms": 4095.0
+    }
+  },
+  {
+    "contrast": "M5 L3 minus M4 L3",
+    "paired": true,
+    "transition": "preserved success",
+    "delta": {
+      "steps": 0,
+      "interventions": 0,
+      "productive": 0,
+      "redundant": 0,
+      "attempts": 0,
+      "recoveries": 0,
+      "unique": 0,
+      "input_tokens": -8,
+      "output_tokens": 550,
+      "reasoning_tokens": 542,
+      "posted_nano": 548880,
+      "inference_ms": 2922.0
+    }
+  },
+  {
+    "contrast": "M5 L4 minus M4 L4",
+    "paired": true,
+    "transition": "preserved success",
+    "delta": {
+      "steps": 0,
+      "interventions": 0,
+      "productive": 0,
+      "redundant": 0,
+      "attempts": 0,
+      "recoveries": 0,
+      "unique": 0,
+      "input_tokens": -8,
+      "output_tokens": 583,
+      "reasoning_tokens": 575,
+      "posted_nano": 581880,
+      "inference_ms": 2891.0
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "stage": "supervision",
+  "field": "supervision",
+  "category": "blocked",
+  "position": 163,
+  "decision": 7,
+  "digest": "ce8283711f83367f891b1894b21790c6520aa3301ae53f89fc88a5f1f313160a",
+  "grant": false,
+  "inference_sent": false,
+  "metadata_read_attempted": true,
+  "browser_dispatch": false,
+  "objective": null,
+  "sealed": true
+}

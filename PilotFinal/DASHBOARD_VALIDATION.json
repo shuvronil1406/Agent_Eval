@@ -1,0 +1,38 @@
+[
+  {
+    "position": 145,
+    "objective": true,
+    "events": 75,
+    "seconds": 220.25,
+    "attempts": 7,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 146,
+    "objective": false,
+    "events": 74,
+    "seconds": 173.15599999998813,
+    "attempts": 6,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 147,
+    "objective": false,
+    "events": 50,
+    "seconds": 126.09399999999732,
+    "attempts": 4,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 148,
+    "objective": null,
+    "events": 87,
+    "seconds": 239.84399999999732,
+    "attempts": 7,
+    "dashboard": true,
+    "replay": true
+  }
+]

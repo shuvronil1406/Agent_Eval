@@ -1,0 +1,76 @@
+{
+  "last": 30,
+  "cursor": 31,
+  "closed": false,
+  "cells": [
+    {
+      "position": 21,
+      "origin": "Stage7B22",
+      "seal": "eff38c0eaeab9db1d831157bd3d63d5587e211bda16eacf23068fe03df41ceee"
+    },
+    {
+      "position": 22,
+      "origin": "Stage7B22",
+      "seal": "4e4906ae9fdb2604d92025543165511b9dc249ce47762ecb819dfd5868869a09"
+    },
+    {
+      "position": 23,
+      "origin": "Stage7B22",
+      "seal": "b8de0a74447a37b893396f68831cfb40d437cc57757c724a68d79fcfbd79314f"
+    },
+    {
+      "position": 24,
+      "origin": "Stage7B22",
+      "seal": "cee6d01f09c5ec0162df4f9918c8cfbb6534492902465d10d8da3de0a4ae59e2"
+    },
+    {
+      "position": 25,
+      "cursor": 25,
+      "closed": true,
+      "objective": null,
+      "sealed": false,
+      "events": 43,
+      "dispatched": 4,
+      "next_unlaunched": 26,
+      "source": "c10a034ad3a77e03a16e3a0cb5c14348154a8985d7f0af73d45de4f2e69b7352",
+      "public": "49f514796839ee98e6033cf131a3e5424a2b69020feaea166fa9217b15562768",
+      "previous": "c6ddf618dd8aeb91341051cde238df67e8eafc7729b84481fda1efe2e34826fb",
+      "classification": "operational interruption before fifth grant"
+    },
+    {
+      "position": 26,
+      "seal": "05b2d15718aa629df60941c7281fb8a611fcf1165c60acc54f28d0ce82326caf",
+      "attempts": 12,
+      "truncated": 0,
+      "parse_errors": 0
+    },
+    {
+      "position": 27,
+      "seal": "f8cc121e74013192a2eb6feb1dc18a971a4eeb617ea7d039df9e0c373cecaa12",
+      "attempts": 12,
+      "truncated": 0,
+      "parse_errors": 0
+    },
+    {
+      "position": 28,
+      "seal": "49cf68431daf0f255fc905b3f0c6502b805ab2f54b3bfaccec1700a39be5283f",
+      "attempts": 6,
+      "truncated": 0,
+      "parse_errors": 0
+    },
+    {
+      "position": 29,
+      "seal": "7546d64e439d2107f80d28c90cb5541b1c9f91cedc3150e17536ffa6ca46f6d2",
+      "attempts": 6,
+      "truncated": 0,
+      "parse_errors": 0
+    },
+    {
+      "position": 30,
+      "seal": "c8d20f823ed62f72509419fe2cb4e34d0fd074f001599ad75f6516518ebe5805",
+      "attempts": 12,
+      "truncated": 0,
+      "parse_errors": 0
+    }
+  ]
+}

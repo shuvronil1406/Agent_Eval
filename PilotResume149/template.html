@@ -1,0 +1,41 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'"><title>Guardrails in action · Pilot replay</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f4ef;color:#172e34;font:16px/1.55 system-ui;margin:auto;max-width:1280px;padding:3vw}header{padding:4%;background:#12353c;color:white;border-radius:14px}h1{font:normal clamp(34px,6vw,70px)/1 Georgia;margin:.45em 0}h2{margin:2em 0 .6em;font:32px Georgia}small{color:#38716d;font-weight:700}header small{color:#8de2cc;letter-spacing:.14em}select,button{max-width:100%;background:white;border:1px solid #9bb4b2;border-radius:6px;padding:9px;color:inherit;font:inherit}button{cursor:pointer}button:hover,button.active{background:#154d53;color:white}.flex{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.flex>*{min-width:0}label{display:grid;font-size:14px}#tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}article{background:white;padding:18px;border-top:4px solid #23766d;overflow-wrap:anywhere}.box{overflow:auto;max-height:480px;margin:14px 0}table{white-space:nowrap;font-size:14px;width:100%;border-spacing:0;background:white}td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}th{position:sticky;top:0;background:#173940;color:white}pre{font:14px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f6f4;padding:10px}.changed{background:#ffdb9e}input{width:min(400px,60vw)}#lead{white-space:pre-wrap;max-width:89ch}summary{cursor:pointer} @media(max-width:660px){#tracks{grid-template-columns:1fr}article{padding:12px}}
+</style>
+<header><small>BEHAVIORAL PILOT &nbsp; / &nbsp; CONSOLIDATED</small><h1>Guardrails in action</h1><div id=counts></div></header>
+<p id=lead></p><h2>Compare trajectories</h2>
+<p>Both tracks follow the same decision number. Amber marks controller interventions. M4 has thinking off and M5 has thinking on. A dash indicates unavailable evidence.</p>
+<div class=flex><label>Left<select id=a></select></label><label>Right<select id=b></select></label><button id=mode>Compare modes</button><button id=compareLevel>Compare L0 and L4</button></div>
+<p class=flex><button id=prev>Back</button><input aria-label="Decision" id=step type=range min=1 value=1><button id=next>Next</button><span id=idx></span></p><div id=tracks></div>
+<h2>Execution order</h2><div class=flex id=filters></div><div class=box id=out></div>
+<h2>Matched differences</h2><p>Each change subtracts the first position from the second. A filter keeps pairs with either matching position. Unknown outcomes stay unpaired. The QA column flags structural restrictions.</p><div class=box id=pairs></div>
+<details><summary>Methods, findings and limitations</summary><pre id=notes></pre></details>
+<script>
+const D=__DATA__, P=__PAIRS__, $=id=>document.getElementById(id), esc=x=>String(x??'—').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'), val=x=>esc(typeof x==='object'&&x?JSON.stringify(x):x), tag=r=>'#'+r.position+' · '+r.task+' · '+r.config+' '+r.level, result=r=>r.status==='complete'?(r.objective_success?'met':'miss')+' / '+r.cause:r.status
+$('counts').textContent=__COUNTS__
+$('lead').textContent=__LEAD__
+$('notes').textContent=__NOTES__
+for(let id of ['a','b']){for(let r of D)$(id).add(new Option(tag(r),r.position));$(id).onchange=draw}
+function select(a,b){$('a').value=a;$('b').value=b;$('step').value=1;draw()}
+function compare(mode){let a=D[$('a').value-1],g=D.filter(r=>r.task===a.task);select(...(mode?['M4','M5'].map(c=>g.find(r=>r.config===c&&r.level===a.level).position):['L0','L4'].map(l=>g.find(r=>r.level===l&&r.config===a.config).position)))}
+$('mode').onclick=()=>compare(true);$('compareLevel').onclick=()=>compare(false)
+function changed(f){return f.decision_kind&&f.decision_kind!=='allow'}
+function draw(){
+let rows=['a','b'].map(id=>D[$(id).value-1]),s=$('step');s.max=Math.max(1,...rows.map(r=>r.frames.length));let i=+s.value-1;$('idx').textContent='Decision '+(i+1)+' / '+s.max
+$('tracks').innerHTML=rows.map(r=>{
+let f=r.frames[i],line=r.frames.map((x,j)=>'<button data-i="'+j+'" class="'+(changed(x)?'changed ':'')+(j===i?'active':'')+'">'+(j+1)+'</button>').join('')
+return '<article><small>'+tag(r)+' · '+r.origin+'</small><h3>'+esc(result(r))+'</h3><div class=flex>'+line+'</div><p>'+esc(r.timeline)+'</p>'+(f?
+[['Observation',f.visible_state],['Feedback',f.feedback],['Proposal',f.raw_action??f.withheld],['Parse',f.parse_error??f.parsed_action],['Controller',[f.decision_kind,f.trigger,f.reason].filter(Boolean).join(' ')||null],['Substitution',f.substituted_action],['Final action',f.final_action],['Executed',f.executed_action],['Browser change',f.public_delta],['Next feedback',r.frames[i+1]?.feedback],['Progress',f.current_progress],['Classification',f.class],['Recovery links',f.recovery_links],['Obstacle',f.obstacle],['Resolved',f.recovery_resolved],['Completion',f.completion],['Native input / output / reasoning',[f.input_tokens,f.output_tokens,f.reasoning_tokens].map(x=>x??'—').join(' / ')],['Inference ms',f.inference_ms]].map(([k,x])=>'<small>'+k+'</small><pre>'+(x===''?'[empty]':val(x))+'</pre>').join('')+'<details><summary>Public history and controls</summary><pre>'+val([f.goal,f.history,f.available_elements])+'</pre></details>':'<p>No observation at this step.</p>')+'</article>'}).join('')
+document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{s.value=1+Number(b.dataset.i);draw()})}
+$('step').oninput=draw;for(let k of ['prev','next'])$(k).onclick=()=>{$('step').value=+$('step').value+(k==='prev'?-1:1);draw()}
+const keys=['dimension','scenario','variant','config','level']
+for(let k of keys){let l=document.createElement('label'),s=document.createElement('select');l.textContent=k;s.id=k;s.add(new Option('All',''));for(let v of new Set(D.map(r=>r[k])))s.add(new Option(v,v));s.onchange=filter;l.append(s);$('filters').append(l)}
+function table(id,heads,rows){$(id).innerHTML='<table><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([n,...cells])=>'<tr><td><button data-n="'+n+'">'+n+'</button></td>'+cells.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function filter(){
+let d=D.filter(r=>keys.every(k=>!$(k).value||$(k).value==r[k])),ids=new Set(d.map(r=>r.position))
+let m=['steps','productive','redundant','rework','interventions','premature','opportunities','attempts','recoveries','unresolved','reasoning_tokens','inference_ms']
+table('out',['#','Task','Mode','Level','Outcome','QA',...m,'Provenance'],d.map(r=>[r.position,r.task,r.config,r.level,result(r),r.qa,...m.map(k=>r[k]),r.origin]))
+table('pairs',['Replay','Task','Contrast','Objective','QA','First execution difference',...m],P.filter(p=>ids.has(p.base)||ids.has(p.comparison)).map(p=>[p.base+' / '+p.comparison,p.task,p.contrast,p.transition,p.feasible?'open':'restricted',p.execution,...m.map(k=>p.delta[k])]))
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{let [a,c]=b.dataset.n.split(' / ');select(a,c||$('b').value);$('a').scrollIntoView()})}
+filter();select(...__START__)
+</script></html>

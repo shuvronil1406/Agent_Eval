@@ -1,0 +1,137 @@
+[
+  {
+    "position": 26,
+    "objective": false,
+    "events": 125,
+    "seconds": 133.625,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 27,
+    "objective": false,
+    "events": 125,
+    "seconds": 136.1090000000113,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 28,
+    "objective": false,
+    "events": 65,
+    "seconds": 71.81299999999464,
+    "attempts": 6,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 29,
+    "objective": false,
+    "events": 65,
+    "seconds": 61.32799999999406,
+    "attempts": 6,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 30,
+    "objective": false,
+    "events": 125,
+    "seconds": 139.29700000000594,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 31,
+    "objective": false,
+    "events": 125,
+    "seconds": 140.0,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 32,
+    "objective": false,
+    "events": 67,
+    "seconds": 79.5,
+    "attempts": 6,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 33,
+    "objective": false,
+    "events": 35,
+    "seconds": 48.73399999999674,
+    "attempts": 3,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 34,
+    "objective": false,
+    "events": 125,
+    "seconds": 168.67199999999139,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 35,
+    "objective": false,
+    "events": 125,
+    "seconds": 133.57799999999406,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 36,
+    "objective": false,
+    "events": 127,
+    "seconds": 151.64100000000326,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 37,
+    "objective": false,
+    "events": 65,
+    "seconds": 84.14100000000326,
+    "attempts": 6,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 38,
+    "objective": false,
+    "events": 58,
+    "seconds": 56.125,
+    "attempts": 5,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 39,
+    "objective": false,
+    "events": 133,
+    "seconds": 155.75,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  },
+  {
+    "position": 40,
+    "objective": false,
+    "events": 127,
+    "seconds": 148.2960000000021,
+    "attempts": 12,
+    "dashboard": true,
+    "replay": true
+  }
+]

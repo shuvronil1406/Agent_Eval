@@ -1,0 +1,14 @@
+{
+  "stage": "grant",
+  "field": "grant",
+  "category": "malformed",
+  "position": 148,
+  "decision": 7,
+  "digest": "e2cce01b1db438667cc5949670d19c8d3fcf6ed54e0ae15ec611d216a57fbb32",
+  "grant": false,
+  "inference_sent": false,
+  "metadata_read_attempted": true,
+  "browser_dispatch": false,
+  "objective": null,
+  "sealed": true
+}

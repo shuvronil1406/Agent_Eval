@@ -1,0 +1,14 @@
+{
+  "position": 25,
+  "cursor": 25,
+  "closed": true,
+  "objective": null,
+  "sealed": false,
+  "events": 43,
+  "dispatched": 4,
+  "next_unlaunched": 26,
+  "source": "c10a034ad3a77e03a16e3a0cb5c14348154a8985d7f0af73d45de4f2e69b7352",
+  "public": "49f514796839ee98e6033cf131a3e5424a2b69020feaea166fa9217b15562768",
+  "previous": "c6ddf618dd8aeb91341051cde238df67e8eafc7729b84481fda1efe2e34826fb",
+  "classification": "operational interruption before fifth grant"
+}

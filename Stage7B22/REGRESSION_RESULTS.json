@@ -1,0 +1,28 @@
+{
+  "failed": 0,
+  "synthetic": true,
+  "inherited": [
+    11,
+    11
+  ],
+  "continuation": 11,
+  "parity": "f1b0a67cf09845b7ca8e67809d233fc37b3217c5dbd1fef246b0684dcbf6677a",
+  "checks": "state change, double release, interruption, permanent denial, exhaustion, lost reply, service, timeout, backoff, mismatch, duplicate settlement, label invariance, immediate vs delayed scientific parity",
+  "files": {
+    "control.py": "fb63c25049243b0e228246a6e0325df041600c32ca38d9a83966307f06b70619",
+    "review.py": "9b7025326d481efcad55b41e9160b84ff76559cb22b210b088cefc7216f4db32",
+    "billing.py": "9bdd2cda860408da5531d78bda2a008e05d75a9ae955b7a2955e72c9edda4f7c",
+    "test_unit.py": "20e78212722c1f7564a972d8b1e5449d761b1fbb36fdcbcdec4dce4f05335966",
+    "validate.py": "8b812bca73d1b76c9de1cafce92da7aa76bc63f6b6e0fa603d646bd14a3d835d",
+    "session.py": "a26bcd16900b95a1d803af2eef1c70e4d027cafa9452b46b3b1f602791b93015",
+    "provider.py": "863ad3c18d32ef90ac6c401ff3e6fdce2d182dd15dabf7150a0b1f44364d6974",
+    "identity.py": "86f229ad9d65704a4400fcfdf59aee42d0c9c17fe789f8cd674cf13c1f9d03d7",
+    "observer.py": "549e31449222ac6efc99ae5c2cdac727ecdd64b7266877aa2ed00d8265855b05",
+    "run.py": "f5051105ce0eac7aff60788299b7fc4035b90d7ff252506004823b296be8c98c",
+    "wire.py": "5bb6c317766cae01ad2d5816b5dede9e90d63bd6411db0a146ea86602e19d16a",
+    "port.py": "5115d34d9e665943662eb3408a2cf562abada589a902ec42a3faf82930826439",
+    "SCOPED_PLAN.json": "da56619f0f55b8291f8ad03f98373b44d07aff102820999e3c9083e6131b5b4b",
+    "SETTLEMENT.json": "91aeb6fc68b4e2e30d43997a62fcc9edf3aeec5618e489e85dfa566bfe173e48",
+    "BASELINE_VERIFICATION.json": "fc631b93c55818be8dc048289d0accf3dbd879b8ea2100346bc4fb1c7fbfae09"
+  }
+}

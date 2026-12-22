@@ -1,0 +1,12 @@
+{
+  "position": 128,
+  "decision_index": 1,
+  "slot": 59,
+  "http": 429,
+  "independent_charge": null,
+  "maximum_nano": 660130,
+  "generation_available": false,
+  "dispatched": false,
+  "seal": "933aefd6175d1e00ae20e705f766f5d0ef2e475a7c0919353c3e019760845d65",
+  "live_enabled": false
+}

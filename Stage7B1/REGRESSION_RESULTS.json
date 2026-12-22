@@ -1,0 +1,35 @@
+{
+  "fresh": 35,
+  "accepted_rerun": {
+    "Stage7A/verify.py": 13,
+    "Stage6B31/test631.py": 12
+  },
+  "inherited": "Other Stage 6 tests and HTTP fixture, no diagnostic inference repeated",
+  "failed": 0,
+  "tests": [
+    "test_expiry",
+    "test_faults",
+    "test_isolation",
+    "test_key_not_authority",
+    "test_limits",
+    "test_process",
+    "test_scope",
+    "test_stale",
+    "test_tamper_restart",
+    "test_ten"
+  ],
+  "expected_holds": "negative assertions passed",
+  "fixture": "ten synthetic finish-policy cells, no network except loopback",
+  "files": {
+    "run.py": "29736af96183ad1f8b93f4555632addfed408f998802182bd6ff3672464ab919",
+    "control.py": "a9f27df946c4c4eb57b88e71e4c817ae92b1407e7dea7d326a7bb3b048d5bd0e",
+    "provider.py": "3c01699a7441df80a98837a93493d0354cebe3ff1ee8601db328821e13a09e9c",
+    "wire.py": "bbcc8e95fe7542d77c76aa4b6ee6e4ad8fcc22322e393a0dfce944722b86049a",
+    "identity.py": "86f229ad9d65704a4400fcfdf59aee42d0c9c17fe789f8cd674cf13c1f9d03d7",
+    "port.py": "15723472ddfe0485f83010012fc38aad16456a84ce861864520ac2417491f5b6",
+    "observer.py": "b39d05ee6a0132b7936ce0d5222afc0e49cdcdf0a1eb9420d4f7030a5541115f",
+    "session.py": "a0617f56d56151ad26d85832f23f4d9ce3a74cab7e72feb38acc6f101f7dc669",
+    "verify.py": "77d2161ce8062271c85652b9ad4363e55d1ff0009c2ecbfbe799147111e23dfb",
+    "test_unit.py": "e731f20ed5a51c00b6b63001ac47798dc1aee1ef31426bbc2fbe1050942d8e32"
+  }
+}

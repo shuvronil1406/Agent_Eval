@@ -1,0 +1,52 @@
+{
+  "utc_epoch": 1797691621.8875268,
+  "catalog": {
+    "requested": "qwen/qwen3.5-35b-a3b",
+    "catalog": "qwen/qwen3.5-35b-a3b",
+    "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+    "revision": null,
+    "snapshot_sha256": "11691808eeaf1fb4c1084d60881c2c455da6dd0ef1377168f7b1ca7c0387cd8c",
+    "catalog_captured": "2026-12-18T05:38:13.805487+00:00",
+    "verified_epoch": 1797691622.97375
+  },
+  "route": {
+    "model_id": "qwen/qwen3.5-35b-a3b",
+    "provider_name": "DeepInfra",
+    "tag": "deepinfra/fp8",
+    "quantization": "fp8",
+    "service_tier": null,
+    "pricing": {
+      "prompt": "0.00000014",
+      "completion": "0.000001",
+      "input_cache_read": "0.00000005",
+      "discount": 0
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "stop",
+      "frequency_penalty",
+      "presence_penalty",
+      "repetition_penalty",
+      "top_k",
+      "seed",
+      "min_p",
+      "structured_outputs",
+      "logit_bias",
+      "response_format"
+    ],
+    "context_length": 262144,
+    "max_completion_tokens": 81920,
+    "max_prompt_tokens": null,
+    "supports_implicit_caching": true
+  },
+  "credit_key_effective_budget_sufficient": true,
+  "required_nano": 30332900,
+  "maximum_attempts": 24,
+  "price_age_seconds": 1.144590139389038
+}

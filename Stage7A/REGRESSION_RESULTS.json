@@ -1,0 +1,24 @@
+{
+  "passed": [
+    "test_balance",
+    "test_cells",
+    "test_cutoff",
+    "test_dashboard",
+    "test_exclusion",
+    "test_exposure",
+    "test_finance",
+    "test_first",
+    "test_isolation",
+    "test_no_dispatch",
+    "test_repeat",
+    "test_restart",
+    "test_stale"
+  ],
+  "failed": 0,
+  "expected_rejections": "passed assertions in synthetic fixtures",
+  "rerun": "13 local tests plus four commands in BASELINE_VERIFICATION.json",
+  "inherited": "109 prior cases and HTTP fixture recorded in Stage6B31, not rerun as part of 7A",
+  "skipped": "writing verifiers, compatibility inference, credentials and balances, pilot, screening, principal, repeats",
+  "live_enabled": false,
+  "stage7a_usd": "0.00"
+}

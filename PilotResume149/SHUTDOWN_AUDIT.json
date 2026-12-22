@@ -1,0 +1,13 @@
+{
+  "position": 163,
+  "prior_ack_delay_seconds": 1.24,
+  "next_temporary_written": true,
+  "publication_failed": true,
+  "acknowledged": false,
+  "grant": false,
+  "sent": false,
+  "process_exit_code": 0,
+  "pid_absent": true,
+  "new_liabilities": 0,
+  "supervision_checks": 112
+}

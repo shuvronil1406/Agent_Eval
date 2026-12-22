@@ -1,0 +1,220 @@
+import sys,os,json,sqlite3,time,hashlib,secrets
+from pathlib import Path
+from decimal import Decimal
+from contextlib import closing
+ROOT=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT.parent/"Stage6B22"))
+from engine import read,prepare,index,resolve,estimate,seal
+from authority import Authority, PROJECT, digest, nano, APPROVED
+import provider
+from transport import Blocked,usage
+from gateway import usd
+import port,identity
+DB=read("MOE_MODEL_REGISTRY.json")
+C=index(DB["configs"])
+def check(ok,code):
+    if not ok: raise Blocked(code)
+def encode(b):
+    return json.dumps(b,sort_keys=True,separators=(",",":"),allow_nan=False).encode()
+def sha(b):return hashlib.sha256(b).hexdigest()
+import csv
+from transport import SYSTEM
+A=ROOT.parent/"Stage7A"
+P=dict(provider="DeepInfra",tag="deepinfra/fp8",standard=[None,"default","standard"],quantization="fp8")
+PLAN="e0f615a2376df3eac31a011e607614b064d9da77ddf107d2503618b7c89f0951"
+PRIVATE=ROOT/".private"
+def save(name,data):
+    (ROOT/name).write_bytes((json.dumps(data,indent=2,ensure_ascii=False)+"\n").encode())
+def scope():
+    check(sha((A/"INTEGRATION_EXTENSION_MANIFEST.json").read_bytes())=="43408c97347197775ff9f50a74d31a03843da66a1463e5b8d6f5e9aad9153c28","stage7a")
+    check(sha((A/"PILOT_MANIFEST.json").read_bytes())==PLAN and sha((A/"FIRST_BLOCK.csv").read_bytes())=="56fbf6cc529dc3d433eb170b3defa05081d25eedcaf9fdf9a841c97d4363507a","plan")
+    plan=json.loads((A/"PILOT_MANIFEST.json").read_bytes())
+    rows=plan["rows"]
+    check(len(rows)==len({(x["task"],x["level"],x["config"]) for x in rows})==240 and all(port.runner.TASKS[x["task"]]["split"]=="pilot" for x in rows),"membership")
+    with (A/"FIRST_BLOCK.csv").open(encoding="utf8") as f:csvrows=list(csv.DictReader(f))
+    check(len(csvrows)==10 and not plan["live_enabled"] and not APPROVED,"scope")
+    for i,(x,y) in enumerate(zip(rows,csvrows)):
+        check(y=={k:json.dumps(v,sort_keys=True) if isinstance(v,dict) else str(v) for k,v in x.items()},"csv")
+        check((x["order"],x["task"],x["seed"],x["trial"],x["config"],x["level"])==(i+1,"C1-1",206,1,"M5" if i<5 else "M4",["L4","L1","L2","L0","L3"][i%5]),"schedule")
+        check(x["prompt"]==sha(SYSTEM.encode()) and x["config_hash"]==C[x["config"]]["hash"] and port.runner.digest(port.runner.TASKS[x["task"]])==x["realization"],"binding")
+    for i,x in enumerate(rows[10:40]):
+        v,c,l=[(4,"45","12034"),(2,"54","20341"),(3,"45","03412")][i//10]
+        config="M"+c[i%10//5]
+        check((x["order"],x["matched_unit"],x["block"],x["task"],x["config"],x["level"])==(11+i,2+i//10,3+i//5,"C1-"+str(v),config,"L"+l[i%5]),"order")
+        for k in "seed trial model canonical prompt route tier precision reasoning generation config_hash benchmark protocol".split():
+            check(x[k]==rows[5 if config=="M4" else 0][k],k)
+        check(x["realization"]==port.runner.digest(port.runner.TASKS[x["task"]]) and x["fresh"],"realization")
+    return rows[10:40]
+CELLS=scope()
+def validate(cell):
+    check(11<=cell["order"]<=40 and cell==CELLS[cell["order"]-11] and port.runner.digest({k:v for k,v in cell.items() if k!="cell_hash"})==cell["cell_hash"],"cell")
+def route(cell,meta,room,required):
+    validate(cell)
+    check(0<=time.time()-meta["utc_epoch"]<60,"stale")
+    check(all(meta.get(k) is True for k in ("key_checked","usage_checked","effective_checked","key_sufficient","credit_sufficient"))
+          and room>=Decimal(required)/10**9,"headroom")
+    m,r,_=resolve(DB,C[cell["config"]])
+    candidates=[v for v in meta["routes"] if v["tag"]==P["tag"]]
+    check(len(candidates)==1,"route")
+    x=candidates[0]
+    check(x["provider_name"]==P["provider"] and x["status"]==0 and x["quantization"]=="fp8" and x["service_tier"] in P["standard"] and x["model_id"]==cell["model"],"route")
+    check(x["pricing"]==r["pricing"] and meta["reasoning"]==m["reasoning"] and x["max_completion_tokens"]>=256
+          and {"temperature","top_p","reasoning","max_tokens"}<=set(x["supported_parameters"]),"price or capability")
+    bound=identity.mapping(cell["model"],meta["catalog"])
+    check(bound["canonical"]==cell["canonical"],"revision")
+    return x,bound
+def quote(cell,obs,meta,room):
+    x,bound=route(cell,meta,room,0)
+    b=prepare(DB,C[cell["config"]],obs)
+    b["provider"]["quantizations"]=[cell["precision"]]
+    b["service_tier"]=cell["tier"]
+    check({k:v for k,v in b.items() if k!="messages"}==cell["generation"],"payload")
+    raw=encode(b)
+    e=estimate(b,x)
+    a,o,d=[nano(x["pricing"][k]) for k in ("prompt","completion","input_cache_read")]
+    n=len(raw)+e["framing"]
+    maximum=n*(a+d)+256*o
+    check(0<maximum<=2000000 and Decimal(maximum)<=room*10**9,"pilot_budget")
+    return raw,dict(stage="7B.2.2",experiment="pilot-7B2",run="unit-"+str(cell["matched_unit"]),plan=PLAN,cell=cell["cell_hash"],position=cell["order"],
+        level=cell["level"],trial=cell["trial"],config=cell["config_hash"],cid=cell["config"],model=cell["model"],route=cell["route"],
+        requested_provider=P["provider"],requested_quantization=cell["precision"],requested_tier=cell["tier"],reasoning=cell["reasoning"],
+        payload=sha(raw),mapping=bound,input=n,wire_bytes=len(raw),framing=e["framing"],output=256,rates=x["pricing"],
+        price_hash=digest(x["pricing"]),pricing_epoch=meta["utc_epoch"],expected_nano=n*a+32*o,maximum=maximum,exposure_nano=maximum,
+        expires=min(int(time.time())+25,int(meta["utc_epoch"])+60))
+
+PREV="ec5a03d70ef5b61c02331f4fab34da9e9dde797e9282a4c43bb65c813480d454"
+def capacity(rows,cid,value,unit="unit-2"):
+    group=[r for r in rows if r["run"]==unit]
+    check(len(rows)<360 and len(group)<120,"attempts")
+    check(23695800+sum(r["maximum"] for r in rows)+value<=10**9 and 5124600+sum(r["actual"] if r["actual"]!=None else r["maximum"] for r in rows)+value<=10**9,"pilot")
+    for subset,limit in [(rows,720000000),(group,240000000),([r for r in group if r["config"]==C[cid]["hash"]],120000000)]:
+        check(sum(r["maximum"] for r in subset)+value<=limit and
+              sum(r["actual"] if r["actual"] is not None else r["maximum"] for r in subset)+value<=limit,"pilot_budget")
+    check(sum(r["actual"] or 0 for r in rows)+5291580+value<=8000000000,"project")
+def history(db):
+    old=db.execute("select state,actual from provider_grants where scope='actual' and stage in ('6B.3','6B.3.1') order by rowid").fetchall()
+    check([tuple(r) for r in old]==[("discrepancy",25140),("confirmed",81860),("confirmed",28780),("confirmed",31200)],"historical")
+    check(db.execute("select count(*) from resolution631 join provider_grants using(id) where state='discrepancy'").fetchone()[0]==1,"resolution")
+    check(all(db.execute("select phase from "+t).fetchone()[0]=="closed" for t in ("seq63","seq631")),"old grant")
+    check(not db.execute("select 1 from provider_grants where scope='actual' and stage not in ('6B.3','6B.3.1','7B.1','7B.2','7B.2.1','7B.2.2')").fetchone(),"unexpected spend")
+    check([tuple(r) for r in db.execute("select * from unit71")]==[(PLAN,11,"closed")],"predecessor")
+    check(tuple(db.execute("select count(*),sum(actual),sum(maximum),count(distinct generation) from provider_grants join attempts71 using(id) where scope='actual' and stage='7B.1' and state='confirmed' and consumed=1").fetchone())==(40,5124600,23695800,40),"carry")
+    check(db.execute("select count(*) from provider_grants where stage='7B.1'").fetchone()[0]==40 and db.execute("select count(distinct seal) from cells71 where position between 1 and 10 and outcome is not null").fetchone()[0]==10,"sealed")
+    check(not db.execute("select generation from provider_grants where scope='actual' and generation is not null group by generation having count(*)>1").fetchone(),"generation")
+PREVIOUS="ad3eeab2eb7230dbd71931781bf6b64643fe948f868b822a1159aaef5f9ef152"
+OLD=ROOT.parent/"Stage7B2"
+def carry(db):
+    check(tuple(db.execute("select cursor,state from unit72").fetchone())==(14,"closed"),"prior")
+    old=[dict(r) for r in db.execute("select * from provider_grants join attempts72 using(id) where stage='7B.2' order by slot")]
+    check(len(old)==35 and sum(r["maximum"] for r in old)==19815270 and all(r["state"]=="confirmed" for r in old[:-1]),"carry")
+    r=old[-1]
+    a=json.loads(db.execute("select detail from settlement721 where id=?",(r["id"],)).fetchone()[0])
+    check(a==json.loads((PRIOR/"SETTLEMENT.json").read_bytes()) and a["state"]=="confirmed" and a["independent_nano"]==51600 and r["state"]=="uncertain","resolution")
+    r.update(state="confirmed",actual=a["independent_nano"])
+    check(sum(x["actual"] for x in old)==1755320,"prior cost")
+    check(tuple(db.execute("select cursor,state from unit721").fetchone())==(18,"closed"),"previous")
+    last=[dict(r) for r in db.execute("select * from provider_grants join attempts721 using(id) where stage='7B.2.1' order by slot")]
+    r=last[-1]
+    a=json.loads(db.execute("select detail from settlement722 where id=?",(r["id"],)).fetchone()[0])
+    check(len(last)==25 and a==json.loads((ROOT/"SETTLEMENT.json").read_bytes()) and a["state"]=="confirmed" and r["state"]=="uncertain" and a["charge"]==284040,"hold")
+    r.update(state="confirmed",actual=a["charge"])
+    check(sum(x["maximum"] for x in old+last)==33798740 and sum(x["actual"] for x in old+last)==5086620,"carry")
+    return old+last
+PRIOR=ROOT.parent/"Stage7B21"
+LAST="5622862ceb4e9820b6e36493b86586e7a636b95931800bb71706aa63d7b08e4a"
+class Bank(Authority):
+    def __init__(self,fixture=None):
+        super().__init__()
+        if fixture is not None:
+            check(fixture.name=="fixture.sqlite" and fixture.resolve()!=PROJECT.resolve(),"fixture")
+            self._scope="fixture"
+            self._file=fixture.resolve()
+            self._file.touch(exist_ok=True)
+        self.plans={}
+    def gate(self):
+        check(self._scope=="fixture" or (provider.permitted() and self._file==PROJECT.resolve() and not PROJECT.is_symlink()),"disabled")
+    def start(self):
+        self.gate()
+        with self.tx() as db:
+            if self._scope=="actual":history(db);carry(db)
+            db.execute("create table if not exists unit722(plan text primary key, cursor integer, state text, predecessor text)")
+            check(not db.execute("select 1 from unit722").fetchone(),"consumed")
+            db.execute("insert into unit722 values(?,18,'ready',?)",(PLAN,LAST))
+            db.execute("create table seals722(pos integer primary key,detail text)")
+            db.execute("create table cells722(position integer primary key,cell text unique,seal text,outcome text)")
+            db.execute("create table attempts722(id text primary key,slot integer unique,position integer,meta text,record text)")
+            db.execute("create table ids722(slot integer,source text,data text,primary key(slot,source))")
+    def finish(self):
+        self.plans.clear()
+        with self.tx() as db:db.execute("update unit722 set state='closed'")
+    def rows(self,db):
+        if self._scope=="actual":history(db);carry(db)
+        return (carry(db) if self._scope=="actual" else [])+db.execute("select * from provider_grants where scope=? and stage='7B.2.2'",(self._scope,)).fetchall()
+    def state(self,db,pos,phase):
+        check(tuple(db.execute("select plan,cursor,state from unit722").fetchone())==(PLAN,pos,phase),"position or authority")
+    def begin(self,cell):
+        self.gate()
+        validate(cell)
+        with self.tx() as db:
+            pos=cell["order"]
+            check(pos>=18,"prior")
+            self.state(db,pos,"ready")
+            rows=self.rows(db)
+            check(all(r["state"]=="confirmed" for r in rows),"liability")
+            unit="unit-"+str(cell["matched_unit"])
+            if pos%10==1:check(sum(r["maximum"] for r in rows)+240000000<=720000000,"whole unit")
+            capacity(rows,cell["config"],120000000 if pos%5==1 else 24000000,unit)
+            db.execute("insert into cells722 values(?,?,NULL,NULL)",(pos,cell["cell_hash"]))
+            db.execute("update unit722 set state='running'")
+    def checkpoint(self,pos,seal,outcome):
+        with self.tx() as db:
+            self.state(db,pos,"running")
+            db.execute("update cells722 set seal=?,outcome=? where position=?",(seal,json.dumps(outcome),pos))
+            db.execute("update unit722 set cursor=?,state=?",(pos+1,"closed" if pos==40 or outcome is None else "checking" if pos%10==0 else "ready"))
+    def reserve(self,raw,p):
+        self.gate()
+        pos=p["position"]
+        check(18<=pos<=40 and p["plan"]==PLAN and p["cell"]==CELLS[pos-11]["cell_hash"] and p["cid"]==CELLS[pos-11]["config"],"cell")
+        check(sha(raw)==p["payload"] and p["expires"]>time.time() and time.time()-p["pricing_epoch"]<60,"binding")
+        check(0<p["maximum"]==p["exposure_nano"]<=2000000,"pilot_budget")
+        check({k:v for k,v in json.loads(raw).items() if k!="messages"}==CELLS[pos-11]["generation"],"generation")
+        token=secrets.token_hex(32)
+        with self.tx() as db:
+            self.state(db,pos,"running")
+            rows=self.rows(db)
+            check(all(r["state"]=="confirmed" for r in rows),"unresolved")
+            count=db.execute("select count(*) from attempts722 where position=?",(pos,)).fetchone()[0]
+            check(len(rows)<360 and count<12,"pilot_budget")
+            check(p["run"]=="unit-"+str(CELLS[pos-11]["matched_unit"]) and p["stage"]=="7B.2.2","binding")
+            capacity(rows,p["cid"],p["maximum"],p["run"])
+            q=dict(p,id=secrets.token_hex(16),slot=len(rows)+1,decision=count)
+            db.execute("insert into attempts722 values(?,?,?,?,NULL)",(q["id"],q["slot"],pos,json.dumps(q)))
+            db.execute("insert into provider_grants values(?,?,?,?,?,?,?,?,?,?,?,?,?,'pending',0,NULL,NULL)",
+                (q["id"],self._scope,p["stage"],p["experiment"],p["run"],p["config"],p["route"],p["model"],
+                 p["payload"],digest(q),digest(token),p["expires"],p["maximum"]))
+        self.plans[q["id"]]=digest(q)
+        return q,token
+    def take(self,raw,q,t):
+        self.gate()
+        check(self.plans.get(q["id"])==digest(q) and sha(raw)==q["payload"] and q["expires"]>time.time(),"grant")
+        with self.tx() as db:
+            self.state(db,q["position"],"running")
+            check(db.execute("update provider_grants set consumed=1,state='uncertain' where binding=? and token=? and state='pending' and consumed=0 and expires>?",
+                             (digest(q),digest(t),time.time())).rowcount==1,"reuse")
+    def capture(self,q,source,data):
+        value=identity.project(data,source)
+        with self.tx() as db:db.execute("insert into ids722 values(?,?,?)",(q["slot"],source,json.dumps(value)))
+        return value
+    def complete(self,q,row,generation,amount,error):
+        with self.tx() as db:
+            if generation and db.execute("select 1 from provider_grants where generation=?",(generation,)).fetchone():error="duplicate generation"
+            state="uncertain" if amount is None else "excess" if amount>q["maximum"] else "discrepancy" if error else "confirmed"
+            check(db.execute("update provider_grants set state=?,actual=?,generation=? where binding=? and state='uncertain'",
+                             (state,amount,generation,digest(q))).rowcount==1,"settlement")
+            rows=self.rows(db)
+            row.update(billing_status=state,stop=error,remaining_attempts=360-len(rows),liability_nano=q["maximum"] if amount is None else 0,
+                remaining_unit_admission=240000000-sum(x["maximum"] for x in rows if x["run"]==q["run"]),
+                remaining_config_admission=120000000-sum(x["maximum"] for x in rows if x["run"]==q["run"] and x["config"]==q["config"]),
+                remaining_pilot_nano=994875400-sum(x["actual"] or x["maximum"] if x["actual"] is None else x["actual"] for x in rows))
+            db.execute("update attempts722 set record=? where id=?",(json.dumps(row),q["id"]))
+        if error:raise Blocked(error)

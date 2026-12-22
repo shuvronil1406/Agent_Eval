@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "censored": [
+    211,
+    212
+  ],
+  "rejection_cooldowns": [
+    90
+  ],
+  "spacing": 60,
+  "dispatched": 0,
+  "closed": 212
+}

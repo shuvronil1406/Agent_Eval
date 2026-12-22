@@ -1,0 +1,38 @@
+[
+  {
+    "scenario": "short",
+    "episodes": 230,
+    "requests": 460,
+    "future_usd": "0.027595400",
+    "future_admission_usd": "0.248466700",
+    "remaining_cash": "0.967280000",
+    "remaining_capacity": "0.727837500"
+  },
+  {
+    "scenario": "typical",
+    "episodes": 230,
+    "requests": 990,
+    "future_usd": "0.125740000",
+    "future_admission_usd": "0.658335700",
+    "remaining_cash": "0.869135400",
+    "remaining_capacity": "0.317968500"
+  },
+  {
+    "scenario": "long",
+    "episodes": 230,
+    "requests": 2070,
+    "future_usd": "0.757620000",
+    "future_admission_usd": "2.222989100",
+    "remaining_cash": "0.237255400",
+    "remaining_capacity": "-1.246684900"
+  },
+  {
+    "scenario": "stress",
+    "episodes": 230,
+    "requests": 2760,
+    "future_usd": "1.890600000",
+    "future_admission_usd": "3.488283500",
+    "remaining_cash": "-0.895724600",
+    "remaining_capacity": "-2.511979300"
+  }
+]

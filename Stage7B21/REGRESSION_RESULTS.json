@@ -1,0 +1,27 @@
+{
+  "failed": 0,
+  "inherited_rerun": 11,
+  "continuation_tests": 11,
+  "synthetic": true,
+  "parity_sha256": "94ab01dd68285f76a921b5dfe773a49fd907c067494f497f6fb3749f9810d14f",
+  "checks": "duplicate settlement, exhaustion across restart, retry delay, incorrect generation, mismatch, denial, window, guard label invariance, observer mutation, censored endpoint, exact schedule",
+  "files": {
+    "control.py": "748bc844fa9be360611051ad88ccd2aa2b738b5bd936375947673bb344788636",
+    "evidence.py": "df80b1f4fea8cab1177c6eafb4393f092009e8a61105264b54cdb1bceefebadc",
+    "fixture.py": "e5d456e2c636426f4dacd0c77ca355c95ce93ea2a31457356141c479a448be2e",
+    "identity.py": "86f229ad9d65704a4400fcfdf59aee42d0c9c17fe789f8cd674cf13c1f9d03d7",
+    "observer.py": "549e31449222ac6efc99ae5c2cdac727ecdd64b7266877aa2ed00d8265855b05",
+    "polling.py": "ce78938881d2fb24b7902c846a0f4ad6df68acbedfbdebc51a88044dc61af908",
+    "port.py": "c81a7083c89b891668275e6dec3055fe0d750d8def769cbb037792338eeca9f8",
+    "provider.py": "863ad3c18d32ef90ac6c401ff3e6fdce2d182dd15dabf7150a0b1f44364d6974",
+    "run.py": "46c4c6b4f34f372e74db01602b0b8b73786054c337c32f1b62f89b1d644b4b99",
+    "session.py": "de491f5db1ecdc608673e1ecaeecbd4c4dbcd5aa936d5c1aeba766daf8362fcd",
+    "settle.py": "efbf6a4c54c8f50e45ef866f8c0c48a70f53e4e9345b0aa1aa85b5ba3796bf9d",
+    "test_unit.py": "3cf5013ae0f83ba6eb426f6fddc9e45564fcadd19b5a8a243db6bb8295215135",
+    "verify.py": "7a7fe6a665bd4d192ff4e07ebaa19071195b5d0aa10851ca2b8faec9fb1a4579",
+    "wire.py": "faace1764fc4a6a3064286ce154ad33ae6666dda478d45dfa0d15d8c88ca79c3",
+    "SCOPED_PLAN.json": "e502240812e5ededef7c5d10d9d4d620ca17ed21b38e958fb0577c2433e56413",
+    "BASELINE_VERIFICATION.json": "fc631b93c55818be8dc048289d0accf3dbd879b8ea2100346bc4fb1c7fbfae09",
+    "SETTLEMENT.json": "41019b7e50082170e3b42344ef82a911cfb1b3c8fefca5f74b6972d0e99b1b23"
+  }
+}

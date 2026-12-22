@@ -1,0 +1,7 @@
+{
+  "offline": true,
+  "replace_while_reading": "PermissionError",
+  "immutable_handoffs": 100,
+  "stale_ack_rejected": true,
+  "live_runner_changed": false
+}

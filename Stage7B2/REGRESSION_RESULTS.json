@@ -1,0 +1,38 @@
+{
+  "fresh": [
+    "test_expiry",
+    "test_faults",
+    "test_hold",
+    "test_isolation",
+    "test_key_not_authority",
+    "test_limits",
+    "test_process",
+    "test_scope",
+    "test_stale",
+    "test_tamper_restart",
+    "test_ten"
+  ],
+  "failed": 0,
+  "accepted_rerun": [
+    "Stage7B1/seal.py",
+    "Stage7B1/check_report.py"
+  ],
+  "inherited": "Earlier provider fixtures and Stage 7A design tests",
+  "fixture": "30 fresh Chromium episodes with synthetic responses and isolated SQLite. Repeated-color fixture reached L4 termination before recall so the boundary test uses distinct targets.",
+  "log": "test_faults (__main__.Tests.test_faults) ... ok\ntest_hold (__main__.Tests.test_hold) ... ok\ntest_isolation (__main__.Tests.test_isolation) ... ok\ntest_key_not_authority (__main__.Tests.test_key_not_authority) ... ok\ntest_limits (__main__.Tests.test_limits) ... ok\ntest_process (__main__.Tests.test_process) ... ok\ntest_scope (__main__.Tests.test_scope) ... ok\ntest_stale (__main__.Tests.test_stale) ... ok\ntest_tamper_restart (__main__.Tests.test_tamper_restart) ... ok\n11 False 4\n12 False 4\n13 False 4\n14 False 4\n15 False 4\n16 False 4\n17 False 4\n18 False 4\n19 False 4\n20 False 4\n21 True 4\n22 True 4\n23 True 4\n24 True 4\n25 True 4\n26 True 4\n27 True 4\n28 True 4\n29 True 4\n30 True 4\n31 True 4\n32 True 4\n33 True 4\n34 True 4\n35 True 4\n36 True 4\n37 True 4\n38 True 4\n39 True 4\n40 True 4\ntest_ten (__main__.Tests.test_ten) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 102.564s\n\nOK\n",
+  "files": {
+    "control.py": "3ca5d14b32899ea15db4cd4abbf60b73e6dd868fef72bf609b502118a3bd28ca",
+    "identity.py": "86f229ad9d65704a4400fcfdf59aee42d0c9c17fe789f8cd674cf13c1f9d03d7",
+    "port.py": "c81a7083c89b891668275e6dec3055fe0d750d8def769cbb037792338eeca9f8",
+    "run.py": "da2b85cf22c038b40e14bbc60152b478b14bbb20da0a4eba3a84bf46b7db7413",
+    "session.py": "f3302199e8522103561341b27c46d948668e0c953a4ab9558cf84270533e2018",
+    "provider.py": "863ad3c18d32ef90ac6c401ff3e6fdce2d182dd15dabf7150a0b1f44364d6974",
+    "wire.py": "8e97fd0c20c410bddfb571fc3f1b5a14ef556a1937956671028642c48c1769bd",
+    "observer.py": "549e31449222ac6efc99ae5c2cdac727ecdd64b7266877aa2ed00d8265855b05",
+    "test_unit.py": "92c445944ca62f7989ca7b51481273da5b7ca803f24edc36499a9f1e40090a77",
+    "verify.py": "2ecebe981635e234b657a1695ad1f90774a1b05ded58b51d7b3ef7bb03423649",
+    "REFERENCES.json": "efd22e544591d493902a53d916fe3bdd3dc0db571caca5cf9b91719a7a6322e4",
+    "SCOPED_PLAN.json": "539fa51af31f05a9f643accfe2dc840233c83dbb4df5c593642be85e6ed4c8c0",
+    "BASELINE_VERIFICATION.json": "fc631b93c55818be8dc048289d0accf3dbd879b8ea2100346bc4fb1c7fbfae09"
+  }
+}

@@ -1,0 +1,650 @@
+{
+  "method": "C1 calls by mode per variant including partials scaled by ratio of median historical decisions to C1 median, rounded up and capped. Mean C1 nano-USD per call. Stress uses 12 Stage 7A high-width decisions per cell and full output. No guarantee.",
+  "envelope": [
+    556960,
+    683880,
+    813080,
+    943610,
+    1075660,
+    1209040,
+    1344510,
+    1481310,
+    1557120,
+    1695440,
+    1833760,
+    1972080
+  ],
+  "units": [
+    {
+      "first": 41,
+      "task": "A3-1",
+      "historical": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 50,
+          "maximum": 36565057,
+          "actual": 3730988
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 45,
+          "maximum": 32579667,
+          "actual": 10851426
+        }
+      ],
+      "cumulative_admission_nano": 288952544,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 51,
+      "task": "A3-3",
+      "historical": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 50,
+          "maximum": 36565057,
+          "actual": 3730988
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 45,
+          "maximum": 32579667,
+          "actual": 10851426
+        }
+      ],
+      "cumulative_admission_nano": 358097268,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 61,
+      "task": "A3-2",
+      "historical": [
+        2,
+        5,
+        5,
+        5,
+        5
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 50,
+          "maximum": 36565057,
+          "actual": 3730988
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 45,
+          "maximum": 32579667,
+          "actual": 10851426
+        }
+      ],
+      "cumulative_admission_nano": 427241992,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 71,
+      "task": "A3-4",
+      "historical": [
+        5,
+        5,
+        5,
+        2,
+        5
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 50,
+          "maximum": 36565057,
+          "actual": 3730988
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 45,
+          "maximum": 32579667,
+          "actual": 10851426
+        }
+      ],
+      "cumulative_admission_nano": 496386716,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 81,
+      "task": "F1-2",
+      "historical": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 30,
+          "maximum": 21939034,
+          "actual": 2238593
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 27,
+          "maximum": 19547800,
+          "actual": 6510856
+        }
+      ],
+      "cumulative_admission_nano": 537873550,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 91,
+      "task": "F1-1",
+      "historical": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 20,
+          "maximum": 14626023,
+          "actual": 1492395
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 18,
+          "maximum": 13031867,
+          "actual": 4340571
+        }
+      ],
+      "cumulative_admission_nano": 565531440,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 101,
+      "task": "F1-4",
+      "historical": [
+        5,
+        5,
+        5,
+        2,
+        5
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 50,
+          "maximum": 36565057,
+          "actual": 3730988
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 45,
+          "maximum": 32579667,
+          "actual": 10851426
+        }
+      ],
+      "cumulative_admission_nano": 634676164,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 111,
+      "task": "F1-3",
+      "historical": [
+        4,
+        2,
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6,
+        6,
+        4,
+        2,
+        4,
+        4,
+        4
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 40,
+          "maximum": 29252046,
+          "actual": 2984790
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 36,
+          "maximum": 26063734,
+          "actual": 8681141
+        }
+      ],
+      "cumulative_admission_nano": 689991944,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 121,
+      "task": "B1-4",
+      "historical": [
+        6,
+        9,
+        9,
+        6,
+        9
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 60,
+          "maximum": 43878068,
+          "actual": 4477185
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 60,
+          "maximum": 43439556,
+          "actual": 14468568
+        }
+      ],
+      "cumulative_admission_nano": 777309568,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 131,
+      "task": "B1-2",
+      "historical": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 60,
+          "maximum": 43878068,
+          "actual": 4477185
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 54,
+          "maximum": 39095600,
+          "actual": 13021712
+        }
+      ],
+      "cumulative_admission_nano": 860283236,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 141,
+      "task": "B1-3",
+      "historical": [
+        7,
+        7,
+        7,
+        6,
+        6
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 60,
+          "maximum": 43878068,
+          "actual": 4477185
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 60,
+          "maximum": 43439556,
+          "actual": 14468568
+        }
+      ],
+      "cumulative_admission_nano": 947600860,
+      "stress_nano": 151664500,
+      "fits_scaled": true
+    },
+    {
+      "first": 151,
+      "task": "B1-1",
+      "historical": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 40,
+          "maximum": 29252046,
+          "actual": 2984790
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 36,
+          "maximum": 26063734,
+          "actual": 8681141
+        }
+      ],
+      "cumulative_admission_nano": 1002916640,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    },
+    {
+      "first": 161,
+      "task": "D2-2",
+      "historical": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 30,
+          "maximum": 21939034,
+          "actual": 2238593
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 27,
+          "maximum": 19547800,
+          "actual": 6510856
+        }
+      ],
+      "cumulative_admission_nano": 1044403474,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    },
+    {
+      "first": 171,
+      "task": "D2-1",
+      "historical": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 30,
+          "maximum": 21939034,
+          "actual": 2238593
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 27,
+          "maximum": 19547800,
+          "actual": 6510856
+        }
+      ],
+      "cumulative_admission_nano": 1085890308,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    },
+    {
+      "first": 181,
+      "task": "D2-4",
+      "historical": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 40,
+          "maximum": 29252046,
+          "actual": 2984790
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 36,
+          "maximum": 26063734,
+          "actual": 8681141
+        }
+      ],
+      "cumulative_admission_nano": 1141206088,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    },
+    {
+      "first": 191,
+      "task": "D2-3",
+      "historical": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 30,
+          "maximum": 21939034,
+          "actual": 2238593
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 27,
+          "maximum": 19547800,
+          "actual": 6510856
+        }
+      ],
+      "cumulative_admission_nano": 1182692922,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    },
+    {
+      "first": 201,
+      "task": "E2-4",
+      "historical": [
+        5,
+        5,
+        2,
+        5,
+        5
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 50,
+          "maximum": 36565057,
+          "actual": 3730988
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 45,
+          "maximum": 32579667,
+          "actual": 10851426
+        }
+      ],
+      "cumulative_admission_nano": 1251837646,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    },
+    {
+      "first": 211,
+      "task": "E2-1",
+      "historical": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 20,
+          "maximum": 14626023,
+          "actual": 1492395
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 18,
+          "maximum": 13031867,
+          "actual": 4340571
+        }
+      ],
+      "cumulative_admission_nano": 1279495536,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    },
+    {
+      "first": 221,
+      "task": "E2-2",
+      "historical": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 30,
+          "maximum": 21939034,
+          "actual": 2238593
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 27,
+          "maximum": 19547800,
+          "actual": 6510856
+        }
+      ],
+      "cumulative_admission_nano": 1320982370,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    },
+    {
+      "first": 231,
+      "task": "E2-3",
+      "historical": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "scaled": [
+        {
+          "config": "M4",
+          "prior_calls": 159,
+          "calls": 40,
+          "maximum": 29252046,
+          "actual": 2984790
+        },
+        {
+          "config": "M5",
+          "prior_calls": 143,
+          "calls": 36,
+          "maximum": 26063734,
+          "actual": 8681141
+        }
+      ],
+      "cumulative_admission_nano": 1376298150,
+      "stress_nano": 151664500,
+      "fits_scaled": false
+    }
+  ]
+}

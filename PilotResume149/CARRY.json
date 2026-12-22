@@ -1,0 +1,26 @@
+{
+  "parent": "15a4f2e5e3005b2398dfcbbabdb4f6a74e1ffc0777ba73742b5f15f5d5be5e8c",
+  "holds": [
+    {
+      "position": 128,
+      "slot": 59,
+      "maximum": 660130
+    },
+    {
+      "position": 144,
+      "slot": 117,
+      "maximum": 957290
+    }
+  ],
+  "http": 429,
+  "charge": null,
+  "held": 1617420,
+  "posted": 174928540,
+  "available": 823454040,
+  "admitted_history": 727727940,
+  "unit_attempts": 48,
+  "unit_exposure": 9135190,
+  "m4": 3650570,
+  "m5": 5484620,
+  "reason": "Explicit rejections. No generation ID or attributable billing record. Hold full maxima. No balance inference."
+}

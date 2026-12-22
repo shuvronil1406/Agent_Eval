@@ -1,0 +1,40 @@
+{
+  "slot": 60,
+  "position": 17,
+  "original": "uncertain",
+  "reserved": 571780,
+  "prior": "5622862ceb4e9820b6e36493b86586e7a636b95931800bb71706aa63d7b08e4a",
+  "history": [
+    [
+      1,
+      "pending",
+      1797602850.60385
+    ],
+    [
+      2,
+      "pending",
+      1797602853.7055087
+    ],
+    [
+      3,
+      null,
+      1797602858.127319
+    ]
+  ],
+  "review_reads": 1,
+  "state": "confirmed",
+  "identity": {
+    "model": "qwen/qwen3.5-35b-a3b-20260224",
+    "provider": "DeepInfra",
+    "service_tier": "default",
+    "quantization": null,
+    "revision": null
+  },
+  "charge": 284040,
+  "usage": {
+    "prompt": 286,
+    "completion": 244,
+    "cached": 0,
+    "reasoning": 231
+  }
+}

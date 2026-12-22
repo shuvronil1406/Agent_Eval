@@ -1,0 +1,25 @@
+﻿# Metadata investigation | Stage 7B.2.4
+
+## Scope and provenance
+
+Stage 7B.2.3 recorded a missing internal confirmation before entry. No launch marker, scheduler table, grant, inference, browser action or liability resulted. Its original record was preserved. Position 25 was a different incident involving an unclassified KeyError after a fifth observation. Neither original root cause is identifiable from surviving records. All four isolated checks succeeded on the first read in this review. No generation lookup or model call was used for diagnosis.
+
+The inherited loader checks a nonempty process value first, otherwise the single entry in Stage6A/.env. This run used the file. Previously every call popped the process value independently, which could produce different credential sources under concurrent calls if an environment override existed. The new provider captures that override once, removing it from the inherited process environment before any browser or evaluator is created. It never exports the file value. This possible source inconsistency does not establish the historical cause.
+
+## Official contracts
+
+- [Current key](https://openrouter.ai/docs/api/api-reference/api-keys/get-current-api-key) and [credit and budget limits](https://openrouter.ai/docs/api_reference/limits) distinguish the key cap, current-window remaining amount, usage and enforced budget. Both per-key amounts must be present. A pair of explicit null values means no per-key cap. A null effective budget means no effective policy cap. An absent required field cannot establish either fact. Enforced budgets, when supplied, contribute to minimum headroom. Usage is required and is never treated as current-window usage.
+- [Account credits](https://openrouter.ai/docs/api/api-reference/credits/get-credits) are verified separately. Both total credits and total usage must be finite nonnegative monetary numbers. Booleans, negative inputs and missing balances fail validation. Zero available credit cannot authorize a request.
+- [Catalog](https://openrouter.ai/docs/api/api-reference/models/list-all-models-and-their-properties) and [model endpoints](https://openrouter.ai/docs/api/api-reference/endpoints/list-all-endpoints-for-a-model) independently bind the model slug, dated identity, required reasoning support, exact provider tag, default tier, FP8, context and output capacity, and frozen pricing. Missing optional uptime does not change admission. Independent runtime precision may remain unknown.
+- [Generation records](https://openrouter.ai/docs/api/api-reference/generations/get-generation) are queried only for already transmitted requests under the unchanged bounded settlement policy. No new inference is issued to obtain billing evidence.
+
+## Validation and failure handling
+
+ENDPOINT_CHECKS.jsonl contains only sanitized endpoint classes, local check and batch identifiers, UTC epoch, elapsed time, HTTP status, retry index, phase, stage, allowlisted field and category. Individual credential, credits, catalog and endpoint checks preceded the combined check. Four initial metadata reads can proceed concurrently. Failed transient reads alone may be repeated serially after 2 and 5 seconds or a longer applicable Retry-After. The original batch timestamp governs the 60-second expiry and is checked again at consumption. The adapter uses explicit HTTPS connections without automatic redirects or retries. Schema, TLS, authorization, insufficient budget and identity failures are terminal. Each endpoint must validate before the combined evidence can authorize a grant. Effective key, credit, stage, configuration, unit and project headrooms all apply. No stale snapshot grants access.
+
+The browser is synchronous. Between observation and grant the implementation checks the in-memory world, public frames, current observation, rendered page, click signal, decision key and evaluator liveness. C1 uses action-based state changes. Metadata waiting emits no environment action. The existing release guard checks the context again after settlement. Invalid evidence reaches the interruption handler before any inference with its category and field intact. Grant status, dispatch flags and the diagnostic digest are written before finalization. Sealing failure leaves an explicit partial record. Inference retries remain disabled.
+
+## Offline evidence
+
+The Stage 7B.2.3 integrity verifier, report tests, 11 continuation tests and 50 field cases passed again. Stage 7B.2.4 passed the corresponding 11 tests across all 15 synthetic rows, 50 field cases and 34 targeted metadata cases. METADATA_TESTS.json distinguishes simulated transient recovery, denied access, invalid budgets, partial responses, stale backoff, TLS and decoding errors, and grant counts. The recovered synthetic admission created one grant. Failed and context-changed checks created zero. Valid before-and-after, attached and detached fixtures produced identical scientific digests. All synthetic results are excluded from live analysis. Earlier billing-specific fixtures are inherited from Stage 7B.2.2.
+

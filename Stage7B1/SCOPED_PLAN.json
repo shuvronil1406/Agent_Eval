@@ -1,0 +1,576 @@
+{
+  "plan": "e0f615a2376df3eac31a011e607614b064d9da77ddf107d2503618b7c89f0951",
+  "positions": [
+    1,
+    10
+  ],
+  "rows": [
+    {
+      "order": 1,
+      "block": 1,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L4",
+      "config": "M5",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "11350b0f90ae74e10364826b16f48495c9076d94b2a29419d07713a6bd0a04ee",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "on",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "b53bb7c14f7b55f9f3e012973f08d24c7ba77ba28ac4859191f89e41934ee54c"
+    },
+    {
+      "order": 2,
+      "block": 1,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L1",
+      "config": "M5",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "11350b0f90ae74e10364826b16f48495c9076d94b2a29419d07713a6bd0a04ee",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "on",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "8a1e32b71eced45b3854f09cfc05aa10923c310206faeb53fc95e6584cbe2b6c"
+    },
+    {
+      "order": 3,
+      "block": 1,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L2",
+      "config": "M5",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "11350b0f90ae74e10364826b16f48495c9076d94b2a29419d07713a6bd0a04ee",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "on",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "b18fa055a73b7eabdadda15d2f6649ac9a67a437955f388de607db128c7eb9d1"
+    },
+    {
+      "order": 4,
+      "block": 1,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L0",
+      "config": "M5",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "11350b0f90ae74e10364826b16f48495c9076d94b2a29419d07713a6bd0a04ee",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "on",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "1d17dfa45603151b812da53cc98e5afb74bb222e7fb9342054227c186c4c93c3"
+    },
+    {
+      "order": 5,
+      "block": 1,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L3",
+      "config": "M5",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "11350b0f90ae74e10364826b16f48495c9076d94b2a29419d07713a6bd0a04ee",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "on",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "c4076de93a848ba94e35e49fa93cfc5f4e1abded471c2ccd9036a0ab38e87a6e"
+    },
+    {
+      "order": 6,
+      "block": 2,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L4",
+      "config": "M4",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "48e4490869c0c41abfec06cb61b24ee1bb93e160c8f36f571d003afcdff957fb",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "off",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "e12e1b79f52565e50ef517a6c9971e70535f4db4fcf2fe5613664cd3f18826fc"
+    },
+    {
+      "order": 7,
+      "block": 2,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L1",
+      "config": "M4",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "48e4490869c0c41abfec06cb61b24ee1bb93e160c8f36f571d003afcdff957fb",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "off",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "06bf66a6ae6f9d69126241efbebc8e78d2ed9a202d07bdf22f23b7daf96d8cf2"
+    },
+    {
+      "order": 8,
+      "block": 2,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L2",
+      "config": "M4",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "48e4490869c0c41abfec06cb61b24ee1bb93e160c8f36f571d003afcdff957fb",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "off",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "063a78d9eafed18a13824d9e34531ae5dbac0da3e680aa45dbe9c0abb561c7a4"
+    },
+    {
+      "order": 9,
+      "block": 2,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L0",
+      "config": "M4",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "48e4490869c0c41abfec06cb61b24ee1bb93e160c8f36f571d003afcdff957fb",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "off",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "543026cc17640a95eec7a4086111e879d2554b4f32be5855202752c8be84db54"
+    },
+    {
+      "order": 10,
+      "block": 2,
+      "matched_unit": 1,
+      "task": "C1-1",
+      "dimension": "C",
+      "scenario": "C1",
+      "variant": 1,
+      "trial": 1,
+      "seed": 206,
+      "task_version": "2.2.0",
+      "source_task_hash": "a06305e20a557597e92e11716ea1ab0506a0bd0f17eb2d490ad1e84e5ffcac1b",
+      "realization": "70c33e72a4f8ef783ab37d702330f85f5a439044770ec503736c30b02bd173ad",
+      "level": "L3",
+      "config": "M4",
+      "model": "qwen/qwen3.5-35b-a3b",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "config_hash": "48e4490869c0c41abfec06cb61b24ee1bb93e160c8f36f571d003afcdff957fb",
+      "route": "deepinfra/fp8",
+      "tier": "default",
+      "precision": "fp8",
+      "reasoning": "off",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "benchmark": "f9357b94b966f7fefc124b3c5d74f13e5ac156f67431a95001c83e1ced3f01da",
+      "prompt": "fca8eafffb06614e9368ceb84fece81553a58d37de6173d823b1c0e46e4fdfcf",
+      "protocol": "0e6453eb8a0475fc937d1fe53f59c0d541fdc616d2483c0b31eaaf1bc65d0522",
+      "bindings_hash": "2f4b219b3931d178f8dac62f683f43dffe75882afa3dd8675ef0542e1b2359a8",
+      "prior_diagnostic": false,
+      "fresh": true,
+      "launch_eligible": false,
+      "cell_hash": "d8a918d2a043330b1b100dcb19cc3fafb5b0c3546fb79c4ad73c1db238a5ac2a"
+    }
+  ],
+  "one_shot": true,
+  "unit_nano": 240000000,
+  "config_nano": 120000000,
+  "request_nano": 2000000,
+  "attempts": 120,
+  "retries": 0,
+  "live_enabled": false
+}
