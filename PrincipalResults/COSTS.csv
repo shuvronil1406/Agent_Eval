@@ -1,0 +1,5 @@
+case,episodes,requests,input_each,combined_low_on,combined_off_native,conditional_usd,pace_hours,hours_at_35s
+pilot-scale,2880,17280,560,425,16,3.0715632,143.99,168.0
+planning,2880,17280,2000,425,16,6.3996912,143.99,168.0
+long,2880,28800,6000,1024,64,30.434112,239.99,280.0
+stress illustration,2880,34560,16000,2048,2048,108.2861568,287.99,336.0

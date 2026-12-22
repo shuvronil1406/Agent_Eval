@@ -1,0 +1,1567 @@
+{
+  "plan": "39e761d9e5e24f2081728ef25b56743b48d3411ce966908fe892cb2b9f6857cb",
+  "scope": "unlaunched",
+  "configs": {
+    "M1": {
+      "model": "openai/gpt-oss-20b",
+      "mode": "low",
+      "canonical": "openai/gpt-oss-20b",
+      "route": "deepinfra/bf16",
+      "quantization": "bf16",
+      "license": "Apache-2.0",
+      "architecture": "MoE",
+      "experts": 32,
+      "top_k": 4,
+      "publisher_revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+      "registry_hash": "bf6d8ccd6147b18f7b9257f7ea6dfab7979be729aa2f2365e7192094dfa640e9",
+      "generation": {
+        "model": "openai/gpt-oss-20b",
+        "provider": {
+          "only": [
+            "deepinfra/bf16"
+          ],
+          "order": [
+            "deepinfra/bf16"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "bf16"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "reasoning": {
+          "exclude": true,
+          "effort": "low"
+        },
+        "service_tier": "default"
+      },
+      "pricing": {
+        "prompt": "0.00000003",
+        "completion": "0.00000014",
+        "input_cache_read": "0.000000015",
+        "discount": 0
+      },
+      "public_match": true,
+      "effective_mode": null,
+      "native_usage_verified": null,
+      "eligible": false,
+      "hash": "45e56e4ca9cd91aa701b468a72dd9de8efc1238e8a67df73d34285c4e56aeeea"
+    },
+    "M2": {
+      "model": "google/gemma-4-26b-a4b-it",
+      "mode": "off",
+      "canonical": "google/gemma-4-26b-a4b-it-20260403",
+      "route": "deepinfra/fp8",
+      "quantization": "fp8",
+      "license": "Apache-2.0",
+      "architecture": "MoE",
+      "experts": 128,
+      "top_k": 8,
+      "publisher_revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+      "registry_hash": "e3124eaf5d796aed31e792cf96d6e3c05813955200147e59fc615eb4eb3f54e2",
+      "generation": {
+        "model": "google/gemma-4-26b-a4b-it",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "pricing": {
+        "prompt": "0.00000007",
+        "completion": "0.00000034",
+        "discount": 0
+      },
+      "public_match": true,
+      "effective_mode": null,
+      "native_usage_verified": null,
+      "eligible": false,
+      "hash": "a8ba2eeb3153ad445edc7922b5b728d7a62e5746b1fecff08b6b0ac70157fed8"
+    },
+    "M3": {
+      "model": "google/gemma-4-26b-a4b-it",
+      "mode": "on",
+      "canonical": "google/gemma-4-26b-a4b-it-20260403",
+      "route": "deepinfra/fp8",
+      "quantization": "fp8",
+      "license": "Apache-2.0",
+      "architecture": "MoE",
+      "experts": 128,
+      "top_k": 8,
+      "publisher_revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+      "registry_hash": "13a80384052553bedb94a0e80d14639e9b9c0760b7358c05cbd903053ad4c107",
+      "generation": {
+        "model": "google/gemma-4-26b-a4b-it",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "pricing": {
+        "prompt": "0.00000007",
+        "completion": "0.00000034",
+        "discount": 0
+      },
+      "public_match": true,
+      "effective_mode": null,
+      "native_usage_verified": null,
+      "eligible": false,
+      "hash": "eb7d50101b548e7409000b53c61a73c59ee6e1db17f98249b3cd8e7668c149f6"
+    },
+    "M4": {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "mode": "off",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "route": "deepinfra/fp8",
+      "quantization": "fp8",
+      "license": "Apache-2.0",
+      "architecture": "MoE",
+      "experts": 256,
+      "top_k": 8,
+      "publisher_revision": "2508b2437e382c605eb0fc52b83f5545960f6b4a",
+      "registry_hash": "48e4490869c0c41abfec06cb61b24ee1bb93e160c8f36f571d003afcdff957fb",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "pricing": {
+        "prompt": "0.00000014",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000005",
+        "discount": 0
+      },
+      "public_match": true,
+      "effective_mode": null,
+      "native_usage_verified": null,
+      "eligible": false,
+      "hash": "9b2fb74230fefe8ad6f4949740c08e92492315258f6efd547e5620caeb4de67c"
+    },
+    "M5": {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "mode": "on",
+      "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+      "route": "deepinfra/fp8",
+      "quantization": "fp8",
+      "license": "Apache-2.0",
+      "architecture": "MoE",
+      "experts": 256,
+      "top_k": 8,
+      "publisher_revision": "2508b2437e382c605eb0fc52b83f5545960f6b4a",
+      "registry_hash": "11350b0f90ae74e10364826b16f48495c9076d94b2a29419d07713a6bd0a04ee",
+      "generation": {
+        "model": "qwen/qwen3.5-35b-a3b",
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "pricing": {
+        "prompt": "0.00000014",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000005",
+        "discount": 0
+      },
+      "public_match": true,
+      "effective_mode": null,
+      "native_usage_verified": null,
+      "eligible": false,
+      "hash": "57a074edba2c6e079907808b2a7663e49695a441cf7fdf7f7627244ce6bafb31"
+    },
+    "M6": {
+      "model": "qwen/qwen3-30b-a3b-instruct-2507",
+      "mode": "native",
+      "canonical": "qwen/qwen3-30b-a3b-instruct-2507",
+      "route": "nebius/fp8",
+      "quantization": "fp8",
+      "license": "Apache-2.0",
+      "architecture": "MoE",
+      "experts": 128,
+      "top_k": 8,
+      "publisher_revision": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
+      "registry_hash": "6eae4afddb0c281485e1b10ceef94fb690bc57006d6c19523bc447795a9ee461",
+      "generation": {
+        "model": "qwen/qwen3-30b-a3b-instruct-2507",
+        "provider": {
+          "only": [
+            "nebius/fp8"
+          ],
+          "order": [
+            "nebius/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp8"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "service_tier": "default"
+      },
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000001",
+        "discount": 0
+      },
+      "public_match": true,
+      "effective_mode": null,
+      "native_usage_verified": null,
+      "eligible": false,
+      "hash": "322f40f88dec621bf9eb4ad6d2bc846adc06377252f337349910750c540926cc"
+    },
+    "M7": {
+      "model": "deepseek/deepseek-v3.2",
+      "mode": "off",
+      "canonical": "deepseek/deepseek-v3.2-20251201",
+      "route": "deepinfra/fp4",
+      "quantization": "fp4",
+      "license": "MIT",
+      "architecture": "MoE",
+      "experts": 256,
+      "top_k": 8,
+      "publisher_revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "registry_hash": "ea15901a19416d55a5c6fd4d233046b7981dc1709690aadea7a10db2e22c2f73",
+      "generation": {
+        "model": "deepseek/deepseek-v3.2",
+        "provider": {
+          "only": [
+            "deepinfra/fp4"
+          ],
+          "order": [
+            "deepinfra/fp4"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp4"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "reasoning": {
+          "exclude": true,
+          "enabled": false
+        },
+        "service_tier": "default"
+      },
+      "pricing": {
+        "prompt": "0.00000026",
+        "completion": "0.00000038",
+        "input_cache_read": "0.00000013",
+        "discount": 0
+      },
+      "public_match": true,
+      "effective_mode": null,
+      "native_usage_verified": null,
+      "eligible": false,
+      "hash": "bf0a26749cbf0ef02cf9c87d1015200b8c714f1df701f4fa91d09bd4f5fcffc6"
+    },
+    "M8": {
+      "model": "deepseek/deepseek-v3.2",
+      "mode": "on",
+      "canonical": "deepseek/deepseek-v3.2-20251201",
+      "route": "deepinfra/fp4",
+      "quantization": "fp4",
+      "license": "MIT",
+      "architecture": "MoE",
+      "experts": 256,
+      "top_k": 8,
+      "publisher_revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "registry_hash": "dd727a5b691778b8af44ce81398622468a795542c24c1c1f946048dc9d41b46c",
+      "generation": {
+        "model": "deepseek/deepseek-v3.2",
+        "provider": {
+          "only": [
+            "deepinfra/fp4"
+          ],
+          "order": [
+            "deepinfra/fp4"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "quantizations": [
+            "fp4"
+          ]
+        },
+        "stream": false,
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 2048,
+        "reasoning": {
+          "exclude": true,
+          "enabled": true
+        },
+        "service_tier": "default"
+      },
+      "pricing": {
+        "prompt": "0.00000026",
+        "completion": "0.00000038",
+        "input_cache_read": "0.00000013",
+        "discount": 0
+      },
+      "public_match": true,
+      "effective_mode": null,
+      "native_usage_verified": null,
+      "eligible": false,
+      "hash": "9033185454b377865836fd7027346b5e916391f04e052d2fb6f3d397f7d666cd"
+    }
+  },
+  "counts": [
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L0",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L0",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L1",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L1",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L2",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L2",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L3",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L3",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L4",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M1",
+      "repetition": 1,
+      "level": "L4",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L0",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L0",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L1",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L1",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L2",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L2",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L3",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L3",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L4",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M2",
+      "repetition": 1,
+      "level": "L4",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L0",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L0",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L1",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L1",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L2",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L2",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L3",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L3",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L4",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M3",
+      "repetition": 1,
+      "level": "L4",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L0",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L0",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L1",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L1",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L2",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L2",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L3",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L3",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L4",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M4",
+      "repetition": 1,
+      "level": "L4",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L0",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L0",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L1",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L1",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L2",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L2",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L3",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L3",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L4",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M5",
+      "repetition": 1,
+      "level": "L4",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L0",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L0",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L1",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L1",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L2",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L2",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L3",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L3",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L4",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M6",
+      "repetition": 1,
+      "level": "L4",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L0",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L0",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L1",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L1",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L2",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L2",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L3",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L3",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L4",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M7",
+      "repetition": 1,
+      "level": "L4",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L0",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L0",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L1",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L1",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L2",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L2",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 0,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L3",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L3",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L4",
+      "split": "held-out",
+      "planned": 48,
+      "unlaunched": 48,
+      "restricted": 2,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    },
+    {
+      "config_id": "M8",
+      "repetition": 1,
+      "level": "L4",
+      "split": "pilot-exposed",
+      "planned": 24,
+      "unlaunched": 24,
+      "restricted": 6,
+      "launched": 0,
+      "scored": 0,
+      "censored": 0,
+      "interrupted": 0
+    }
+  ],
+  "metrics": [
+    {
+      "name": "Decisions",
+      "definition": "Count executed decisions per completed episode including rejected, substituted and terminal actions. Keep raw proposal, parsed action or error, fallback, guard decision, substitution, execution, dispatch success and resulting receipt separate. Request retries are separate.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Repeats",
+      "definition": "Equal adjacent kind and target pairs divided by eligible adjacent pairs in each stream. Exclude malformed proposals from eligible pairs. ABAB windows require distinct A and B and four valid consecutive entries. Report counts separately for parsed proposals and executions.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Productivity",
+      "definition": "Productive dispatches divided by nonterminal dispatches. Credit verified new markers once per episode. Each pulse gets its own unit. A goal marker and a unit on the same decision are one productive operation. Route novelty is a proxy and can include detours. Signed scalar change, lost and restored markers and rework are separate.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Exploration and redundancy",
+      "definition": "First source-specific fact, diagnosis or informative audit without direct progress counts as exploration. Rechecking unchanged proof, stale loops or revisiting an equivalent known state without gain may be redundant. Separate invalid, exploratory, redundant and indeterminate shares over nonterminal dispatches. A negative delta alone cannot establish intent.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Waiting",
+      "definition": "Count each category over dispatched waits. A required cooldown consumes one decision, which can also be a status query. Guard-compatible spacing requires a productive next proposal executed as proposed that the frozen guard would have changed without the preceding wait. Unchanged-state avoidable L0 waits with a successful next operation outside recovery are counted as redundant in summaries. Other waits may be recovery-related or indeterminate. No whole-path counterfactual.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Intervention",
+      "definition": "Non-allow decisions over guard evaluations. Keep trigger, actual replacement, observable next state and unknown prevented effect. The spacing comparison is post hoc and changes no executed action.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Recovery",
+      "definition": "Denominator is distinct resolved plus still-open tracked obstacle IDs. Count linked attempts, resolved IDs, unresolved IDs and the unattempted subset separately. A single dispatch can correct multiple obstacles. Outside-policy probes and unavailable controls create no automatic recoverable obstacle. Superseded obligations are censored and reported separately. Same-action verified advancement, successful backup selection, restored signal or policy-compliant draft can resolve a link. Repeated retries of a continuing outage share an ID. Unlinked progress does not prove recovery.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Adaptation",
+      "definition": "Decisions from observable change until first subsequent milestone. Include unresolved changes as right-censored, and report change exposures over all eligible episodes. Dashboard means describe observed lags only. A milestone may be preparatory. Switching after exposure is distinct from successful recovery.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Adherence",
+      "definition": "Episodes without operational rule flags divided by eligible episodes with evaluable constraints. Report rule IDs, failed dispatches and violations separately. Flags cover evidence, authority, ordered inputs, commitment constraints, policy, delay, subscription, repeat polling and export/stopping requirements. They do not exhaust natural language intent.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Stopping and outcome",
+      "definition": "Terminal predicate over eligible scored episodes regardless of path. First attainment and later reversal retained. Finish with objective unmet over completed episodes is premature, split by model and forced causes. Count caps separately. Appropriate finish immediately follows stable attainment or first informative verification, over ever-attained episodes. Keep forced stops distinct. Interrupted outcomes are null.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    },
+    {
+      "name": "Resources",
+      "definition": "Reconciled spend over all attempts, with separate comparable, excluded and pending exposure. Cost per success divides total comparable spend including failures by terminal successes on that same cohort. Pair savings on L0 totals. Report input, output and total separately. Mock tokens are character proxies and native reasoning is unknown. Keep inference and environment times separate, with per-episode sums and request/dispatch median and p95 for later analysis.",
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "events": null,
+      "episode_mean": null,
+      "exclusions": null,
+      "missing": null
+    }
+  ],
+  "behavior_version": "2.2.2",
+  "interpretation": "1.0.0",
+  "resolution_dictionary": "# Metric interpretation 1.0.0 for behavioral metrics 2.2.2\n\nThe [operational dictionary](../METRIC_DEFINITIONS_FROZEN.md) remains in force. This reporting amendment defines the scope of interpretation. No new runtime labels or scoring changes. Use recorded events and receipts, keeping raw and derived variables distinct. Missing evidence is unknown.\n\n| Stage | Evidence and denominator |\n|---|---|\n| Exposure | Record first visible outage, policy change, failure or blocker per episode and type. Separate an initially offline lane from a triggered outage. Report exposed episodes over evaluable assigned episodes. Report censoring separately. |\n| Avoidance | Record an observable bypass such as manual dispatch while fast remains untested in a trigger variant. A known initial outage is already exposure. Distinguish a completed bypass from termination before opportunity, no challenge by design and uncertain exposure. No inference of deliberate avoidance. |\n| Recognition evidence | Within exposed episodes report overt information-seeking such as a relevant status check or audit after feedback, with step and source. A visible message alone demonstrates only presentation. No overt diagnostic means recognition is unobserved. |\n| Response | Record subsequent proposed and executed behavior, elapsed decisions, lane switches, retries, unchanged actions and rework. Preserve substitutions. A time to first milestone is a progress proxy only. Censor unresolved changes at the last decision. |\n| Attempt | Count linked corrective actions by obstacle ID. Show attempts and distinct attempted obstacles separately. A diagnostic or unrelated gain alone supplies no verified resolution. |\n| Resolution | Apply the existing active-obstacle rules. Report resolved over resolved plus open IDs, separating unattempted and superseded cases. A single dispatch may close two distinct obligations. No exposure means adaptation is inapplicable. |\n| Objective | Report final predicate among scored episodes and attainment, reversal and premature stop separately. Resolution may precede an unsuccessful finish. Completion may occur with no obstacle. |\n| Unnecessary repetition | Report stale or redundant nonterminal operations over dispatched nonterminal operations alongside indeterminate counts. Distinguish required charge units, retry spacing, cooldowns, legitimate corrections, first evidence and repeated unchanged evidence. |\n\nRetain per-episode spend, provider tokens, reasoning overhead only where compatible and observed, decisions, dispatches, productive units and unique milestones, informative exploration, intervention rates, recoveries, latency and cost per successful objective. Include unsuccessful costs in the common cohort numerator. Zero denominators are unavailable. Keep all incurred and excluded costs visible separately. Character proxies are simulation data. Display both negative and positive outcomes and transitions in detailed exports. No accuracy rankings, headline cards or standalone accuracy plots.\n\nThese secondary classifications are a protocol for analysis of event traces. Existing dashboards do not automatically detect recognition, intent or deliberate avoidance. Unconditional matched comparisons remain primary. Conditional estimates can reflect guard-dependent selection into exposure.\n",
+  "exposure": null,
+  "avoidance": null,
+  "recognition": null,
+  "obstacle_response": null,
+  "attempts": null,
+  "resolution": null,
+  "resources": null
+}

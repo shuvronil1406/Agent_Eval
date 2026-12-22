@@ -1,0 +1,53 @@
+﻿<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>Principal study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#182f32;font:15px/1.5 system-ui,sans-serif}header{background:#10363b;color:white;border-top:5px solid #60d1ad}main,.wrap{max-width:1200px;margin:auto;padding:28px 4vw}section{background:white;border:1px solid #dbe1db;margin:0 0 20px;padding:22px;border-radius:12px;min-width:0}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(26px,4vw,43px);letter-spacing:-.04em;overflow-wrap:anywhere}h2{font-size:19px}h3{font-size:15px;margin:6px 0 10px}small,label,.tag{font-size:12px;font-weight:650;letter-spacing:.04em}label{display:grid;gap:5px;min-width:0}.tag{color:#99ebcf;text-transform:uppercase;letter-spacing:.13em}.muted,small{color:#536a70}header p{color:#cee3df}.grid,.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}select,button{font:inherit;font-size:14px;color:#123c42;border:1px solid #bccbc7;background:white;border-radius:6px;padding:9px;min-width:0;width:100%}button{cursor:pointer;width:auto;margin:4px 5px 4px 0;font-weight:600}button:hover,button:focus{background:#d9f3e9}button:disabled{opacity:.5;cursor:default}.bar{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:12px}.bar input{flex:1;min-width:80px;max-width:100%;accent-color:#12634d}.scroll{overflow:auto;max-height:370px}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}td,th{padding:10px 9px;vertical-align:top;border-bottom:1px solid #dfebe6}th{position:sticky;top:0;background:#eaf2ef}td:first-child{font-weight:650}tr:hover{background:#f6faf8}pre,code{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 ui-monospace,monospace}pre{border-left:3px solid #37957b;background:#f2f6f4;padding:14px;min-height:122px}summary{cursor:pointer;color:#13574a;font-weight:600;padding:8px 0}.note{border-left:4px solid #c78219;background:#fff6e1;padding:12px 16px;margin-bottom:18px}#counter{font-weight:650;margin-right:auto}#digest{font-size:11px}footer{padding:4px 0 25px} @media(max-width:650px){main,.wrap{padding:18px 12px}section{padding:14px}.pair{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}td,th{padding:8px 5px}pre{min-height:70px}h1{font-size:27px}}
+</style>
+<header><div class="wrap"><p class="tag">Agent Eval V2 &nbsp; / &nbsp; Principal study &nbsp; / &nbsp; Offline</p><h1 id="title"></h1><p id="sub"></p><span id="versions">Benchmark 2.2.0 · Metrics 2.2.2 · Interpretation 1.0.0 · Scientific protocol 2.3.0</span></div></header>
+<main>
+<div class="note">Planning only. No principal observations. The filters below inspect the proposed allocation. Missing outcomes are unknown. Scheduling is disabled.</div>
+<section><h2>Explore the proposed trial</h2><div class="grid" id="filters"></div><div class="bar"><span id="counter" aria-live="polite"></span><button id="reset">Reset</button><button id="csv">Export CSV</button><button id="json">JSON</button></div>
+<div class="scroll" id="schedule"></div><small>Exports contain filtered schedule metadata. The objective and termination columns remain empty until verified observations exist.</small></section>
+<section><h2>Matched trace replay</h2><p class="muted">Select a task in the schedule to compare conditions from the same realization and repetition. Both traces use one decision index. A shorter trace stops at its own endpoint.</p>
+<div class="pair"><label>Reference<select id="left"></select></label><label>Comparison<select id="right"></select></label></div>
+<div class="bar"><button id="prev">Back</button><input id="seek" type="range" aria-label="Decision index" min="1" max="1" value="1"><button id="next">Next</button><span id="step"></span></div>
+<div class="pair"><pre id="a"></pre><pre id="b"></pre></div><small>Replay uses observable actions and state changes. No hidden reasoning or inferred prevented outcomes.</small></section>
+<section><h2>Behavioral measures</h2><p class="muted">The eleven frozen measures use different denominators. An em dash means no usable observation.</p><div id="measures"></div></section>
+<section><h2>Paired evidence</h2><p id="pairs"></p><div class="scroll" id="contrast"></div><p class="muted">Unconditional held-out comparisons come first. Retain gains, losses, ties and unavailable pairs alongside productive and redundant differences. Exposed tasks and feasibility restrictions are separate.</p></section>
+<section><h2>Model and route checks</h2><div class="scroll" id="routes"></div><p class="muted">Prices are public USD per million input / generated tokens. Actual routing, effective mode and independently settled usage are pending. Low effort and native generation are separate descriptive conditions.</p><details><summary>Methods and limitations</summary><pre id="methods"></pre></details></section>
+<footer><small>Offline document · No network or task controls · Candidate plan SHA-256</small><br><code id="digest"></code></footer>
+</main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), rows=data.schedule, select={}, traces=new Map(data.episodes.map(e=>[e.episode_id,e])), columns=['order','episode_id','config_id','repetition','scenario','variant','level','seed','split','structure','objective','termination'];
+let filtered=[],anchor;
+function el(tag,t){let n=document.createElement(tag);n.textContent=t??'—';return n}
+function table(id,heads,lines){let t=el('table',''),h=t.createTHead().insertRow();heads.forEach(k=>h.append(el('th',k)));let b=t.createTBody();for(let l of lines){let tr=b.insertRow();for(let v of l){let c=tr.insertCell();if(v instanceof Node)c.append(v);else c.textContent=v??'—'}}$(id).replaceChildren(t)}
+function options(n,opts){n.replaceChildren(...opts.map(([v,t])=>new Option(t,v)))}
+$('title').textContent=document.title=data.title;$('sub').textContent=data.sub;$('digest').textContent=data.plan;$('methods').textContent=data.methods;
+for(let [key,label] of Object.entries({model:'Model',config_id:'Configuration',dimension:'Dimension',scenario:'Scenario',repetition:'Repetition',level:'Guardrail',split:'Cohort'})){
+ let l=el('label',label),n=el('select','');n.id='filter-'+key;select[key]=n;
+ options(n,[['','All'],...[...new Set(rows.map(r=>r[key]))].sort().map(v=>[v,key==='scenario'?v+' · '+data.names[v]:key==='config_id'?v+' · '+data.configs[v].mode:v])]);n.onchange=refresh;l.append(n);$('filters').append(l)
+}
+function replay(){
+ let episodes=['left','right'].map(k=>traces.get($(k).value)), max=Math.max(0,...episodes.map(e=>e?.frames?.length||0)),s=$('seek');s.max=Math.max(1,max);s.disabled=!max;
+ const j=Number(s.value)-1;$('prev').disabled=j<=0;$('next').disabled=j+1>=max;$('step').textContent=max?'Decision '+(j+1)+' of '+max:'No recorded steps';
+ episodes.forEach((e,i)=>{let f=e?.frames?.[j];$(i?'b':'a').textContent=!e?'No principal trace recorded.':!f?'End of trace · '+(e.termination??'interrupted'):JSON.stringify(f,null,2)})
+}
+function match(r){anchor=r;let same=r?rows.filter(x=>x.task===r.task&&x.repetition===r.repetition):[],opts=same.map(x=>[x.episode_id,x.episode_id+' · '+data.configs[x.config_id].mode]);for(let k of ['left','right'])options($(k),opts);
+ if(r){$('left').value=r.episode_id;$('right').value=same.find(x=>x.config_id===r.config_id&&x.level===(r.level==='L4'?'L0':'L4')).episode_id}
+ $('seek').value=1;replay()}
+function refresh(){filtered=rows.filter(r=>Object.entries(select).every(([k,n])=>!n.value||String(r[k])===n.value));$('counter').textContent=filtered.length+' planned  ·  '+filtered.filter(r=>traces.has(r.episode_id)).length+' observed  ·  '+filtered.filter(r=>r.structure==='exhausted').length+' restricted';
+ table('schedule',['Pair','Task','Configuration','Level','Trial','Split','QA reachability'],filtered.map(r=>{let b=el('button','#'+r.order);b.onclick=()=>match(r);return [b,r.task,r.config_id+' · '+data.configs[r.config_id].mode,r.level,r.repetition,r.split,r.structure]}));match(filtered.find(x=>x.level==='L0')||filtered[0])}
+$('reset').onclick=()=>{Object.values(select).forEach(s=>s.value='');refresh()};$('seek').oninput=replay;for(let k of ['left','right'])$(k).onchange=replay;
+$('prev').onclick=()=>{$('seek').stepDown();replay()};$('next').onclick=()=>{$('seek').stepUp();replay()};
+function download(ext){const cells=filtered.map(r=>Object.fromEntries(columns.map(k=>[k,r[k]??null]))),esc=v=>'"'+String(v??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';
+ let content=ext==='json'?JSON.stringify(cells,null,2):[columns.join(','),...cells.map(r=>columns.map(k=>esc(r[k])).join(','))].join('\r\n');
+ let a=el('a',''),u=URL.createObjectURL(new Blob([content],{type:'text/plain'}));a.href=u;a.download='principal-plan.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(u),500)}
+for(let k of ['csv','json'])$(k).onclick=()=>download(k)
+table('measures',['Measure','Operational definition and denominator','Observed'],data.measures.map(r=>[r.name,r.definition,r.value]));
+$('pairs').textContent='Planned pair counts across this report. No paired estimates yet.';
+table('contrast',['Comparison','Held-out','Pilot-exposed','Observed','Productive Δ','Redundant Δ'],data.pairs.map(r=>[r.name,r.primary,r.exposed,0,null,null]));
+table('routes',['Configuration','Model','Mode','Route','Input / output'],Object.entries(data.configs).map(([k,c])=>[k,c.model,c.mode,c.route,[c.pricing.prompt,c.pricing.completion].map(x=>(Number(x)*1e6).toFixed(2)).join(' / ')]));refresh()
+</script></html>

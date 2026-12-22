@@ -1,0 +1,110 @@
+[
+  {
+    "report": "comparison",
+    "width": 390,
+    "planned": 2880,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "comparison",
+    "width": 1366,
+    "planned": 2880,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "deepseek-v3.2",
+    "width": 390,
+    "planned": 720,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "deepseek-v3.2",
+    "width": 1366,
+    "planned": 720,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "gemma-4-26b-a4b-it",
+    "width": 390,
+    "planned": 720,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "gemma-4-26b-a4b-it",
+    "width": 1366,
+    "planned": 720,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "gpt-oss-20b",
+    "width": 390,
+    "planned": 360,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "gpt-oss-20b",
+    "width": 1366,
+    "planned": 360,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "qwen3-30b-a3b-instruct-2507",
+    "width": 390,
+    "planned": 360,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "qwen3-30b-a3b-instruct-2507",
+    "width": 1366,
+    "planned": 360,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "qwen3.5-35b-a3b",
+    "width": 390,
+    "planned": 720,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  },
+  {
+    "report": "qwen3.5-35b-a3b",
+    "width": 1366,
+    "planned": 720,
+    "offline": true,
+    "synthetic_replay_only": true,
+    "filters": true,
+    "hashes": true
+  }
+]

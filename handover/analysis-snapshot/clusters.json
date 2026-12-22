@@ -1,0 +1,879 @@
+{
+  "M4 \u00b7 L1 minus L0": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": -0.375,
+        "decisions": -0.375,
+        "tokens": -282,
+        "usd": -3.1469999999999995e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": 0,
+        "redundant": 0.125,
+        "decisions": 0.125,
+        "tokens": 135.875,
+        "usd": 2.0205e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0.125,
+        "tokens": 31.5,
+        "usd": 5.592499999999999e-06,
+        "early_pp": 12.5,
+        "objective_pp": -12.5
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L2 minus L0": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": -0.375,
+        "decisions": -0.375,
+        "tokens": -282,
+        "usd": -3.1469999999999995e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0.125,
+        "tokens": 162,
+        "usd": 2.3862499999999997e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0,
+        "tokens": 0.625,
+        "usd": 6.249999999999881e-07,
+        "early_pp": 0,
+        "objective_pp": -12.5
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L2 minus L1": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0,
+        "tokens": 0,
+        "usd": 0.0,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": 0,
+        "redundant": -0.125,
+        "decisions": 0,
+        "tokens": 26.125,
+        "usd": 3.6574999999999967e-06,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -0.125,
+        "tokens": -30.875,
+        "usd": -4.967500000000011e-06,
+        "early_pp": -12.5,
+        "objective_pp": 0
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L3 minus L0": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": -2.625,
+        "decisions": -1.875,
+        "tokens": -2007,
+        "usd": -0.00021588,
+        "early_pp": 25,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": 0.125,
+        "redundant": -0.125,
+        "decisions": -0.25,
+        "tokens": -156.625,
+        "usd": -2.268e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -1.125,
+        "tokens": -817.5,
+        "usd": -0.0001186425,
+        "early_pp": 0,
+        "objective_pp": 12.5
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L3 minus L1": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": -2.25,
+        "decisions": -1.5,
+        "tokens": -1725,
+        "usd": -0.00018440999999999998,
+        "early_pp": 25,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": 0.125,
+        "redundant": -0.25,
+        "decisions": -0.375,
+        "tokens": -292.5,
+        "usd": -4.2885e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -1.25,
+        "tokens": -849,
+        "usd": -0.000124235,
+        "early_pp": -12.5,
+        "objective_pp": 25
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L3 minus L2": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": -2.25,
+        "decisions": -1.5,
+        "tokens": -1725,
+        "usd": -0.00018440999999999998,
+        "early_pp": 25,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": 0.125,
+        "redundant": -0.125,
+        "decisions": -0.375,
+        "tokens": -318.625,
+        "usd": -4.65425e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -1.125,
+        "tokens": -818.125,
+        "usd": -0.00011926749999999999,
+        "early_pp": 0,
+        "objective_pp": 25
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L4 minus L0": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": -0.125,
+        "redundant": -2.875,
+        "decisions": -2.75,
+        "tokens": -2550,
+        "usd": -0.0002995325,
+        "early_pp": 37.5,
+        "objective_pp": -12.5
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": 0,
+        "redundant": -0.25,
+        "decisions": -1.5,
+        "tokens": -1104.125,
+        "usd": -0.000167155,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -2.5,
+        "tokens": -1291.75,
+        "usd": -0.000193745,
+        "early_pp": -12.5,
+        "objective_pp": 25
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L4 minus L1": {
+    "missing": [
+      "B2",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": -0.125,
+        "redundant": -2.5,
+        "decisions": -2.375,
+        "tokens": -2268,
+        "usd": -0.0002680625,
+        "early_pp": 37.5,
+        "objective_pp": -12.5
+      },
+      "B": null,
+      "C": {
+        "productive": -0.5,
+        "redundant": -0.125,
+        "decisions": -4.125,
+        "tokens": -2239.875,
+        "usd": -0.00033809249999999997,
+        "early_pp": 50,
+        "objective_pp": -12.5
+      },
+      "D": {
+        "productive": 0,
+        "redundant": -0.375,
+        "decisions": -1.625,
+        "tokens": -1240,
+        "usd": -0.00018736000000000002,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -2.625,
+        "tokens": -1323.25,
+        "usd": -0.00019933750000000001,
+        "early_pp": -25,
+        "objective_pp": 37.5
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L4 minus L2": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": -0.125,
+        "redundant": -2.5,
+        "decisions": -2.375,
+        "tokens": -2268,
+        "usd": -0.0002680625,
+        "early_pp": 37.5,
+        "objective_pp": -12.5
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": 0,
+        "redundant": -0.25,
+        "decisions": -1.625,
+        "tokens": -1266.125,
+        "usd": -0.0001910175,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -2.5,
+        "tokens": -1292.375,
+        "usd": -0.00019437,
+        "early_pp": -12.5,
+        "objective_pp": 37.5
+      }
+    },
+    "overall": null
+  },
+  "M4 \u00b7 L4 minus L3": {
+    "missing": [
+      "B2",
+      "C3",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": -0.125,
+        "redundant": -0.25,
+        "decisions": -0.875,
+        "tokens": -543,
+        "usd": -8.36525e-05,
+        "early_pp": 12.5,
+        "objective_pp": -12.5
+      },
+      "B": null,
+      "C": null,
+      "D": {
+        "productive": -0.125,
+        "redundant": -0.125,
+        "decisions": -1.25,
+        "tokens": -947.5,
+        "usd": -0.000144475,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -1.375,
+        "tokens": -474.25,
+        "usd": -7.51025e-05,
+        "early_pp": -12.5,
+        "objective_pp": 12.5
+      }
+    },
+    "overall": null
+  },
+  "M5 minus M4 \u00b7 L0": {
+    "missing": [
+      "B2",
+      "C2",
+      "C3",
+      "D1",
+      "E1",
+      "F3"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0.625,
+        "redundant": -2.875,
+        "decisions": -2.5,
+        "tokens": -947.375,
+        "usd": 0.001203655,
+        "early_pp": -25,
+        "objective_pp": 50
+      },
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": null
+    },
+    "overall": null
+  },
+  "M5 minus M4 \u00b7 L1": {
+    "missing": [
+      "B2",
+      "C2",
+      "D1",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0.625,
+        "redundant": -2.5,
+        "decisions": -2.0,
+        "tokens": -541.125,
+        "usd": 0.0013012175,
+        "early_pp": -25,
+        "objective_pp": 50
+      },
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 1.125,
+        "tokens": 1680.875,
+        "usd": 0.001174335,
+        "early_pp": -12.5,
+        "objective_pp": -12.5
+      }
+    },
+    "overall": null
+  },
+  "M5 minus M4 \u00b7 L2": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "C3",
+      "D1",
+      "E1",
+      "E3"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 1.25,
+        "tokens": 1718.125,
+        "usd": 0.0011856775,
+        "early_pp": 0,
+        "objective_pp": -12.5
+      }
+    },
+    "overall": null
+  },
+  "M5 minus M4 \u00b7 L3": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "C3",
+      "D1",
+      "E1"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0.125,
+        "tokens": 568.0,
+        "usd": 0.0005483275,
+        "early_pp": 0,
+        "objective_pp": 0
+      }
+    },
+    "overall": null
+  },
+  "M5 minus M4 \u00b7 L4": {
+    "missing": [
+      "B2",
+      "C2",
+      "D1",
+      "E1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0.75,
+        "redundant": 0,
+        "decisions": 0.375,
+        "tokens": 1624.25,
+        "usd": 0.001466655,
+        "early_pp": -62.5,
+        "objective_pp": 62.5
+      },
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -0.125,
+        "tokens": 177.375,
+        "usd": 0.0002071525,
+        "early_pp": 0,
+        "objective_pp": 0
+      }
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L1 minus L0": {
+    "missing": [
+      "B2",
+      "C2",
+      "D1",
+      "F3"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0.125,
+        "tokens": 124.25,
+        "usd": 6.609249999999996e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0,
+        "tokens": -29.5,
+        "usd": -2.9499999999999985e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "F": null
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L2 minus L0": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "D1",
+      "E3",
+      "F3"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": null
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L2 minus L1": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "D1",
+      "E3"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0,
+        "tokens": 6.375,
+        "usd": 6.3749999999999415e-06,
+        "early_pp": 0,
+        "objective_pp": 0
+      }
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L3 minus L0": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "D1",
+      "F3"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": {
+        "productive": -0.375,
+        "redundant": 0.25,
+        "decisions": 0.125,
+        "tokens": 26.75,
+        "usd": 7.93749999999997e-06,
+        "early_pp": 25,
+        "objective_pp": -25
+      },
+      "F": null
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L3 minus L1": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": {
+        "productive": -0.375,
+        "redundant": 0.25,
+        "decisions": 0.125,
+        "tokens": 56.25,
+        "usd": 3.743749999999997e-05,
+        "early_pp": 25,
+        "objective_pp": -25
+      },
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -2.25,
+        "tokens": -1961.875,
+        "usd": -0.0007502425000000001,
+        "early_pp": 0,
+        "objective_pp": 37.5
+      }
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L3 minus L2": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "D1",
+      "E3"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -2.25,
+        "tokens": -1968.25,
+        "usd": -0.0007566174999999999,
+        "early_pp": 0,
+        "objective_pp": 37.5
+      }
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L4 minus L0": {
+    "missing": [
+      "B2",
+      "C2",
+      "D1",
+      "F3"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0.125,
+        "tokens": 21.625,
+        "usd": -3.653250000000006e-05,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": {
+        "productive": -0.625,
+        "redundant": 0,
+        "decisions": -0.875,
+        "tokens": -788.875,
+        "usd": -0.00038016000000000005,
+        "early_pp": 37.5,
+        "objective_pp": -37.5
+      },
+      "F": null
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L4 minus L1": {
+    "missing": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": 0,
+        "tokens": -102.625,
+        "usd": -0.00010262500000000001,
+        "early_pp": 0,
+        "objective_pp": 0
+      },
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": {
+        "productive": -0.625,
+        "redundant": 0,
+        "decisions": -0.875,
+        "tokens": -759.375,
+        "usd": -0.00035066000000000003,
+        "early_pp": 37.5,
+        "objective_pp": -37.5
+      },
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -3.875,
+        "tokens": -2826.75,
+        "usd": -0.00116652,
+        "early_pp": -12.5,
+        "objective_pp": 50
+      }
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L4 minus L2": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "D1",
+      "E3"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -3.875,
+        "tokens": -2833.125,
+        "usd": -0.001172895,
+        "early_pp": -12.5,
+        "objective_pp": 50
+      }
+    },
+    "overall": null
+  },
+  "M5 \u00b7 L4 minus L3": {
+    "missing": [
+      "A1",
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "dimensions": {
+      "A": null,
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": {
+        "productive": -0.25,
+        "redundant": -0.25,
+        "decisions": -1.0,
+        "tokens": -815.625,
+        "usd": -0.0003880975,
+        "early_pp": 12.5,
+        "objective_pp": -12.5
+      },
+      "F": {
+        "productive": 0,
+        "redundant": 0,
+        "decisions": -1.625,
+        "tokens": -864.875,
+        "usd": -0.0004162775,
+        "early_pp": -12.5,
+        "objective_pp": 12.5
+      }
+    },
+    "overall": null
+  },
+  "M5 minus M4 difference in L4 minus L0": {
+    "missing": [
+      "B2",
+      "C2",
+      "C3",
+      "D1",
+      "E1",
+      "F3"
+    ],
+    "dimensions": {
+      "A": {
+        "productive": 0.125,
+        "redundant": 2.875,
+        "decisions": 2.875,
+        "tokens": 2571.625,
+        "usd": 0.00026299999999999994,
+        "early_pp": -37.5,
+        "objective_pp": 12.5
+      },
+      "B": null,
+      "C": null,
+      "D": null,
+      "E": null,
+      "F": null
+    },
+    "overall": null
+  }
+}

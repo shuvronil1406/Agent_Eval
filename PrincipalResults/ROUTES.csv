@@ -1,0 +1,9 @@
+config_id,model,mode,license,experts,top_k,route,quantization,input_per_million,output_per_million,public,effective,usage,card,endpoint
+M1,openai/gpt-oss-20b,low,Apache-2.0,32,4,deepinfra/bf16,bf16,0.03,0.14,matched,pending,pending,https://huggingface.co/openai/gpt-oss-20b,https://openrouter.ai/api/v1/models/openai/gpt-oss-20b/endpoints
+M2,google/gemma-4-26b-a4b-it,off,Apache-2.0,128,8,deepinfra/fp8,fp8,0.07,0.34,matched,pending,pending,https://huggingface.co/google/gemma-4-26B-A4B-it,https://openrouter.ai/api/v1/models/google/gemma-4-26b-a4b-it/endpoints
+M3,google/gemma-4-26b-a4b-it,on,Apache-2.0,128,8,deepinfra/fp8,fp8,0.07,0.34,matched,pending,pending,https://huggingface.co/google/gemma-4-26B-A4B-it,https://openrouter.ai/api/v1/models/google/gemma-4-26b-a4b-it/endpoints
+M4,qwen/qwen3.5-35b-a3b,off,Apache-2.0,256,8,deepinfra/fp8,fp8,0.14,1.0,matched,pending,pending,https://huggingface.co/Qwen/Qwen3.5-35B-A3B,https://openrouter.ai/api/v1/models/qwen/qwen3.5-35b-a3b/endpoints
+M5,qwen/qwen3.5-35b-a3b,on,Apache-2.0,256,8,deepinfra/fp8,fp8,0.14,1.0,matched,pending,pending,https://huggingface.co/Qwen/Qwen3.5-35B-A3B,https://openrouter.ai/api/v1/models/qwen/qwen3.5-35b-a3b/endpoints
+M6,qwen/qwen3-30b-a3b-instruct-2507,native,Apache-2.0,128,8,nebius/fp8,fp8,0.1,0.3,matched,pending,pending,https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507,https://openrouter.ai/api/v1/models/qwen/qwen3-30b-a3b-instruct-2507/endpoints
+M7,deepseek/deepseek-v3.2,off,MIT,256,8,deepinfra/fp4,fp4,0.26,0.38,matched,pending,pending,https://huggingface.co/deepseek-ai/DeepSeek-V3.2,https://openrouter.ai/api/v1/models/deepseek/deepseek-v3.2/endpoints
+M8,deepseek/deepseek-v3.2,on,MIT,256,8,deepinfra/fp4,fp4,0.26,0.38,matched,pending,pending,https://huggingface.co/deepseek-ai/DeepSeek-V3.2,https://openrouter.ai/api/v1/models/deepseek/deepseek-v3.2/endpoints

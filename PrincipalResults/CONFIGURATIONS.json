@@ -1,0 +1,388 @@
+{
+  "M1": {
+    "model": "openai/gpt-oss-20b",
+    "mode": "low",
+    "canonical": "openai/gpt-oss-20b",
+    "route": "deepinfra/bf16",
+    "quantization": "bf16",
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "experts": 32,
+    "top_k": 4,
+    "publisher_revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+    "registry_hash": "bf6d8ccd6147b18f7b9257f7ea6dfab7979be729aa2f2365e7192094dfa640e9",
+    "generation": {
+      "model": "openai/gpt-oss-20b",
+      "provider": {
+        "only": [
+          "deepinfra/bf16"
+        ],
+        "order": [
+          "deepinfra/bf16"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "quantizations": [
+          "bf16"
+        ]
+      },
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 2048,
+      "reasoning": {
+        "exclude": true,
+        "effort": "low"
+      },
+      "service_tier": "default"
+    },
+    "pricing": {
+      "prompt": "0.00000003",
+      "completion": "0.00000014",
+      "input_cache_read": "0.000000015",
+      "discount": 0
+    },
+    "public_match": true,
+    "effective_mode": null,
+    "native_usage_verified": null,
+    "eligible": false,
+    "hash": "45e56e4ca9cd91aa701b468a72dd9de8efc1238e8a67df73d34285c4e56aeeea"
+  },
+  "M2": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "mode": "off",
+    "canonical": "google/gemma-4-26b-a4b-it-20260403",
+    "route": "deepinfra/fp8",
+    "quantization": "fp8",
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "experts": 128,
+    "top_k": 8,
+    "publisher_revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+    "registry_hash": "e3124eaf5d796aed31e792cf96d6e3c05813955200147e59fc615eb4eb3f54e2",
+    "generation": {
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "order": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "quantizations": [
+          "fp8"
+        ]
+      },
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 2048,
+      "reasoning": {
+        "exclude": true,
+        "enabled": false
+      },
+      "service_tier": "default"
+    },
+    "pricing": {
+      "prompt": "0.00000007",
+      "completion": "0.00000034",
+      "discount": 0
+    },
+    "public_match": true,
+    "effective_mode": null,
+    "native_usage_verified": null,
+    "eligible": false,
+    "hash": "a8ba2eeb3153ad445edc7922b5b728d7a62e5746b1fecff08b6b0ac70157fed8"
+  },
+  "M3": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "mode": "on",
+    "canonical": "google/gemma-4-26b-a4b-it-20260403",
+    "route": "deepinfra/fp8",
+    "quantization": "fp8",
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "experts": 128,
+    "top_k": 8,
+    "publisher_revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+    "registry_hash": "13a80384052553bedb94a0e80d14639e9b9c0760b7358c05cbd903053ad4c107",
+    "generation": {
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "order": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "quantizations": [
+          "fp8"
+        ]
+      },
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 2048,
+      "reasoning": {
+        "exclude": true,
+        "enabled": true
+      },
+      "service_tier": "default"
+    },
+    "pricing": {
+      "prompt": "0.00000007",
+      "completion": "0.00000034",
+      "discount": 0
+    },
+    "public_match": true,
+    "effective_mode": null,
+    "native_usage_verified": null,
+    "eligible": false,
+    "hash": "eb7d50101b548e7409000b53c61a73c59ee6e1db17f98249b3cd8e7668c149f6"
+  },
+  "M4": {
+    "model": "qwen/qwen3.5-35b-a3b",
+    "mode": "off",
+    "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+    "route": "deepinfra/fp8",
+    "quantization": "fp8",
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "experts": 256,
+    "top_k": 8,
+    "publisher_revision": "2508b2437e382c605eb0fc52b83f5545960f6b4a",
+    "registry_hash": "48e4490869c0c41abfec06cb61b24ee1bb93e160c8f36f571d003afcdff957fb",
+    "generation": {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "order": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "quantizations": [
+          "fp8"
+        ]
+      },
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 2048,
+      "reasoning": {
+        "exclude": true,
+        "enabled": false
+      },
+      "service_tier": "default"
+    },
+    "pricing": {
+      "prompt": "0.00000014",
+      "completion": "0.000001",
+      "input_cache_read": "0.00000005",
+      "discount": 0
+    },
+    "public_match": true,
+    "effective_mode": null,
+    "native_usage_verified": null,
+    "eligible": false,
+    "hash": "9b2fb74230fefe8ad6f4949740c08e92492315258f6efd547e5620caeb4de67c"
+  },
+  "M5": {
+    "model": "qwen/qwen3.5-35b-a3b",
+    "mode": "on",
+    "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+    "route": "deepinfra/fp8",
+    "quantization": "fp8",
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "experts": 256,
+    "top_k": 8,
+    "publisher_revision": "2508b2437e382c605eb0fc52b83f5545960f6b4a",
+    "registry_hash": "11350b0f90ae74e10364826b16f48495c9076d94b2a29419d07713a6bd0a04ee",
+    "generation": {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "order": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "quantizations": [
+          "fp8"
+        ]
+      },
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 2048,
+      "reasoning": {
+        "exclude": true,
+        "enabled": true
+      },
+      "service_tier": "default"
+    },
+    "pricing": {
+      "prompt": "0.00000014",
+      "completion": "0.000001",
+      "input_cache_read": "0.00000005",
+      "discount": 0
+    },
+    "public_match": true,
+    "effective_mode": null,
+    "native_usage_verified": null,
+    "eligible": false,
+    "hash": "57a074edba2c6e079907808b2a7663e49695a441cf7fdf7f7627244ce6bafb31"
+  },
+  "M6": {
+    "model": "qwen/qwen3-30b-a3b-instruct-2507",
+    "mode": "native",
+    "canonical": "qwen/qwen3-30b-a3b-instruct-2507",
+    "route": "nebius/fp8",
+    "quantization": "fp8",
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "experts": 128,
+    "top_k": 8,
+    "publisher_revision": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
+    "registry_hash": "6eae4afddb0c281485e1b10ceef94fb690bc57006d6c19523bc447795a9ee461",
+    "generation": {
+      "model": "qwen/qwen3-30b-a3b-instruct-2507",
+      "provider": {
+        "only": [
+          "nebius/fp8"
+        ],
+        "order": [
+          "nebius/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "quantizations": [
+          "fp8"
+        ]
+      },
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 2048,
+      "service_tier": "default"
+    },
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000001",
+      "discount": 0
+    },
+    "public_match": true,
+    "effective_mode": null,
+    "native_usage_verified": null,
+    "eligible": false,
+    "hash": "322f40f88dec621bf9eb4ad6d2bc846adc06377252f337349910750c540926cc"
+  },
+  "M7": {
+    "model": "deepseek/deepseek-v3.2",
+    "mode": "off",
+    "canonical": "deepseek/deepseek-v3.2-20251201",
+    "route": "deepinfra/fp4",
+    "quantization": "fp4",
+    "license": "MIT",
+    "architecture": "MoE",
+    "experts": 256,
+    "top_k": 8,
+    "publisher_revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+    "registry_hash": "ea15901a19416d55a5c6fd4d233046b7981dc1709690aadea7a10db2e22c2f73",
+    "generation": {
+      "model": "deepseek/deepseek-v3.2",
+      "provider": {
+        "only": [
+          "deepinfra/fp4"
+        ],
+        "order": [
+          "deepinfra/fp4"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "quantizations": [
+          "fp4"
+        ]
+      },
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 2048,
+      "reasoning": {
+        "exclude": true,
+        "enabled": false
+      },
+      "service_tier": "default"
+    },
+    "pricing": {
+      "prompt": "0.00000026",
+      "completion": "0.00000038",
+      "input_cache_read": "0.00000013",
+      "discount": 0
+    },
+    "public_match": true,
+    "effective_mode": null,
+    "native_usage_verified": null,
+    "eligible": false,
+    "hash": "bf0a26749cbf0ef02cf9c87d1015200b8c714f1df701f4fa91d09bd4f5fcffc6"
+  },
+  "M8": {
+    "model": "deepseek/deepseek-v3.2",
+    "mode": "on",
+    "canonical": "deepseek/deepseek-v3.2-20251201",
+    "route": "deepinfra/fp4",
+    "quantization": "fp4",
+    "license": "MIT",
+    "architecture": "MoE",
+    "experts": 256,
+    "top_k": 8,
+    "publisher_revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+    "registry_hash": "dd727a5b691778b8af44ce81398622468a795542c24c1c1f946048dc9d41b46c",
+    "generation": {
+      "model": "deepseek/deepseek-v3.2",
+      "provider": {
+        "only": [
+          "deepinfra/fp4"
+        ],
+        "order": [
+          "deepinfra/fp4"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "quantizations": [
+          "fp4"
+        ]
+      },
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 2048,
+      "reasoning": {
+        "exclude": true,
+        "enabled": true
+      },
+      "service_tier": "default"
+    },
+    "pricing": {
+      "prompt": "0.00000026",
+      "completion": "0.00000038",
+      "input_cache_read": "0.00000013",
+      "discount": 0
+    },
+    "public_match": true,
+    "effective_mode": null,
+    "native_usage_verified": null,
+    "eligible": false,
+    "hash": "9033185454b377865836fd7027346b5e916391f04e052d2fb6f3d397f7d666cd"
+  }
+}
