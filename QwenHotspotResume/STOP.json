@@ -1,0 +1,15 @@
+{
+  "errors": [
+    "PermissionError"
+  ],
+  "locations": [
+    [
+      "run.py",
+      137
+    ],
+    [
+      "coordinator.py",
+      112
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "new": [
+    {
+      "position": 1,
+      "latency": 1703.0,
+      "charge": 51320,
+      "concurrency": 1,
+      "config": "M4",
+      "reasoning": 0,
+      "valid": true
+    }
+  ],
+  "reused": [
+    "7e82e7c2babaf67f4d0dffb549c806d8be205f13c03a1ec7c8a9e93fe2df5865",
+    "38c2dc42992764360d4a7b0b556300d04c3aa1fdd37abda20b5cd174ae26b1fb",
+    "7eb279b750a4046c47e0940c52047bd28ff1945ac96312d6403de8937a859139",
+    "2d88ed6bc05f7cfbf5d72b0f47b3228fe75c0733e37cbc2d8ed19b092d5578c9",
+    "562a944bdced57038d8293662a0ba8981c9eb4bee3b84683525f56c27815c29a",
+    "733a61bdfa3598606c835631f59ea72bf480840a4ed94040452df5efc2a9d5ef",
+    "978fca07debcbdeef79c2cfb2ff7e9203d9056997b6fdbc41116b3a3e09819a9",
+    "362d0fee6dd1271140149151eb8bd7adf415876dde0dee632823dbf72b1bdf3e",
+    "5c07fe8c1eab56d61c4f7d935a007e22221f1c831cd48524d1f7d81e96342c13",
+    "13f0110a645a111020cc27b61bbf273a4e9a07624d8ff07b028dd56f78254f3f",
+    "92d9e20f1717d6b4d1c4fa10cafa1d209e49d8619f74f3e2ea4a21f01dad5612",
+    "0b682e240f4392b7bc674fafd4838f280b3f14a369a10562529bac91cb91674a"
+  ],
+  "peak": 1
+}

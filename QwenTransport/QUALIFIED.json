@@ -1,0 +1,39 @@
+{
+  "verified": 22,
+  "M4": 10,
+  "M5": 12,
+  "missing": {
+    "contexts": [
+      {
+        "position": 2,
+        "source_pilot": "41",
+        "decision": "0",
+        "task": "A3-1",
+        "mode": "M4",
+        "generation_id_available": false,
+        "hold_nano": 2276950,
+        "seconds": 15.027569770812988,
+        "exception": null
+      },
+      {
+        "position": 10,
+        "source_pilot": "91",
+        "decision": "0",
+        "task": "F1-1",
+        "mode": "M4",
+        "generation_id_available": false,
+        "hold_nano": 2243130,
+        "seconds": 14.990727663040161,
+        "exception": "RemoteDisconnected"
+      }
+    ],
+    "proxy_schemes": [],
+    "activity_http": 403
+  },
+  "ledger": {
+    "attempts": 1,
+    "nano": 1405480,
+    "held": 0
+  },
+  "compatibility": "fd344fceecc64b87ae67f33698d1167a5152d106a19428e7d0d28be34ba0b8f2"
+}

@@ -1,0 +1,14 @@
+{
+  "simulated": true,
+  "tests": [
+    "two interrupted, three complete",
+    "jitter and resets",
+    "third sustained stop",
+    "restore cooldown",
+    "suspension",
+    "cancellation",
+    "verified proof two maximum",
+    "ambiguous forbidden",
+    "sealed checkpoint"
+  ]
+}

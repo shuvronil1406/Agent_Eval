@@ -1,0 +1,22 @@
+{
+  "slot": 65,
+  "start": 1797909381.0049407,
+  "generation_hash": "a59a0a25e5e2a8fa4b645d7a931a85e13931a436cda8aff9e7fedc2554aa636e",
+  "verified": true,
+  "http": 200,
+  "charge": 1352240,
+  "identity": {
+    "model": "qwen/qwen3.5-35b-a3b-20260224",
+    "provider": "DeepInfra",
+    "service_tier": "default",
+    "quantization": null,
+    "revision": null
+  },
+  "usage": {
+    "prompt": 666,
+    "completion": 1259,
+    "reasoning": 1251,
+    "cached": 0
+  },
+  "ended": 1797909382.0686452
+}

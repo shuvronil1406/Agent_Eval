@@ -1,0 +1,9 @@
+{
+  "simulated": true,
+  "connections": 5,
+  "delayed": 4,
+  "remote_close": 1,
+  "repeat_posts": 0,
+  "isolated": true,
+  "closed": true
+}

@@ -1,0 +1,8 @@
+{
+  "reason": "Process ended during settlement. 304 and 305 unsealed. Both receipts verified separately, no final dispatch. Elapsed estimated from heartbeat.",
+  "completed": 305,
+  "elapsed": 479.73661708831787,
+  "peak": 3,
+  "pid": 14352,
+  "live_enabled": false
+}

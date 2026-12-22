@@ -1,0 +1,41 @@
+{
+  "verified": [
+    {
+      "episode_id": "P1-B2-1-M5-L4",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "e96e8235d00599c9b938d507a1b399d2c97c092ebc3e4c806afecc67a7a0dba2",
+      "steps": 2
+    },
+    {
+      "episode_id": "P1-B2-1-M5-L1",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "46a8898e0073dde78728fc5d1041572a414c72fa5afc033b4e5e132812a6a7aa",
+      "steps": 2
+    },
+    {
+      "episode_id": "P1-B2-1-M5-L2",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "76efa6b055332bfb32e42b53c944b4b04af2cf3419e1854683dbce93c94e836b",
+      "steps": 2
+    },
+    {
+      "episode_id": "P1-B2-1-M5-L0",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "3dc76ecc832d8cb8a1304860aa6e6daba849dc3bb4848a7717a8621a4209ff10",
+      "steps": 1
+    },
+    {
+      "episode_id": "P1-B2-1-M5-L3",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "fbbddbde1496228db40e72f584da99b1b3198a30e2b264a337f05454d70e895c",
+      "steps": 1
+    }
+  ],
+  "helpful_interventions": [],
+  "disruptive_interventions": []
+}

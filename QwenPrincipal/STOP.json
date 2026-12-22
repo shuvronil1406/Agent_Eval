@@ -1,0 +1,70 @@
+{
+  "errors": [
+    "os_error key",
+    "os_error key",
+    "os_error key",
+    "os_error key"
+  ],
+  "locations": [
+    [
+      "run.py",
+      34
+    ],
+    [
+      "coordinator.py",
+      196
+    ],
+    [
+      "coordinator.py",
+      196
+    ],
+    [
+      "_base.py",
+      456
+    ],
+    [
+      "_base.py",
+      401
+    ],
+    [
+      "thread.py",
+      58
+    ],
+    [
+      "coordinator.py",
+      173
+    ],
+    [
+      "coordinator.py",
+      168
+    ],
+    [
+      "coordinator.py",
+      155
+    ],
+    [
+      "session.py",
+      129
+    ],
+    [
+      "session.py",
+      36
+    ],
+    [
+      "boundary.py",
+      66
+    ],
+    [
+      "coordinator.py",
+      167
+    ],
+    [
+      "coordinator.py",
+      139
+    ],
+    [
+      "boundary.py",
+      21
+    ]
+  ]
+}

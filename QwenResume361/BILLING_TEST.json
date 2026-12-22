@@ -1,0 +1,12 @@
+{
+  "simulated": true,
+  "backoff": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "reads": 5,
+  "posts": 0,
+  "blocked_until_both_cleared": true
+}

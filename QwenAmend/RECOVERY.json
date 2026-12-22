@@ -1,0 +1,10 @@
+{
+  "position": 2,
+  "source_pilot": 41,
+  "decision": 0,
+  "task": "A3-1",
+  "mode": "M4",
+  "generation_id_available": false,
+  "hold_nano": 2276950,
+  "activity_http": 403
+}

@@ -1,0 +1,29 @@
+{
+  "key": {
+    "http": 200,
+    "budget_present": true,
+    "budgets": 1,
+    "free": false,
+    "deprecated_rate_field": true
+  },
+  "endpoint": {
+    "http": 200,
+    "deprecated_rate_field": false
+  },
+  "r7": {
+    "http": 429,
+    "retry_header_present": false,
+    "reset_after_seconds": 0,
+    "retry_after_seconds": 60,
+    "bounded_rate": true,
+    "in_flight": 1
+  },
+  "r8": {
+    "http": 429,
+    "retry_header_present": false,
+    "reset_after_seconds": 0,
+    "retry_after_seconds": 60,
+    "bounded_rate": true,
+    "in_flight": 1
+  }
+}

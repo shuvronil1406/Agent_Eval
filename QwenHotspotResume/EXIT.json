@@ -1,0 +1,12 @@
+{
+  "reason": "blocked",
+  "completed": 65,
+  "compat": 6,
+  "pid": 25752,
+  "elapsed": 1750.5745356082916,
+  "peak": 3,
+  "errors": [
+    "PermissionError"
+  ],
+  "live_enabled": false
+}

@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "position": 22,
+      "latency": 1375.0,
+      "charge": 35640,
+      "concurrency": 1,
+      "config": "M4",
+      "reasoning": 0,
+      "valid": true
+    },
+    {
+      "position": 23,
+      "latency": 2468.0,
+      "charge": 459040,
+      "concurrency": 1,
+      "config": "M5",
+      "reasoning": 420,
+      "valid": true
+    },
+    {
+      "position": 24,
+      "latency": 1094.0,
+      "charge": 28780,
+      "concurrency": 2,
+      "config": "M4",
+      "reasoning": 0,
+      "valid": true
+    },
+    {
+      "position": 25,
+      "latency": 2282.0,
+      "charge": 321900,
+      "concurrency": 1,
+      "config": "M5",
+      "reasoning": 283,
+      "valid": true
+    },
+    {
+      "position": 26,
+      "latency": 1547.0,
+      "charge": 36620,
+      "concurrency": 2,
+      "config": "M4",
+      "reasoning": 0,
+      "valid": true
+    },
+    {
+      "position": 27,
+      "latency": 1735.0,
+      "charge": 145620,
+      "concurrency": 1,
+      "config": "M5",
+      "reasoning": 114,
+      "valid": true
+    }
+  ],
+  "peak": 2,
+  "elapsed": 75.66264772415161
+}

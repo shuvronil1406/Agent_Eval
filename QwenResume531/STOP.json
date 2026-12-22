@@ -1,0 +1,54 @@
+{
+  "errors": [
+    "supervision stopped",
+    "cancelled",
+    "cancelled",
+    "cancelled",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "cancelled",
+    "incomplete",
+    "incomplete",
+    "incomplete"
+  ],
+  "locations": [
+    [
+      "run.py",
+      169
+    ],
+    [
+      "coordinator.py",
+      264
+    ],
+    [
+      "coordinator.py",
+      264
+    ],
+    [
+      "_base.py",
+      456
+    ],
+    [
+      "_base.py",
+      401
+    ],
+    [
+      "thread.py",
+      58
+    ],
+    [
+      "coordinator.py",
+      252
+    ],
+    [
+      "control.py",
+      17
+    ]
+  ]
+}

@@ -1,0 +1,109 @@
+from coordinator import *
+def checkpoint(b,cells,folder):
+    with b.tx() as d:
+        stage=cells[0]['stage']
+        n,paid,hold=b.totals(d,stage)
+        uncertain=d.execute("select count(*),coalesce(sum(maximum),0) from provider_grants where stage=? and state='uncertain'",(stage,)).fetchone()
+        check(hold==uncertain[1] and (not hold or stage=='QP6'),'hold')
+        settled=n-uncertain[0]
+        check(tuple(d.execute("select count(*),sum(g.actual),count(distinct g.generation) from provider_grants g join qreqr5 r using(id) join resolutionqwtrialr5 v using(id) where g.stage=? and g.state='confirmed' and g.actual=v.actual and g.consumed=1 and r.record is not null",(stage,)).fetchone())==(settled,paid,settled),'ledger')
+        check(d.execute('select count(*) from dispatchqwtrialr5').fetchone()[0]==(settled if stage=='QP6' else 0),'release')
+        for c in cells:
+            pos=c['order']
+            ep,h,v=d.execute('select episode,seal,outcome from qclaimr5 where pos=? and ended is not null',(pos,)).fetchone()
+            check(ep==c['episode_id'],'claim')
+            records=[json.loads(r[0]) for r in d.execute('select record from qreqr5 where pos=? order by decision',(pos,))]
+            check(1<=len(records)<=12 and all(x['decision']==i and x['run']==ep and ((x['billing_status']=='confirmed' and x['independent_nano']==nano(x['reported_usd'])) or (i==len(records)-1 and json.loads(v)==None and x['billing_status']=='uncertain')) for i,x in enumerate(records)),'receipts')
+            if stage=='QC3':
+                check(len(records)==1 and h==records[0]['payload']==c['expected'],'compat');valid(records[0])
+            else:
+                path=folder/ep;ev=port.recording(path)
+                check((path/'seal').read_text()==h and ev[0]['task_id']==c['task'] and ev[0]['condition']==c['level'] and (ev[-1]['event_type']=='run_interrupted' if json.loads(v)==None else ev[-3]['objective_success']==json.loads(v)) and len(records)-int(json.loads(v)==None)==sum(e['event_type']=='action_executed' for e in ev),'replay')
+        return dict(attempts=n,nano=paid,held=hold)
+prior=W/'QwenTransport'
+def handoff():
+    check(filehash(prior/'RUN_MANIFEST.json')==auth['link4'],'prior')
+    proof=readj(prior/'independent-4.json')
+    qualified=readj(prior/'QUALIFIED.json')
+    check((qualified['verified'],qualified['M4'],qualified['M5'])==(22,10,12),'qualification')
+    with closing(sqlite3.connect(PROJECT.as_uri()+'?mode=ro',uri=True)) as db:
+        check(db.execute('select * from qrunr4').fetchone()==(auth['link4'],'closed'),'closed')
+        total=0
+        for slot,r,g,state,v in db.execute("select slot,record,generation,state,actual from qreqr4 join provider_grants using(id) order by slot"):
+            x=json.loads(r)
+            check(x['generation_hash']==sha(g.encode()) and x['http']==200,'generation')
+            if slot==1:
+                valid(x);check(v==1405480,'qualification charge');continue
+            if slot==10:
+                check(proof['generation_hash']==x['generation_hash'] and proof['verified'] and state=='uncertain' and v is None,'independent')
+                v=proof['nano']
+            else:check(state=='confirmed' and v==x['independent_nano'],'charge')
+            check(v==nano(x['reported_usd']),'amount');total+=v
+        check(total==3000760 and db.execute('select count(*) from dispatchqwtrialr4').fetchone()[0]==8,'prior total')
+        for i,r in enumerate(schedule()[:5],13):
+            path=prior/'.private'/r['episode_id']
+            check(port.recording(path)[-1]['event_type']=='run_interrupted' and db.execute('select seal from qclaimr4 where pos=?',(i,)).fetchone()[0]==(path/'seal').read_text(),'prefix')
+def live(rows):
+    now=time.time();b=Bank();b.expires=auth['expires'];b.plan=filehash(ROOT/'RUN_MANIFEST.json')
+    group=[cell(r,i,'QP6') for i,r in enumerate(rows,13)]
+    for c in group[5:]:
+        t=port.runner.TASKS[c['task']]
+        check(port.runner.digest(t)==c['realization'] and int(c['seed'])==t['seed'] and t['trial']==1 and t['max_decisions']==12,'task identity')
+    b.cells={c['order']:c for c in group[5:]}
+    for trial in range(3):
+        try:
+            meta=refresh(Wire(),group[5]);break
+        except Blocked as e:
+            if trial==2 or getattr(e,'category','') not in ('network','os_error','unreachable','timeout','service','stale','tls'):raise
+            time.sleep(5*2**trial)
+    for c in group[5:]:
+        if c['config'] in ('M4','M5'):route(c,*meta,8000000)
+    watch=Monitor(PRIVATE);provider.watch=watch
+    a=Coordinator(b,watch);b.turn=a
+    started=False;reason='blocked';done=5;results=[]
+    def stop(*args):a.stop.set();watch.closed=True
+    signal.signal(signal.SIGINT,stop);signal.signal(signal.SIGTERM,stop)
+    try:
+        watch.enable();watch.pulse('start')
+        check(not watch.closed and not (PRIVATE/'cancel').exists(),'stopped')
+        (PRIVATE/'consumed').touch(exist_ok=False)
+        a.meta=meta;a.epoch=watch.health.epoch;b.room=int(meta[1]*10**9)
+        provider._active=True;b.start();started=True
+        watch.pulse('ready')
+        clean_waves=0;start=time.time()
+        for j in range(5,720,5):
+            wave=a.wave(group[j:j+5],PRIVATE,Wire)
+            done=j+5
+            clean_waves=0 if any(x.get('censored') for x in wave) else clean_waves+1
+            a.limit.limit=1 if not clean_waves else 2 if clean_waves==1 else 5
+            progress=dict(completed=done,elapsed=time.time()-start,peak=a.peak,attempts=len(a.history),prior_attempts=9)
+            save('PROGRESS.json',progress)
+            if done%40==0:
+                handoff();ledger=checkpoint(b,group[max(5,done-40):done],PRIVATE)
+                save(f'CHECKPOINT_{done}.json',dict(progress,scenario=group[j]['scenario'],ledger=ledger))
+                watch.pulse('episode',done)
+        reason='complete'
+    except BaseException as exc:
+        a.abort(exc)
+        import traceback
+        save('STOP.json',dict(errors=a.failures,locations=[(Path(x.filename).name,x.lineno) for x in traceback.extract_tb(exc.__traceback__)]))
+    finally:
+        stop()
+        if watch.health:watch.health.stop.set()
+        provider._active=False
+        if started:b.finish()
+        save('EXIT.json',dict(reason=reason,completed=done,compat=len(results),pid=os.getpid(),elapsed=time.time()-now,peak=a.peak,errors=a.failures,live_enabled=False))
+        (PRIVATE/'done').touch();print(reason,done,a.failures[:2])
+if __name__=='__main__':
+    rows=schedule();handoff()
+    check(time.time()<auth['expires'] and not (PRIVATE/'consumed').exists(),'closed')
+    offline=readj(ROOT/'OFFLINE.json')
+    check(offline['pilot_only'] and offline['parallel_workers']==5 and len(set(offline['trace_hashes']))==1,'fixtures')
+    files='run coordinator supervision health exchange watch control wire session boundary provider billing fixtures'.split()
+    paths=[ROOT/(k+'.py') for k in files]+[ROOT/k for k in ['AUTH.json','BILLING_TEST.json','TRANSPORT.json','OFFLINE.json','SCHEDULE.csv']]+[Path(x.__file__) for x in [port,identity,port.runner]]
+    manifest=dict(files={str(p.relative_to(W)):filehash(p) for p in paths},auth=auth,positions=[6,720])
+    if sys.argv[1:]==['--seal']:save('RUN_MANIFEST.json',manifest)
+    elif sys.argv[1:]==['--live']:
+        check(readj(ROOT/'RUN_MANIFEST.json')==manifest,'manifest')
+        try:live(rows)
+        finally:(PRIVATE/'done').touch()

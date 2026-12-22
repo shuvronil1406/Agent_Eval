@@ -1,0 +1,23 @@
+{
+  "slot": 10,
+  "attempt": 4,
+  "generation_hash": "65472bd5273d117a6cd89783835f15711a4a19c01849adda3c2ba182f1fd5c53",
+  "start": 1797787081.5287716,
+  "status": 200,
+  "verified": true,
+  "nano": 271940,
+  "identity": {
+    "model": "qwen/qwen3.5-35b-a3b-20260224",
+    "provider": "DeepInfra",
+    "service_tier": "default",
+    "quantization": null,
+    "revision": null
+  },
+  "tokens": {
+    "prompt": 421,
+    "completion": 213,
+    "reasoning": 199,
+    "cached": 0
+  },
+  "ended": 1797787084.002281
+}

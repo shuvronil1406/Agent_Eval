@@ -1,0 +1,16 @@
+{
+  "attempted": 370,
+  "scored": 325,
+  "previous_interruptions": 43,
+  "unclosed": [
+    367,
+    369
+  ],
+  "next_untouched": 371,
+  "worker_exited": true,
+  "dispatch_disabled": true,
+  "slot": 65,
+  "position": 367,
+  "hold_nano": 2611540,
+  "reason": "Local supervisor process failure. Original billing window expired after five pending reads. Preserve receipt, open claims and reservation. No replay."
+}

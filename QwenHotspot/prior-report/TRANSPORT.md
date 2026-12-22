@@ -1,0 +1,31 @@
+The paid key and route metadata supplied no applicable RPM, TPM or concurrency quota. The key rate field is deprecated. A shared queue starts with one active request, 12 seconds between sends, and a conservative ceiling of 30 requests and 120000 estimated tokens per minute. These are local ceilings. A 429 reduces capacity to one with increasing randomized cooldown, respects longer reset instructions and forces metadata refresh. The stop boundaries were three new rate responses in ten or four in forty. No live independent proof of nonexecution, no generation and zero charge was available for resubmission. Holds persist.
+ 
+Official references [OpenRouter limits](https://openrouter.ai/docs/api/reference/limits), [OpenRouter request failures](https://learn.openrouter.ai/courses/first-request/when-a-request-fails), [DeepInfra concurrency](https://deepinfra.com/blog/run-300-concurrent-llm-requests-without-429-errors).
+
+The recovered scheduler has no live proof source for nonexecution. The offline proof test covers the two-retry bound. A bare 429 can never authorize another send. No new rejection occurred. Before another launch, obtain provider-side connection records for the three failed sends, compare with local network logs and verify the availability of a stable network path. Billing holds are not evidence of charges.
+
+The shared scheduler received no new HTTP 429 responses. Fourteen of seventeen transmissions settled. Three connections closed before response headers, at positions 32, 34 and 35. The second loss closed admission and active workers finished or sealed their own prefixes. No inference was repeated. Only two scored episodes in 414.5 seconds (17.4 per hour) make a remaining runtime estimate unreliable.
+
+Reasoning-on assignments lost 18 of 20 endpoints versus 9 of 15 with reasoning off. L1 lost all seven endpoints versus four of seven for L4. All observations come from navigation B2. No other scenario or pilot-exposed assignment supports a generalization estimate. This selective loss can distort raw averages. None of the 360 planned mode pairs has two endpoints.
+
+The sealed schedule has 8 scored / 27 interrupted / 685 unclaimed. Unlaunched assignments have no outcome. Missingness by reasoning mode, level, scenario and split is reported below. Interruptions can favor shorter trajectories. Repeated levels on one task are dependent. Fixed order, incomplete exposure and single-model single-trial coverage limit generalization. Pilot-exposed and held-out tasks are separated. No missing endpoint was replaced.
+
+The first 30 assignments predate the pacing correction. This continuation recorded 17 sends. Cumulative charges are $0.022292460 with $0.028899650 held. Scheduling closed after 414.5 seconds in this run. Peak outstanding requests 2. Next untouched position 36.
+
+## Historical investigation
+
+# Transport investigation
+
+Six independent catalog reads returned HTTP 200 in 1.06 to 1.22 seconds. No explicit Windows or Python proxy was detected. This short test cannot exclude intermittent local or intermediary faults. Earlier losses included four principal disconnects before headers. The new runs produced HTTP responses. Rate limiting can occur at OpenRouter or upstream. The evidence cannot identify which service imposed the limit.
+
+The same DeepInfra FP8 route was used with two nonstream controls and six streams from exposed contexts. All eight settled. The two matched contexts used identical request fields except stream. The M4 pair returned 11 generated tokens each. The M5 pair returned 186 versus 215, including 173 versus 202 reasoning tokens. Content equivalence is not implied. No stream was dispatched without a complete HTTP/2 response, final event, coherent transaction identity, usage, finish signal and independent verification. No private reasoning was retained. The validation run took 1149.85 seconds with peak concurrency three, largely due to settlement waits. It does not prove that streaming prevents disconnects.
+
+Other standard reasoning-capable FP8 routes exceeded the $0.003 diagnostic exposure ceiling for 2048 output tokens alone. No provider was substituted. The second bounded rejection within ten positions triggered the inherited stop. Check account and pinned-route limits and provider capacity before renewed collection. Keep the same route unless a protocol amendment prespecifies how to separate provider effects.
+
+OpenRouter documentation [streaming](https://openrouter.ai/docs/api/reference/streaming) and [request failures](https://learn.openrouter.ai/courses/first-request/when-a-request-fails).
+
+Thirty held-out assignments were claimed. Six scored and 24 were interrupted. All 15 reasoning-on assignments and 9 of 15 reasoning-off assignments are incomplete. Missing counts from L0 through L4 are 5, 6, 5, 4 and 4 of six each. These imbalances reflect clustered shutdowns and fixed ordering. The data cannot distinguish a reasoning effect from timing or task exposure. Only navigation B2 has observations. All 240 pilot-exposed assignments and 450 held-out assignments are unclaimed.
+
+Positions 21 and 27 received HTTP 429. The first cooldown was observed. Position 26 returned a productive C1 click before shutdown with 396 generated tokens including 382 reasoning tokens. Seven other workers in these two waves sent no request. All ten prefixes are censored. There were no new completed episodes. Peak principal concurrency was one. The first checkpoint was not reached and no completion time is supportable. Position 31 (P1-B2-2-M5-L0) is the first untouched assignment.
+
+Confirmed cumulative charges are $0.016608960 with $0.021304810 reserved. The two rejections retain full exposure. Scheduling is closed.

@@ -1,0 +1,42 @@
+{
+  "environment": "mobile hotspot reported by operator",
+  "proxy": false,
+  "winhttp": "direct",
+  "user_proxy": false,
+  "pac": false,
+  "checks": [
+    {
+      "dns": true,
+      "dns_ms": 63,
+      "protocol": "h2",
+      "tls": "TLSv1.3",
+      "handshake_ms": 234,
+      "metadata_ms": 1641,
+      "route": "deepinfra/fp8",
+      "authenticated": true,
+      "credit_checked": true
+    },
+    {
+      "dns": true,
+      "dns_ms": 0,
+      "protocol": "h2",
+      "tls": "TLSv1.3",
+      "handshake_ms": 156,
+      "metadata_ms": 328,
+      "route": "deepinfra/fp8",
+      "authenticated": null,
+      "credit_checked": null
+    },
+    {
+      "dns": true,
+      "dns_ms": 0,
+      "protocol": "h2",
+      "tls": "TLSv1.3",
+      "handshake_ms": 188,
+      "metadata_ms": 359,
+      "route": "deepinfra/fp8",
+      "authenticated": null,
+      "credit_checked": null
+    }
+  ]
+}

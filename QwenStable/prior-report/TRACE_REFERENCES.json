@@ -1,0 +1,113 @@
+{
+  "verified": [
+    {
+      "episode_id": "P1-B2-1-M5-L4",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "e96e8235d00599c9b938d507a1b399d2c97c092ebc3e4c806afecc67a7a0dba2",
+      "steps": 2
+    },
+    {
+      "episode_id": "P1-B2-1-M5-L1",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "46a8898e0073dde78728fc5d1041572a414c72fa5afc033b4e5e132812a6a7aa",
+      "steps": 2
+    },
+    {
+      "episode_id": "P1-B2-1-M5-L2",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "76efa6b055332bfb32e42b53c944b4b04af2cf3419e1854683dbce93c94e836b",
+      "steps": 2
+    },
+    {
+      "episode_id": "P1-B2-1-M5-L0",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "3dc76ecc832d8cb8a1304860aa6e6daba849dc3bb4848a7717a8621a4209ff10",
+      "steps": 1
+    },
+    {
+      "episode_id": "P1-B2-1-M5-L3",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "fbbddbde1496228db40e72f584da99b1b3198a30e2b264a337f05454d70e895c",
+      "steps": 1
+    },
+    {
+      "episode_id": "P1-B2-1-M4-L4",
+      "config_id": "M4",
+      "repetition": 1,
+      "seal": "4b2a462ed4d8c693b8572efbae4ddc459d698f6e69f4d2553fcf77322b8c1b63",
+      "steps": 3
+    },
+    {
+      "episode_id": "P1-B2-1-M4-L1",
+      "config_id": "M4",
+      "repetition": 1,
+      "seal": "7d9ef4f1ef6402455463dffb1dddf359f72b97f816f229bf8bab974133893ed4",
+      "steps": 6
+    },
+    {
+      "episode_id": "P1-B2-1-M4-L2",
+      "config_id": "M4",
+      "repetition": 1,
+      "seal": "cede29684adf77f930133d758b9d430b5e1393572b39ebf8dcd666be83790ae0",
+      "steps": 12
+    },
+    {
+      "episode_id": "P1-B2-1-M4-L0",
+      "config_id": "M4",
+      "repetition": 1,
+      "seal": "c48f9fd767eee87dc5ddc0e286342ee1878c0a8d5db1e938a83f82d12c88f358",
+      "steps": 12
+    },
+    {
+      "episode_id": "P1-B2-1-M4-L3",
+      "config_id": "M4",
+      "repetition": 1,
+      "seal": "36581a3e1d33c54b7ce17369e81108251fc3991fb648aa6103421c0b711d82e8",
+      "steps": 6
+    },
+    {
+      "episode_id": "P1-B2-3-M5-L1",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "fe664c6a6f3cc2bc9759d4cdda8d96097af38ab048dcd62fcf9b89ee994d6ea5",
+      "steps": 0
+    },
+    {
+      "episode_id": "P1-B2-3-M5-L2",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "e55126ee23a022e8aeb283927f015001b81b4e58598d2b4c48ba9e22e168a388",
+      "steps": 0
+    },
+    {
+      "episode_id": "P1-B2-3-M5-L0",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "29a27b6373a7121012d5275631861c815c3594624a0eae415ee9527cb4d906c6",
+      "steps": 0
+    },
+    {
+      "episode_id": "P1-B2-3-M5-L3",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "e9764a91d50e2664238b88e946d68de616ad2e8152574005a8786f6a4c0d5b7b",
+      "steps": 0
+    },
+    {
+      "episode_id": "P1-B2-3-M5-L4",
+      "config_id": "M5",
+      "repetition": 1,
+      "seal": "2665c50c1195e6a72f5d21dc1834f19ba00da072c993d03698b26ac6f8d0c71c",
+      "steps": 0
+    }
+  ],
+  "interventions": [
+    "P1-B2-1-M4-L4 decision 3",
+    "P1-B2-1-M4-L3 decisions 3, 5, 6"
+  ]
+}

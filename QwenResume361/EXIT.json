@@ -1,0 +1,7 @@
+{
+  "reason": "Local process exit, 367 and 369 unsealed. Slot 65 verified by one separately authorized read. Elapsed estimated from heartbeat.",
+  "completed": 370,
+  "elapsed": 455.6417233943939,
+  "peak": 5,
+  "live_enabled": false
+}

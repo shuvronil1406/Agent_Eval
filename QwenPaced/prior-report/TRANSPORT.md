@@ -1,0 +1,15 @@
+# Transport investigation
+
+Six independent catalog reads returned HTTP 200 in 1.06 to 1.22 seconds. No explicit Windows or Python proxy was detected. This short test cannot exclude intermittent local or intermediary faults. Earlier losses included four principal disconnects before headers. The new runs produced HTTP responses. Rate limiting can occur at OpenRouter or upstream. The evidence cannot identify which service imposed the limit.
+
+The same DeepInfra FP8 route was used with two nonstream controls and six streams from exposed contexts. All eight settled. The two matched contexts used identical request fields except stream. The M4 pair returned 11 generated tokens each. The M5 pair returned 186 versus 215, including 173 versus 202 reasoning tokens. Content equivalence is not implied. No stream was dispatched without a complete HTTP/2 response, final event, coherent transaction identity, usage, finish signal and independent verification. No private reasoning was retained. The validation run took 1149.85 seconds with peak concurrency three, largely due to settlement waits. It does not prove that streaming prevents disconnects.
+
+Other standard reasoning-capable FP8 routes exceeded the $0.003 diagnostic exposure ceiling for 2048 output tokens alone. No provider was substituted. The second bounded rejection within ten positions triggered the inherited stop. Check account and pinned-route limits and provider capacity before renewed collection. Keep the same route unless a protocol amendment prespecifies how to separate provider effects.
+
+OpenRouter documentation [streaming](https://openrouter.ai/docs/api/reference/streaming) and [request failures](https://learn.openrouter.ai/courses/first-request/when-a-request-fails).
+
+Thirty held-out assignments were claimed. Six scored and 24 were interrupted. All 15 reasoning-on assignments and 9 of 15 reasoning-off assignments are incomplete. Missing counts from L0 through L4 are 5, 6, 5, 4 and 4 of six each. These imbalances reflect clustered shutdowns and fixed ordering. The data cannot distinguish a reasoning effect from timing or task exposure. Only navigation B2 has observations. All 240 pilot-exposed assignments and 450 held-out assignments are unclaimed.
+
+Positions 21 and 27 received HTTP 429. The first cooldown was observed. Position 26 returned a productive C1 click before shutdown with 396 generated tokens including 382 reasoning tokens. Seven other workers in these two waves sent no request. All ten prefixes are censored. There were no new completed episodes. Peak principal concurrency was one. The first checkpoint was not reached and no completion time is supportable. Position 31 (P1-B2-2-M5-L0) is the first untouched assignment.
+
+Confirmed cumulative charges are $0.016608960 with $0.021304810 reserved. The two rejections retain full exposure. Scheduling is closed.

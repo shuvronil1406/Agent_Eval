@@ -1,0 +1,49 @@
+{
+  "simulated": true,
+  "tests": [
+    {
+      "protocol": "h2",
+      "ping_acks": 0,
+      "first_frame_ms": 0.0
+    },
+    {
+      "protocol": "h2",
+      "ping_acks": 0,
+      "first_frame_ms": 0.0,
+      "http_status": 200,
+      "phase": "body",
+      "header_ms": 0.0,
+      "first_data_ms": 0.0
+    },
+    {
+      "protocol": "h2",
+      "ping_acks": 3,
+      "first_frame_ms": 0.0,
+      "http_status": 200,
+      "phase": "complete",
+      "header_ms": 16000.0,
+      "first_data_ms": 16000.0,
+      "response_bytes": 3
+    },
+    {
+      "protocol": "h2",
+      "ping_acks": 6,
+      "first_frame_ms": 0.0,
+      "http_status": 200,
+      "phase": "complete",
+      "header_ms": 31031.0,
+      "first_data_ms": 31031.0,
+      "response_bytes": 3
+    },
+    {
+      "protocol": "h2",
+      "ping_acks": 0,
+      "first_frame_ms": 0.0,
+      "http_status": 200,
+      "phase": "complete",
+      "header_ms": 1000.0,
+      "first_data_ms": 1000.0,
+      "response_bytes": 3
+    }
+  ]
+}

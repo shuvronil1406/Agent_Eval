@@ -1,0 +1,31 @@
+{
+  "simulated": true,
+  "parallel_workers": 5,
+  "trace_hashes": [
+    "7c5cf6a014ef637f0ebb10323566c7b6e67f0de3528025417ffe243969a50043",
+    "7c5cf6a014ef637f0ebb10323566c7b6e67f0de3528025417ffe243969a50043"
+  ],
+  "fixture_tasks": [
+    "E2-1",
+    "E2-1",
+    "E2-4",
+    "E2-4",
+    "E2-3"
+  ],
+  "pilot_only": true,
+  "compatibility_inputs": 12,
+  "prior_matches": 12,
+  "schedule_count": 720,
+  "passed": [
+    "isolated state",
+    "serial parallel parity",
+    "claim and grant races",
+    "aggregate cap",
+    "stale",
+    "429",
+    "request and token limiter",
+    "cancellation",
+    "crash holds",
+    "report tampering"
+  ]
+}

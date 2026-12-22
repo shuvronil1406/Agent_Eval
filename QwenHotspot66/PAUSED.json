@@ -1,0 +1,16 @@
+{
+  "reason": "user pause",
+  "checkpoint": 200,
+  "attempted": 205,
+  "scored": 175,
+  "interrupted": 30,
+  "operator_interrupted": [
+    203,
+    204,
+    205
+  ],
+  "next_untouched": 206,
+  "active": false,
+  "new_unsettled": 0,
+  "remaining": 515
+}

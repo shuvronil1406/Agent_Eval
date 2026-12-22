@@ -1,0 +1,27 @@
+{
+  "reason": "blocked",
+  "completed": 20,
+  "compat": 8,
+  "pid": 19396,
+  "elapsed": 1161.2227501869202,
+  "peak": 1,
+  "errors": [
+    "cancelled",
+    "cancelled",
+    "cancelled",
+    "cancelled",
+    "http rejection",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete"
+  ],
+  "live_enabled": false
+}

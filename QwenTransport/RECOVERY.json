@@ -1,0 +1,28 @@
+{
+  "contexts": [
+    {
+      "position": 2,
+      "source_pilot": "41",
+      "decision": "0",
+      "task": "A3-1",
+      "mode": "M4",
+      "generation_id_available": false,
+      "hold_nano": 2276950,
+      "seconds": 15.027569770812988,
+      "exception": null
+    },
+    {
+      "position": 10,
+      "source_pilot": "91",
+      "decision": "0",
+      "task": "F1-1",
+      "mode": "M4",
+      "generation_id_available": false,
+      "hold_nano": 2243130,
+      "seconds": 14.990727663040161,
+      "exception": "RemoteDisconnected"
+    }
+  ],
+  "proxy_schemes": [],
+  "activity_http": 403
+}

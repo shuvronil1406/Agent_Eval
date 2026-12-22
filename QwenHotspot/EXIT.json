@@ -1,0 +1,14 @@
+{
+  "reason": "blocked",
+  "completed": 35,
+  "compat": 0,
+  "pid": 22928,
+  "elapsed": 13.825823307037354,
+  "peak": 1,
+  "errors": [
+    "http rejection",
+    "http rejection",
+    "http rejection"
+  ],
+  "live_enabled": false
+}

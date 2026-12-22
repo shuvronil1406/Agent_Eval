@@ -1,0 +1,17 @@
+# Transport investigation
+
+The old client used a fresh HTTP/1.1 connection, a 10-second connection deadline and a 60-second read timeout. The 18-second approval window applied before sending. No 15-second inference timer, shared inference socket or configured HTTP proxy was identified. A first compatibility exception was unclassified. Three subsequent pre-header failures ended near 15 seconds. Earlier time-to-first-byte was not recorded.
+
+Two verified credential-free TLS 1.3 handshakes negotiated HTTP/2. The revised client opens a separate TLS connection per send, prohibits reuse, sends HTTP/2 PING frames during inactivity and bounds response receipt at 180 seconds. Only complete streams are decoded. Streaming was excluded because equivalent reconstruction, usage and reasoning handling had not been demonstrated. No partial action was dispatched.
+
+The local five-channel test passed 16- and 31-second header delays, early termination and a partial body. Live transport validation used exposed pilot positions 11, 51, 81, 131, 181 and 221. Six of six complete HTTP 200 responses with native usage, effective mode, route and independent settlement were required. No task action was dispatched. Live validation headers arrived within 2.41 seconds, so these checks did not reproduce prolonged inactivity.
+
+Both new failures occurred on M4 decision 11. Their send-to-settlement times were 25.66 and 19.12 seconds. Both received an initial protocol frame but no recorded ping acknowledgment, HTTP status, generation ID or body. Position 17 independently sent the identical 7,124-byte payload at its scheduled decision and received headers in 1.234 seconds. This weakens a deterministic payload-size explanation. Concurrency was one and reasoning was off. Neither extended reasoning nor simultaneous inference is necessary for this failure. Inactivity or connection loss somewhere along the network or upstream path remains plausible. No evidence localizes the fault to the provider, proxy or client. Frame timing is distinct from HTTP response timing.
+
+The new window retained both prior principal losses and stopped after two additional losses in B2. No missing action was reconstructed. A further run needs evidence that the connection path has stabilized. Preserve every earlier hold and exclude probe data from science.
+
+Twenty held-out assignments were claimed. Six were scored and fourteen interrupted. All 10 M5 assignments and 4 of 10 M4 assignments are incomplete. Incomplete counts by level from L0 to L4 are 3, 4, 3, 2 and 2 out of four each. Longer trajectories had more opportunities for interruption. Four M5 assignments ended before a send. The imbalance does not identify a mode effect. No comparison across scenarios or with the 240 unlaunched pilot-exposed assignments is possible. All claimed assignments were structurally direct.
+
+Six pilot-only transport checks passed in 75.7 seconds at peak concurrency two. The next five principal assignments used 42 sends over about 16 minutes at peak concurrency one. Forty replies settled. Positions 16 and 18 lost their connections before response headers, and shutdown censored position 17. Positions 19 and 20 completed. The second new loss triggered the prospective stop. Position 21 is next, with 700 unclaimed. There is no reliable completion estimate.
+
+Total confirmed charges are $0.015272460. Six unresolved sends retain $0.016681940. Scheduling is closed.

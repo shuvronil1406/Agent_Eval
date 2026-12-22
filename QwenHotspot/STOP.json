@@ -1,0 +1,57 @@
+{
+  "errors": [
+    "http rejection",
+    "http rejection",
+    "http rejection"
+  ],
+  "locations": [
+    [
+      "run.py",
+      120
+    ],
+    [
+      "coordinator.py",
+      260
+    ],
+    [
+      "coordinator.py",
+      260
+    ],
+    [
+      "_base.py",
+      456
+    ],
+    [
+      "_base.py",
+      401
+    ],
+    [
+      "thread.py",
+      58
+    ],
+    [
+      "coordinator.py",
+      222
+    ],
+    [
+      "coordinator.py",
+      217
+    ],
+    [
+      "coordinator.py",
+      184
+    ],
+    [
+      "session.py",
+      131
+    ],
+    [
+      "session.py",
+      126
+    ],
+    [
+      "control.py",
+      194
+    ]
+  ]
+}

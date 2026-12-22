@@ -1,0 +1,15 @@
+{
+  "reason": "blocked",
+  "completed": 0,
+  "compat": 1,
+  "pid": 30552,
+  "elapsed": 59.77343440055847,
+  "peak": 2,
+  "errors": [
+    "ambiguous delivery or invalid evidence",
+    "ambiguous delivery or invalid evidence",
+    "ambiguous delivery or invalid evidence",
+    "ambiguous delivery or invalid evidence"
+  ],
+  "live_enabled": false
+}

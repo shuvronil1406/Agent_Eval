@@ -1,0 +1,510 @@
+{
+  "transport_only": true,
+  "probes": [
+    {
+      "slot": 1,
+      "cid": "M4",
+      "streamed": false,
+      "header_ms": 1484.0,
+      "first_data_ms": 1484.0,
+      "latency_ms": 1516.0,
+      "billing_wait_ms": 72390.0,
+      "input_tokens": 164,
+      "output_tokens": 11,
+      "reasoning_tokens": 0,
+      "completion": "stop",
+      "independent_nano": 33960
+    },
+    {
+      "slot": 2,
+      "cid": "M5",
+      "streamed": false,
+      "header_ms": 2844.0,
+      "first_data_ms": 2844.0,
+      "latency_ms": 2875.0,
+      "billing_wait_ms": 561407.0,
+      "input_tokens": 157,
+      "output_tokens": 186,
+      "reasoning_tokens": 173,
+      "completion": "stop",
+      "independent_nano": 207980
+    },
+    {
+      "slot": 3,
+      "cid": "M4",
+      "streamed": true,
+      "header_ms": 1094.0,
+      "first_data_ms": 1094.0,
+      "latency_ms": 1312.0,
+      "billing_wait_ms": 316703.0,
+      "input_tokens": 164,
+      "output_tokens": 11,
+      "reasoning_tokens": 0,
+      "completion": "stop",
+      "independent_nano": 33960
+    },
+    {
+      "slot": 4,
+      "cid": "M5",
+      "streamed": true,
+      "header_ms": 1078.0,
+      "first_data_ms": 1485.0,
+      "latency_ms": 5453.0,
+      "billing_wait_ms": 22750.0,
+      "input_tokens": 157,
+      "output_tokens": 215,
+      "reasoning_tokens": 202,
+      "completion": "stop",
+      "independent_nano": 236980
+    },
+    {
+      "slot": 5,
+      "cid": "M4",
+      "streamed": true,
+      "header_ms": 1234.0,
+      "first_data_ms": 1391.0,
+      "latency_ms": 1703.0,
+      "billing_wait_ms": 22625.0,
+      "input_tokens": 194,
+      "output_tokens": 11,
+      "reasoning_tokens": 0,
+      "completion": "stop",
+      "independent_nano": 38160
+    },
+    {
+      "slot": 6,
+      "cid": "M5",
+      "streamed": true,
+      "header_ms": 1063.0,
+      "first_data_ms": 1469.0,
+      "latency_ms": 4078.0,
+      "billing_wait_ms": 131969.0,
+      "input_tokens": 125,
+      "output_tokens": 156,
+      "reasoning_tokens": 143,
+      "completion": "stop",
+      "independent_nano": 173500
+    },
+    {
+      "slot": 7,
+      "cid": "M4",
+      "streamed": true,
+      "header_ms": 547.0,
+      "first_data_ms": 750.0,
+      "latency_ms": 1047.0,
+      "billing_wait_ms": 132235.0,
+      "input_tokens": 183,
+      "output_tokens": 11,
+      "reasoning_tokens": 0,
+      "completion": "stop",
+      "independent_nano": 36620
+    },
+    {
+      "slot": 8,
+      "cid": "M5",
+      "streamed": true,
+      "header_ms": 562.0,
+      "first_data_ms": 968.0,
+      "latency_ms": 3266.0,
+      "billing_wait_ms": 132266.0,
+      "input_tokens": 133,
+      "output_tokens": 126,
+      "reasoning_tokens": 113,
+      "completion": "stop",
+      "independent_nano": 144620
+    }
+  ],
+  "network": [
+    {
+      "test": 0,
+      "tls": "TLSv1.3",
+      "connect": 0.812,
+      "status": 200,
+      "headers": 1.203,
+      "routes": [
+        [
+          "darkbloom/fp4",
+          "fp4",
+          0,
+          "0.000000065",
+          "0.00000075",
+          true
+        ],
+        [
+          "deepinfra/fp8/flex",
+          "fp8",
+          0,
+          "0.000000112",
+          "0.0000008",
+          true
+        ],
+        [
+          "deepinfra/fp8",
+          "fp8",
+          0,
+          "0.00000014",
+          "0.000001",
+          true
+        ],
+        [
+          "parasail/fp8",
+          "fp8",
+          0,
+          "0.00000015",
+          "0.000001",
+          true
+        ],
+        [
+          "alibaba",
+          "unknown",
+          0,
+          "0.0000001625",
+          "0.0000013",
+          true
+        ],
+        [
+          "deepinfra/fp8/priority",
+          "fp8",
+          0,
+          "0.00000021",
+          "0.0000015",
+          true
+        ],
+        [
+          "siliconflow/fp8",
+          "fp8",
+          0,
+          "0.00000024",
+          "0.0000018",
+          true
+        ]
+      ]
+    },
+    {
+      "test": 1,
+      "tls": "TLSv1.3",
+      "connect": 0.843,
+      "status": 200,
+      "headers": 1.171,
+      "routes": [
+        [
+          "darkbloom/fp4",
+          "fp4",
+          0,
+          "0.000000065",
+          "0.00000075",
+          true
+        ],
+        [
+          "deepinfra/fp8/flex",
+          "fp8",
+          0,
+          "0.000000112",
+          "0.0000008",
+          true
+        ],
+        [
+          "deepinfra/fp8",
+          "fp8",
+          0,
+          "0.00000014",
+          "0.000001",
+          true
+        ],
+        [
+          "parasail/fp8",
+          "fp8",
+          0,
+          "0.00000015",
+          "0.000001",
+          true
+        ],
+        [
+          "alibaba",
+          "unknown",
+          0,
+          "0.0000001625",
+          "0.0000013",
+          true
+        ],
+        [
+          "deepinfra/fp8/priority",
+          "fp8",
+          0,
+          "0.00000021",
+          "0.0000015",
+          true
+        ],
+        [
+          "siliconflow/fp8",
+          "fp8",
+          0,
+          "0.00000024",
+          "0.0000018",
+          true
+        ]
+      ]
+    },
+    {
+      "test": 2,
+      "tls": "TLSv1.3",
+      "connect": 0.812,
+      "status": 200,
+      "headers": 1.218,
+      "routes": [
+        [
+          "darkbloom/fp4",
+          "fp4",
+          0,
+          "0.000000065",
+          "0.00000075",
+          true
+        ],
+        [
+          "deepinfra/fp8/flex",
+          "fp8",
+          0,
+          "0.000000112",
+          "0.0000008",
+          true
+        ],
+        [
+          "deepinfra/fp8",
+          "fp8",
+          0,
+          "0.00000014",
+          "0.000001",
+          true
+        ],
+        [
+          "parasail/fp8",
+          "fp8",
+          0,
+          "0.00000015",
+          "0.000001",
+          true
+        ],
+        [
+          "alibaba",
+          "unknown",
+          0,
+          "0.0000001625",
+          "0.0000013",
+          true
+        ],
+        [
+          "deepinfra/fp8/priority",
+          "fp8",
+          0,
+          "0.00000021",
+          "0.0000015",
+          true
+        ],
+        [
+          "siliconflow/fp8",
+          "fp8",
+          0,
+          "0.00000024",
+          "0.0000018",
+          true
+        ]
+      ]
+    },
+    {
+      "test": 3,
+      "tls": "TLSv1.3",
+      "connect": 0.547,
+      "status": 200,
+      "headers": 1.11,
+      "routes": [
+        [
+          "darkbloom/fp4",
+          "fp4",
+          0,
+          "0.000000065",
+          "0.00000075",
+          true
+        ],
+        [
+          "deepinfra/fp8/flex",
+          "fp8",
+          0,
+          "0.000000112",
+          "0.0000008",
+          true
+        ],
+        [
+          "deepinfra/fp8",
+          "fp8",
+          0,
+          "0.00000014",
+          "0.000001",
+          true
+        ],
+        [
+          "parasail/fp8",
+          "fp8",
+          0,
+          "0.00000015",
+          "0.000001",
+          true
+        ],
+        [
+          "alibaba",
+          "unknown",
+          0,
+          "0.0000001625",
+          "0.0000013",
+          true
+        ],
+        [
+          "deepinfra/fp8/priority",
+          "fp8",
+          0,
+          "0.00000021",
+          "0.0000015",
+          true
+        ],
+        [
+          "siliconflow/fp8",
+          "fp8",
+          0,
+          "0.00000024",
+          "0.0000018",
+          true
+        ]
+      ]
+    },
+    {
+      "test": 4,
+      "tls": "TLSv1.3",
+      "connect": 0.531,
+      "status": 200,
+      "headers": 1.125,
+      "routes": [
+        [
+          "darkbloom/fp4",
+          "fp4",
+          0,
+          "0.000000065",
+          "0.00000075",
+          true
+        ],
+        [
+          "deepinfra/fp8/flex",
+          "fp8",
+          0,
+          "0.000000112",
+          "0.0000008",
+          true
+        ],
+        [
+          "deepinfra/fp8",
+          "fp8",
+          0,
+          "0.00000014",
+          "0.000001",
+          true
+        ],
+        [
+          "parasail/fp8",
+          "fp8",
+          0,
+          "0.00000015",
+          "0.000001",
+          true
+        ],
+        [
+          "alibaba",
+          "unknown",
+          0,
+          "0.0000001625",
+          "0.0000013",
+          true
+        ],
+        [
+          "deepinfra/fp8/priority",
+          "fp8",
+          0,
+          "0.00000021",
+          "0.0000015",
+          true
+        ],
+        [
+          "siliconflow/fp8",
+          "fp8",
+          0,
+          "0.00000024",
+          "0.0000018",
+          true
+        ]
+      ]
+    },
+    {
+      "test": 5,
+      "tls": "TLSv1.3",
+      "connect": 0.5,
+      "status": 200,
+      "headers": 1.063,
+      "routes": [
+        [
+          "darkbloom/fp4",
+          "fp4",
+          0,
+          "0.000000065",
+          "0.00000075",
+          true
+        ],
+        [
+          "deepinfra/fp8/flex",
+          "fp8",
+          0,
+          "0.000000112",
+          "0.0000008",
+          true
+        ],
+        [
+          "deepinfra/fp8",
+          "fp8",
+          0,
+          "0.00000014",
+          "0.000001",
+          true
+        ],
+        [
+          "parasail/fp8",
+          "fp8",
+          0,
+          "0.00000015",
+          "0.000001",
+          true
+        ],
+        [
+          "alibaba",
+          "unknown",
+          0,
+          "0.0000001625",
+          "0.0000013",
+          true
+        ],
+        [
+          "deepinfra/fp8/priority",
+          "fp8",
+          0,
+          "0.00000021",
+          "0.0000015",
+          true
+        ],
+        [
+          "siliconflow/fp8",
+          "fp8",
+          0,
+          "0.00000024",
+          "0.0000018",
+          true
+        ]
+      ]
+    }
+  ],
+  "acceptance": "Two nonstream controls and six SSE probes, three per mode. Require six complete streams with stable identity, final usage, finish and DONE, matched settings and independent settlement. No selection on answer or objective. No control replay. Require offline isolation and truncation tests."
+}

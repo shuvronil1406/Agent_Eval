@@ -1,0 +1,18 @@
+{
+  "reason": "User pause. Last full wave 355. Preserve 356-360 as interrupted without replay.",
+  "attempted": 360,
+  "scored": 317,
+  "interrupted": 43,
+  "next_untouched": 361,
+  "remaining": 360,
+  "paid_nano": 290916720,
+  "held_nano": 33821390,
+  "principal_remaining_nano": 1688049630,
+  "requests_this_run": 267,
+  "settled_this_run": 267,
+  "worker_exited": true,
+  "active": 0,
+  "queued": 0,
+  "previous_plan": "62af002082d4817847d5242ab83b16e774837e022148cae395bf7eb8db33d679",
+  "resume": "Fresh linked session only after user resumes. Carry forward pace and holds. No automatic restart."
+}

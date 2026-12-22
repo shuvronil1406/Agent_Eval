@@ -1,0 +1,21 @@
+{
+  "reason": "blocked",
+  "completed": 525,
+  "compat": 0,
+  "pid": 3220,
+  "elapsed": 5111.758031845093,
+  "peak": 5,
+  "errors": [
+    "supervision PermissionError",
+    "cancelled",
+    "cancelled",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete"
+  ],
+  "live_enabled": false
+}

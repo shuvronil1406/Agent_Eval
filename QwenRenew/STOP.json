@@ -1,0 +1,58 @@
+{
+  "errors": [
+    "ambiguous delivery or invalid evidence",
+    "ambiguous delivery or invalid evidence",
+    "ambiguous delivery or invalid evidence",
+    "ambiguous delivery or invalid evidence"
+  ],
+  "locations": [
+    [
+      "run.py",
+      46
+    ],
+    [
+      "coordinator.py",
+      196
+    ],
+    [
+      "coordinator.py",
+      196
+    ],
+    [
+      "_base.py",
+      456
+    ],
+    [
+      "_base.py",
+      401
+    ],
+    [
+      "thread.py",
+      58
+    ],
+    [
+      "coordinator.py",
+      173
+    ],
+    [
+      "coordinator.py",
+      168
+    ],
+    [
+      "coordinator.py",
+      155
+    ],
+    [
+      "session.py",
+      129
+    ],
+    [
+      "session.py",
+      124
+    ],
+    [
+      "control.py",
+      177
+    ]
+  ]
+}

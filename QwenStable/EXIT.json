@@ -1,0 +1,18 @@
+{
+  "reason": "blocked",
+  "completed": 15,
+  "compat": 6,
+  "pid": 18480,
+  "elapsed": 1046.2440342903137,
+  "peak": 1,
+  "errors": [
+    "transport threshold",
+    "cancelled",
+    "cancelled",
+    "cancelled",
+    "incomplete",
+    "incomplete",
+    "incomplete"
+  ],
+  "live_enabled": false
+}

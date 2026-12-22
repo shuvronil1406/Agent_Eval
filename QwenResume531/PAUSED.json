@@ -1,0 +1,18 @@
+{
+  "reason": "User pause after 585. Preserve interrupted 586-590.",
+  "attempted": 590,
+  "scored": 536,
+  "interrupted": 54,
+  "next_untouched": 591,
+  "remaining": 130,
+  "paid_nano": 552063060,
+  "held_nano": 36453260,
+  "principal_remaining_nano": 1424271420,
+  "requests_this_run": 287,
+  "settled_this_run": 287,
+  "worker_exited": true,
+  "active": 0,
+  "queued": 0,
+  "previous_plan": "8384f0e9a5c7b17a38992462f1fe472ec7975ddc47141c854e943f9aa94ae90c",
+  "resume": "Fresh linked session only on user instruction. Carry forward pace and holds, no replay."
+}

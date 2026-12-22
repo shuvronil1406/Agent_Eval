@@ -1,0 +1,54 @@
+{
+  "errors": [
+    "cancelled",
+    "cancelled",
+    "cancelled",
+    "cancelled",
+    "http rejection",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete",
+    "incomplete"
+  ],
+  "locations": [
+    [
+      "run.py",
+      114
+    ],
+    [
+      "coordinator.py",
+      252
+    ],
+    [
+      "coordinator.py",
+      252
+    ],
+    [
+      "_base.py",
+      456
+    ],
+    [
+      "_base.py",
+      401
+    ],
+    [
+      "thread.py",
+      58
+    ],
+    [
+      "coordinator.py",
+      240
+    ],
+    [
+      "control.py",
+      17
+    ]
+  ]
+}

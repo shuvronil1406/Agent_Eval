@@ -1,0 +1,147 @@
+{
+  "connectivity": {
+    "environment": "mobile hotspot reported by operator",
+    "proxy": false,
+    "winhttp": "direct",
+    "user_proxy": false,
+    "pac": false,
+    "checks": [
+      {
+        "dns": true,
+        "dns_ms": 63,
+        "protocol": "h2",
+        "tls": "TLSv1.3",
+        "handshake_ms": 234,
+        "metadata_ms": 1641,
+        "route": "deepinfra/fp8",
+        "authenticated": true,
+        "credit_checked": true
+      },
+      {
+        "dns": true,
+        "dns_ms": 0,
+        "protocol": "h2",
+        "tls": "TLSv1.3",
+        "handshake_ms": 156,
+        "metadata_ms": 328,
+        "route": "deepinfra/fp8",
+        "authenticated": null,
+        "credit_checked": null
+      },
+      {
+        "dns": true,
+        "dns_ms": 0,
+        "protocol": "h2",
+        "tls": "TLSv1.3",
+        "handshake_ms": 188,
+        "metadata_ms": 359,
+        "route": "deepinfra/fp8",
+        "authenticated": null,
+        "credit_checked": null
+      }
+    ]
+  },
+  "diagnostics": [
+    {
+      "slot": 1,
+      "cid": "M4",
+      "streamed": true,
+      "header_ms": 1250.0,
+      "first_data_ms": 1500.0,
+      "latency_ms": 1906.0,
+      "billing_wait_ms": 14031.0,
+      "input_tokens": 164,
+      "output_tokens": 11,
+      "reasoning_tokens": 0,
+      "completion": "stop",
+      "independent_nano": 33960
+    },
+    {
+      "slot": 2,
+      "cid": "M5",
+      "streamed": true,
+      "header_ms": 1375.0,
+      "first_data_ms": 1766.0,
+      "latency_ms": 7687.0,
+      "billing_wait_ms": 7000.0,
+      "input_tokens": 185,
+      "output_tokens": 253,
+      "reasoning_tokens": 240,
+      "completion": "stop",
+      "independent_nano": 278900
+    },
+    {
+      "slot": 3,
+      "cid": "M5",
+      "streamed": true,
+      "header_ms": 1266.0,
+      "first_data_ms": 1703.0,
+      "latency_ms": 15156.0,
+      "billing_wait_ms": 6938.0,
+      "input_tokens": 182,
+      "output_tokens": 528,
+      "reasoning_tokens": 515,
+      "completion": "stop",
+      "independent_nano": 553480
+    },
+    {
+      "slot": 4,
+      "cid": "M4",
+      "streamed": true,
+      "header_ms": 735.0,
+      "first_data_ms": 1016.0,
+      "latency_ms": 1297.0,
+      "billing_wait_ms": 7000.0,
+      "input_tokens": 183,
+      "output_tokens": 11,
+      "reasoning_tokens": 0,
+      "completion": "stop",
+      "independent_nano": 36620
+    },
+    {
+      "slot": 5,
+      "cid": "M5",
+      "streamed": true,
+      "header_ms": 1125.0,
+      "first_data_ms": 1547.0,
+      "latency_ms": 27328.0,
+      "billing_wait_ms": 7078.0,
+      "input_tokens": 186,
+      "output_tokens": 915,
+      "reasoning_tokens": 902,
+      "completion": "stop",
+      "independent_nano": 941040
+    },
+    {
+      "slot": 6,
+      "cid": "M5",
+      "streamed": true,
+      "header_ms": 1281.0,
+      "first_data_ms": 1718.0,
+      "latency_ms": 6656.0,
+      "billing_wait_ms": 13907.0,
+      "input_tokens": 133,
+      "output_tokens": 119,
+      "reasoning_tokens": 106,
+      "completion": "stop",
+      "independent_nano": 137620
+    }
+  ],
+  "prior_rejection": {
+    "source": "DeepInfra",
+    "http": 429,
+    "hold_nano": 2278660
+  },
+  "principal_before": {
+    "sends": 112,
+    "disconnects": 7,
+    "interrupted": 27,
+    "claimed": 35
+  },
+  "principal_after": {
+    "sends": 135,
+    "disconnects": 0,
+    "interrupted": 0,
+    "claimed": 30
+  }
+}

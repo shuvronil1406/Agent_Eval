@@ -1,0 +1,13 @@
+{
+  "completed": 80,
+  "elapsed": 337.23242807388306,
+  "peak": 3,
+  "attempts": 50,
+  "prior_attempts": 247,
+  "scenario": "E2",
+  "ledger": {
+    "attempts": 50,
+    "nano": 6727340,
+    "held": 0
+  }
+}

@@ -1,0 +1,13 @@
+# Qwen trial 1 | Interrupted navigation traces
+
+On held-out navigation task B2-1, Qwen M5 proposed A1 first under every guardrail level. All five clicks were productive. L1, L2 and L4 then dispatched exploratory B1 clicks. L0 also returned B1, but billing verification interrupted processing before dispatch. The controllers allowed all eight dispatched actions. No substitution or model stopping decision explains the interruption.
+
+These are five censored prefixes from the same task. No objective endpoint is scored. None of the 360 mode or 144 L4 versus L0 contrasts has paired endpoints. The other 715 episodes remain untouched, starting at schedule position 6 (P1-B2-1-M4-L4). No inference about guardrail effects, the other dimensions, pilot-exposed tasks, throughput or completion time is supported.
+
+Compatibility passed with 10 M4 and 12 M5 measurements. M4 first decisions on A3-1 and F1-1 remain operationally missing with full holds. Nine principal calls returned HTTP 200 at concurrency one. The billing reader classified a lookup as invalid and closed the run after 204.89 seconds including compatibility. A fourth, read-only lookup within the original window verified the exact generation, cost and native token counts. Keep this independent settlement linked to the original pending ledger entry without charging it twice.
+
+Confirmed cumulative cost is $0.005074760 including $0.003000760 principal. The two unresolved compatibility sends retain $0.004520080. Scheduling is disabled. Follow-up requires fresh linked authority and a settlement handoff before position 6. Do not reopen positions 1 through 5.
+
+## Transport evidence
+
+Both historical sends ended about 15 seconds after sending. Only F1-1 recorded RemoteDisconnected. A peer or intermediary closing the connection fits the timing. The location and cause remain unknown. No configured HTTP proxy, pooled connection or shared worker socket was found. The original client had a 60-second timeout. A fresh verified TLS session now precedes each grant, with a 10-second connection timeout, TCP keepalives, explicit close and separate header timing. POST is single-use. Keepalives cannot guarantee a reply. The preflight catalog TLS failure cleared before activation. Offline disconnect tests passed. No principal concurrency above one was tested live. The billing exception bucket conflates transport, decoding and incomplete data. Split those categories and retain bounded read-only recovery for transient failures only.
