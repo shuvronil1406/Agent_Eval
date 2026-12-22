@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env*
+/results_5b/project.sqlite*

@@ -1,0 +1,15 @@
+# Browser replay and historic verification dependencies used on Windows with Python 3.11
+playwright==1.64.1
+httpx==0.28.1
+# Optional archived analysis sources
+numpy==2.4.6
+pandas==3.0.3
+matplotlib==3.11.2
+Pillow==12.3.0
+# Additional historical worker/token estimation dependencies. No collection is supported.
+h2==4.3.0
+hpack==4.2.0
+hyperframe==6.2.0
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+tokenizers==0.22.2

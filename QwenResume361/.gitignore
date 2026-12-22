@@ -2,3 +2,8 @@
 .env*
 __pycache__/
 *.sqlite*
+
+/AUTH.json
+/RUN_MANIFEST.json
+/QUEUE.json
+/queue.tmp

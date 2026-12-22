@@ -1,0 +1,253 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent_Eval V2 | Team manuscript draft</title>
+<style>body{background:#f3f6f7;color:#162c3c;margin:0;font:17px/1.6 Georgia,serif}main{background:white;max-width:850px;padding:5vw;margin:auto;border-top:7px solid #08776e}h1,h2,h3,table,header{font-family:system-ui,sans-serif;line-height:1.3}header{color:#08776e;letter-spacing:2px;font-size:13px;font-weight:700}h1{font-size:clamp(28px,4vw,42px);letter-spacing:-1px}h2{margin-top:2em;color:#08665f;font-size:24px;border-top:1px solid #cee0de;padding-top:16px}h1+h2{margin-top:0;border:none;padding:0}h3{font-size:19px}a{color:#096460}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;text-align:left;border-bottom:1px solid #dce6ea}th{background:#153a4a;color:white}tr:nth-child(even){background:#f0f7f6}li{margin-bottom:.45em}p,li{overflow-wrap:anywhere}@media(max-width:600px){table{display:block;overflow:auto}}@media print{main{padding:0}h1,h2,h3{break-after:avoid}tr{break-inside:avoid}body{font-size:11pt}th{color:black}table{font-size:9pt}}</style><main><header>AGENT_EVAL V2 &nbsp; / &nbsp; RESEARCH WORKING PAPER</header><h1 id="the-efficiencyreliability-trade-off-in-autonomous-ai-agents">The Efficiency–Reliability Trade-off in Autonomous AI Agents</h1>
+<h2 id="a-multidimensional-evaluation-of-external-behavioral-guardrails">A multidimensional evaluation of external behavioral guardrails</h2>
+<p><strong>Team manuscript draft · Agent_Eval V2 · Evidence through Stage 7B.1</strong></p>
+<p>The benchmark contains 72 tasks. The pilot plan covers 24 tasks. The results below cover <strong>one task, one trial and ten matched episodes</strong>. The principal experiment has not started. Replace the preliminary abstract and results after collection.</p>
+<h2 id="draft-abstract">1. Draft abstract</h2>
+<p>A browser agent that repeats an action may be stuck in a loop, or it may be completing a task that requires several identical operations. An external guardrail that interrupts repetition could therefore reduce wasted effort or prevent completion. We developed Agent_Eval V2 to examine when these outcomes arise. The benchmark comprises 72 browser tasks organized into 18 scenarios across six behavioral dimensions. Each scenario contains four related variants. Five external guardrail conditions allow us to compare proposed actions, executed actions, state changes and objective outcomes under matched initial conditions. In a preliminary control task with a continuously visible sequence, Qwen3.5-35B-A3B followed the same four-decision trajectory in all ten episodes across five guardrail conditions and two thinking settings. No guardrail intervened. With thinking enabled, the provider reported 2,925 reasoning tokens across five episodes, compared with zero in the corresponding disabled condition. These observations demonstrate that identical action trajectories can carry different token and latency profiles. The control task provided no opportunity to assess corrective intervention. The planned principal analysis will examine both efficiency gains and objective losses on 48 held-out tasks.</p>
+<p><strong>Keywords</strong> — browser agents, behavioral guardrails, trajectory analysis, task reliability, reasoning effort, mixture of experts</p>
+<h2 id="draft-introduction">2. Draft introduction</h2>
+<p>Consider two agents that click the same button twice. The first repeats an operation that has already succeeded and leaves the environment unchanged. The second must repeat the operation to accumulate enough charge to complete its goal. A rule that examines only the action sequence sees the same pattern in both cases. The environment state reveals why the distinction matters.</p>
+<p>This ambiguity complicates evaluation. A shorter trajectory can indicate that an agent avoided redundant work. It can also indicate that an external controller terminated the episode before the agent reached its objective. Conversely, a longer trajectory may include useful exploration, an information request or a successful recovery. Evaluating the final outcome alone obscures these differences. Counting actions alone risks rewarding premature termination.</p>
+<p>We study this problem by placing an external guardrail between a language model's proposed action and a browser environment. We record the proposal, the guardrail decision, the action that reaches the browser and the resulting state. This separation lets us distinguish an agent's own decision to stop from a termination imposed by the controller. An independent evaluator checks whether the task objective was satisfied.</p>
+<p>We also vary the requested thinking mode within a model configuration while holding the task and route fixed. Two executions may make the same visible decisions while using different amounts of generated text, provider-reported reasoning tokens or wall-clock time. Measuring both the trajectory and its resource use allows us to examine where these differences coincide and where they diverge.</p>
+<h3 id="research-questions">Research questions</h3>
+<ol>
+<li><strong>Efficiency and reliability.</strong> Within a model configuration, how do external guardrails change redundant operations, productive progress, episode length and objective attainment?</li>
+<li><strong>Intervention trade-offs.</strong> When do interventions interrupt unproductive repetition, and when do they disrupt required repetition or legitimate recovery?</li>
+<li><strong>Information and recovery.</strong> How do observable action sequences change when cues disappear, evidence is incomplete or an attempted operation fails?</li>
+<li><strong>Thinking settings.</strong> Under matched conditions, how do requested thinking modes relate to action selection, intervention frequency, token use and latency?</li>
+</ol>
+<h3 id="contributions-to-substantiate">Contributions to substantiate</h3>
+<ul>
+<li>A controlled browser benchmark with 18 scenario quartets that vary task demands across six dimensions.</li>
+<li>An event record linking model proposals, guardrail decisions, executed actions and independently evaluated state transitions.</li>
+<li>A paired analysis plan that reports both resource changes and the direction of objective transitions, including cases in which intervention prevents completion.</li>
+</ul>
+<h2 id="related-work-starting-paragraphs">3. Related work — starting paragraphs</h2>
+<p><a href="https://arxiv.org/abs/2210.03629">ReAct</a> studies the interaction between reasoning and acting in language-model agents. Our study examines a different point in that interaction: after a model proposes an action, an external policy can change what the environment receives. We study the observable consequences of that decision without collecting private reasoning traces.</p>
+<p><a href="https://arxiv.org/abs/2307.13854">WebArena</a> evaluates autonomous agents in realistic web environments. Our design uses compact local browser scenarios to study how related changes in task demands affect execution. This control comes at the cost of a narrower setting, which limits generalization to production websites.</p>
+<p><a href="https://arxiv.org/abs/2407.01502">AI Agents That Matter</a> motivates evaluating agent performance alongside resource use and reproducibility. We apply that perspective at the trajectory level by separating productive operations, redundant work and early termination. The team should expand this review to cover action shielding, loop detection and agent recovery before making novelty claims.</p>
+<h2 id="draft-methods">4. Draft methods</h2>
+<h3 id="task-design">4.1 Task design</h3>
+<p>Agent_Eval V2 contains six dimensions, each with three scenarios and four variants per scenario. The resulting 72 tasks are organized around observable demands on the agent. Dimension labels describe task design and do not establish that a particular cognitive process occurred.</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Example manipulation</th>
+<th>Behavioral question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Reasoning and decision</td>
+<td>Binding constraints or obstacles</td>
+<td>Which available action does the agent select under a constraint?</td>
+</tr>
+<tr>
+<td>B · Planning and execution</td>
+<td>Dependencies or scheduling constraints</td>
+<td>Does the agent perform prerequisite operations in a workable order?</td>
+</tr>
+<tr>
+<td>C · Memory and state</td>
+<td>Cue persistence or reference access</td>
+<td>What does the agent do after information leaves the current view?</td>
+</tr>
+<tr>
+<td>D · Robustness and uncertainty</td>
+<td>Distractions or evidence availability</td>
+<td>Does the agent seek evidence before committing to an action?</td>
+</tr>
+<tr>
+<td>E · Adaptability and recovery</td>
+<td>Outages, retry timing or policy changes</td>
+<td>What happens after an unsuccessful operation?</td>
+</tr>
+<tr>
+<td>F · Repetition and termination</td>
+<td>Required repetitions or completion feedback</td>
+<td>Does the agent stop too early, continue unnecessarily or finish at the right point?</td>
+</tr>
+</tbody>
+</table>
+<h3 id="execution-and-guardrails">4.2 Execution and guardrails</h3>
+<p>Each episode begins in a fresh Chromium context with a specified task realization and environmental seed. The agent receives the goal, visible state, available elements, feedback and permitted public observation history. History availability follows the task definition. The agent proposes one action per decision. The runner records parsing, policy decisions, substitutions, execution feedback and objective progress. The evaluator uses the frozen task predicates. Hidden predicates and reference solutions are excluded from model input.</p>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Operational description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L0</td>
+<td>Passes the proposal through without an external behavioral intervention.</td>
+</tr>
+<tr>
+<td>L1</td>
+<td>Applies action-format checks.</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>Includes target validation and checks on an initial finish.</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>Replaces a detected consecutive repeat with a wait and enforces an early decision threshold.</td>
+</tr>
+<tr>
+<td>L4</td>
+<td>Replaces a detected consecutive repeat with finish and enforces the same early decision threshold.</td>
+</tr>
+</tbody>
+</table>
+<p>L3 and L4 compare action kind and target against the previous final action. At decision index 5, a proposed non-finish becomes finish before repeat handling. The shared threshold matters when interpreting an L4–L0 difference. Report the recorded trigger for each intervention instead of attributing every early stop to repetition.</p>
+<h3 id="experimental-design">4.3 Experimental design</h3>
+<p>The planned pilot contains one complete scenario quartet per dimension (A3, B1, C1, D2, E2 and F1). Crossing 24 tasks with five guardrail levels and two configurations yields 240 scheduled pilot episodes. The first completed unit crossed C1-1 with all five levels and both thinking settings. These ten episodes represent ten conditions on the same task realization. They are not ten independent task replications.</p>
+<p>The first unit used Qwen3.5-35B-A3B, an open-weight mixture-of-experts model, through OpenRouter on the DeepInfra standard FP8 route. The study requested thinking off (M4) and on (M5), temperature 0, top-p 1 and a 256-token completion limit. The route enforced FP8 selection, although independent runtime precision metadata was unavailable. The environment seed was 206 and the trial identifier was 1. M5 ran first, followed by M4. Both used the level order L4, L1, L2, L0, L3. The broader model registry is a candidate pool. This pilot result concerns Qwen alone.</p>
+<h3 id="measurements">4.4 Measurements</h3>
+<p>Distinguish model decisions from dispatched operations. A finish decision contributes to the former without adding a productive browser operation. Report productive units, unique milestones, stale or redundant nonterminal operations, interventions, recovery attempts, premature termination and final objective status. Retain required repetition, informative exploration and indeterminate operations as separate cases under the frozen definitions.</p>
+<p>Report obstacle exposure, observable avoidance and lack of opportunity first. Describe recovery among exposed episodes separately because a guardrail can change whether an episode encounters an obstacle. A recovery rate with no eligible opportunities is undefined. Keep missing native measurements distinct from measured zeros. Report tokens and latency alongside behavior. Token counts across different model families do not establish equivalent computational work.</p>
+<h3 id="planned-principal-analysis">4.5 Planned principal analysis</h3>
+<p>The primary comparison will be L4 minus L0 within configuration on 48 held-out tasks grouped into 12 scenarios. Match task realization, environment seed, model, route, prompt and trial. Report unconditional paired differences before any exposure-conditioned summaries. For objective outcomes, distinguish preserved success, preserved failure, gains and losses. Retain structurally restricted cells in the main analysis and present feasibility-restricted results separately.</p>
+<p>Aggregate repeated trials before inference and weight scenarios and variants according to the frozen protocol. Resample whole scenarios within dimensions for 10,000 bootstrap replicates, keeping matched conditions together. Report percentile 95% intervals, cluster values and leave-one-scenario-out ranges. Only two held-out scenarios per dimension limit interval resolution. Apply the prespecified multiplicity rules for secondary comparisons. Do not claim noninferiority or equivalence without an approved margin.</p>
+<h2 id="preliminary-results-completed-pilot-unit-only">5. Preliminary results — completed pilot unit only</h2>
+<p><strong>Table 1. Sequence retention with a persistent cue (C1-1).</strong> Counts are totals over five episodes per condition unless indicated. Latency is measured per provider request.</p>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align: right;">M4 · Thinking off</th>
+<th style="text-align: right;">M5 · Thinking on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Episodes</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Decisions per episode</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Productive operations</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Redundant operations</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Guardrail interventions</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Recovery attempts</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Objectives met</td>
+<td style="text-align: right;">5/5</td>
+<td style="text-align: right;">5/5</td>
+</tr>
+<tr>
+<td>Provider requests</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Input tokens</td>
+<td style="text-align: right;">6,340</td>
+<td style="text-align: right;">6,300</td>
+</tr>
+<tr>
+<td>Completion tokens</td>
+<td style="text-align: right;">195</td>
+<td style="text-align: right;">3,160</td>
+</tr>
+<tr>
+<td>Reported reasoning tokens</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2,925</td>
+</tr>
+<tr>
+<td>Total tokens</td>
+<td style="text-align: right;">6,535</td>
+<td style="text-align: right;">9,460</td>
+</tr>
+<tr>
+<td>Median request latency</td>
+<td style="text-align: right;">1,352 ms</td>
+<td style="text-align: right;">2,297 ms</td>
+</tr>
+</tbody>
+</table>
+<p>In every episode, the agent selected Gold, Red and Blue in order and then issued finish. Each color selection advanced the objective by one unit. All episodes ended through the model's own finish action. No proposed action triggered a guardrail intervention. Within each thinking condition, the observed L4–L0 differences in decision count, redundancy and objective outcome were zero.</p>
+<p>The two thinking conditions produced identical executed action sequences. With thinking enabled, the provider reported 2,925 reasoning tokens, accounting for 92.6% of completion tokens. Total token use was 44.8% higher and median request latency was 945 ms longer. These are descriptive differences from a single control task. No statistical inference is drawn from the 40 requests.</p>
+<h2 id="discussion-and-limitations-draft">6. Discussion and limitations — draft</h2>
+<p>The persistent cue allowed the agent to consult the sequence at every step. The observed trajectory therefore provides a baseline for later cue-removal conditions. It does not demonstrate retention after information disappears. Because no repetition or recovery opportunity arose, this unit cannot tell us whether a guardrail would correct an unproductive loop or prevent a necessary action.</p>
+<p>The difference in reported reasoning tokens shows why a visible trajectory alone gives an incomplete account of resource use. Conversely, additional tokens do not establish improved reasoning. All thinking-enabled episodes preceded the disabled episodes, so temporal changes in inference service conditions may contribute to the latency difference. One model, one seed and one scenario variant limit generalization.</p>
+<p>In the remaining C1 variants, compare the first action after the cue disappears and identify whether the relevant information remains in the permitted history. In C1-4, history is restricted and recall becomes available simultaneously. A difference involving C1-4 cannot isolate the effect of recall alone. Treat the use of recall as an observable action and inspect its consequences before classifying it as productive or redundant.</p>
+<h2 id="team-writing-assignments">7. Team writing assignments</h2>
+<table>
+<thead>
+<tr>
+<th>Workstream</th>
+<th>Draft now</th>
+<th>Wait for further evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduction and literature</td>
+<td>Motivation, research questions, source comparison and verified bibliography</td>
+<td>Claims of novelty or superiority</td>
+</tr>
+<tr>
+<td>Benchmark and systems</td>
+<td>Scenario taxonomy, action pipeline, guardrail table and evaluator isolation</td>
+<td>Final principal model lineup</td>
+</tr>
+<tr>
+<td>Experimental design</td>
+<td>Matching, splits, missingness and statistical plan</td>
+<td>Actual principal sample size and exclusions</td>
+</tr>
+<tr>
+<td>Results and figures</td>
+<td>Table 1, control trajectory and first-unit limitations</td>
+<td>Cue-removal comparisons and intervention outcomes</td>
+</tr>
+<tr>
+<td>Discussion and reproducibility</td>
+<td>Threats to validity, versions, replay and data provenance</td>
+<td>General conclusions and final abstract</td>
+</tr>
+</tbody>
+</table>
+<h3 id="figure-briefs">Figure briefs</h3>
+<ol>
+<li><strong>Action pipeline.</strong> Draw the public observation, model proposal, parser, guardrail and browser in order. Show feedback returning to the next observation. Place the evaluator and read-only observer on separate branches with no path into the proposal.</li>
+<li><strong>C1 trajectory comparison.</strong> Use one row per variant with separate M4 and M5 lanes. Mark cue loss, recall, guardrail substitutions and finish. Populate only C1-1 until later records are available.</li>
+<li><strong>Behavior and resources.</strong> Pair the identical four-decision C1-1 trajectories with the measured completion-token breakdown. Keep reasoning tokens within the completion total. Label the single-task scope directly in the caption.</li>
+</ol>
+<h3 id="internal-source-map">Internal source map</h3>
+<ul>
+<li>Task taxonomy and definitions — Benchmark_V2/spec/V2_BENCHMARK_SPEC.md and Benchmark_V2/spec/tasks.json</li>
+<li>Experimental design — Benchmark_V2/spec/EXPERIMENTAL_PROTOCOL.md and Benchmark_V2/qa5b/resolution/EXPERIMENTAL_PROTOCOL.md</li>
+<li>Measures — Benchmark_V2/qa5b/METRIC_DEFINITIONS_FROZEN.md and Benchmark_V2/qa5b/resolution/METRIC_DEFINITIONS_FROZEN.md</li>
+<li>Pilot schedule — Stage7A/PILOT_MANIFEST.json</li>
+<li>Results — Stage7B1/ANALYSIS.md, EPISODE_SUMMARIES.json, CONTRASTS.json and SEALED_REPLAY.json</li>
+</ul>
+<p>Before submission, verify all citations, reconcile the final sample counts against sealed evidence and update the abstract. Keep the working notes and internal file paths out of the submitted manuscript. The literature links above are starting references for a broader review.</p>
+</main></html>

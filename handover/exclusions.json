@@ -1,0 +1,210 @@
+{
+  "QwenAmend/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "61e6ad1569faa4c782688bca7d5ba2eae9794c81853e63df61453855c1678c7b"
+  },
+  "QwenAmend/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "31c96fcaddccd3ab794cd013d7105848950c3dc664f4782593c3fef330c7075f"
+  },
+  "QwenContinuous/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "40d0f31165e5a459f15801b7cd193d892ed405e59d8f45bba2cc318dbb30254b"
+  },
+  "QwenContinuous/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "32b3f6969f44f833731bcdbc80c24239a4de4e4ca8c26fdcbb81ebd92a36123c"
+  },
+  "QwenDelivery/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "7d622743c02a18da641748ff874febf49ff4ddeea4b646f159289f01f765de28"
+  },
+  "QwenDelivery/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "0f6a5c30543d564e53d68e9ed484ffedc76f47376886e4f473a03e690fc25dc7"
+  },
+  "QwenDeliveryResume/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "48a873d286d1459ba50fa36e0cb7c1e5c44bf2f684fc5c7a0fc567cbe158c5e1"
+  },
+  "QwenDeliveryResume/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "b5a70b9367abb8e1656df9909f86d227935da0e12dc1e876f6a99b150c79a915"
+  },
+  "QwenHotspot/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "62dfec070e8449e5a6d1f9de7f4715e4a23f196265d8fcda5b9e6b337805ea32"
+  },
+  "QwenHotspot/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "42e29e39aae5449cfac98b619810ba91bd22305eb32a80ae95734897a49f38fc"
+  },
+  "QwenHotspot/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "dcae7275e6dffbe4f3a9a7740d2b2ba451c9a8840403173a339f6c856c55cd1b"
+  },
+  "QwenHotspot66/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "4393c09c60a97d06544e7bc6a310b233213e421c4aa6a79a471845990f9c6d15"
+  },
+  "QwenHotspot66/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "7e454d6695d9943cca7b605e692bbb817552b0815da1603c957294accc4f12f4"
+  },
+  "QwenHotspot66/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "39398f3c722afdd0ddf121ad6a7b9b03a9a27a8d7f6a45a250b650c6fac035bd"
+  },
+  "QwenHotspotResume/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "513cdea4062e21ddec6cd2565704b7fb4bfc38aedba28d7bfc0d3080ebc31a89"
+  },
+  "QwenHotspotResume/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "a0479dbd22d457a031d5bef74a2b9aa6d75329a65e3001752ada4bb54c5a657c"
+  },
+  "QwenHotspotResume/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "ddb318512abdd532ecb7dccab3aa3b528b619f5f1bbc3a5578218f470e20d086"
+  },
+  "QwenHotspotResume/queue.tmp": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "ec7669473a03ffb474a94b208434c0203c4b5e6956ed27e6026538180be699df"
+  },
+  "QwenPaced/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "82ab79023012179947b2ae696c39ac7d4e7811ef558eb456b13c33365ac9d42d"
+  },
+  "QwenPaced/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "c97f529a973eeb5000e44ec88dc84cea7554480174efb5be759533fa5ade02f3"
+  },
+  "QwenPaced/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "b7c0afa8ca8c61fd9f8a3471c04001bf1abcf37909cda698779b6b2e86f67903"
+  },
+  "QwenPrincipal/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "0907d6b4ff748c30de27462c34f19f291ba4093df7217049a75530574cb73e73"
+  },
+  "QwenPrincipal/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "469a6c8a7b3a842ba2f1ef28e2da21227ccef938ce89c3590b37e74b14a7f887"
+  },
+  "QwenRenew/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "25fa67bc8e2da136398980cef8e552f7405a583463b869bfe9af8a7670ecceb3"
+  },
+  "QwenRenew/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "9fddc346cbdf528c7eda36329c2835389a16cfdd23925fd8b6e9edea91321628"
+  },
+  "QwenResume206/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "af81b13266f3c6a143ef87ba1c00629af982f031580c688e1cee5a53f989863e"
+  },
+  "QwenResume206/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "4010f00fc3ee57db931d725c6746a057dfe907af96b1ab0c68c54d72fb4552a3"
+  },
+  "QwenResume206/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "596d638457f3ef9d777cd023b7091b864a9c5e9a129963bd3c92c642f5d317f0"
+  },
+  "QwenResume296/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "864a1876e293e87c498a6e7d73bfd062a19c816c34dcad4d9bad45aa180ecbb6"
+  },
+  "QwenResume296/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "fbbf16a7aafc35ea424f149bc3a6b954761c27e53f7b287c3624bfcd9a685dab"
+  },
+  "QwenResume296/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "9476974ce1afddde9879133374eb1b96d06d0dac76d9133bed0fc35355ee5d79"
+  },
+  "QwenResume306/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "29f09fbb42465b3640a73830fa217aefd113eb82b736382e1398ee862fc068a0"
+  },
+  "QwenResume306/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "4485b742e8c7878a8ae1cf1afa1cbea7678898d2ae87578b8905933755fb159c"
+  },
+  "QwenResume306/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "62af002082d4817847d5242ab83b16e774837e022148cae395bf7eb8db33d679"
+  },
+  "QwenResume361/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "4134245f7b151cd1214c0949c95ad4f1f6a4653526330a969e7e1721f8139b7c"
+  },
+  "QwenResume361/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "6f4c543a26f786f2020d1848239b43938490d82bae4aa267cd28cbe58fc6be5c"
+  },
+  "QwenResume361/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "7c4a413239d3bbd7af5d750f16e9d1517ccb63815a9d4e3a7b81e4107c9ec29d"
+  },
+  "QwenResume371/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "158a5c622d281c26bde1a6ce411f31a04a2f453555b4999c5e3a904c5a48494c"
+  },
+  "QwenResume371/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "39565897c69082b2f2e6f2ab0f327a90337741fe4215569c4d200bc50d70d07d"
+  },
+  "QwenResume371/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "66b3bb890a1187d7a80b3229cc3d455b35da7bf2c60857bcf1ff6107b1bdd94e"
+  },
+  "QwenResume531/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "cf8f734d4446deca3e3c25cdfffe8222cb56665ae68474f3203603352d2ec605"
+  },
+  "QwenResume531/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "e381c6aebc4779ed91cf701b9435de53d3da9fec977c98852825a348c4900bce"
+  },
+  "QwenResume531/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "8384f0e9a5c7b17a38992462f1fe472ec7975ddc47141c854e943f9aa94ae90c"
+  },
+  "QwenResume591/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "5c24ca99782802c0b45a96f9452aab1a741653dc7214716903d8f521aeb94afe"
+  },
+  "QwenResume591/QUEUE.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "fc9ea2e77966cc43ed3cce13089b37a4d213deddb210c3772b8d1ef4b9ac1d73"
+  },
+  "QwenResume591/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "026ed631d50d263508e78f6b797cddc5470b30ddc5ad22c5c303ba75faf946c9"
+  },
+  "QwenStable/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "b674fc9133d2d77e105365db16d03ca9672cd4b2641fb3e83a5ae583d7657dc3"
+  },
+  "QwenStable/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "fed9bd95117a8625f9906eed220d3fe2f7affc293c35ad11a1bc3a0e7c3d9ee5"
+  },
+  "QwenTransport/AUTH.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "1e6d37914398678387e0d38fb49b8e7cfa3df7ababa6b83c9013d2d6aa677d71"
+  },
+  "QwenTransport/RUN_MANIFEST.json": {
+    "reason": "Local authority, embedded authority or transient scheduler state.",
+    "sha256": "1d4cdcef0964af004450174b047c7a9cb461bf5b3a457824ed558fdda9fd8956"
+  },
+  "Stage6B1/PROVIDER_DISCOVERY_REPORT.md": {
+    "reason": "Account fields. Separate public derivative in handover/exports.",
+    "sha256": "e5e705b46da93369153832da5cd31128110bcf33531cee9fd85ac15c74477960"
+  },
+  "Stage6B1/VERIFIED_MODEL_REGISTRY.json": {
+    "reason": "Account fields. Separate public derivative in handover/exports.",
+    "sha256": "68097014415eb9119d173672bd238c6f63fe67cff65818fa52cf045fd829f433"
+  }
+}
