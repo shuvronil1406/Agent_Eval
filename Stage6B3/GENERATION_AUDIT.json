@@ -1,0 +1,26 @@
+{
+  "provider_name": "DeepInfra",
+  "model": "qwen/qwen3.5-35b-a3b-20260224",
+  "service_tier": "default",
+  "quantization": null,
+  "native_tokens_prompt": 101,
+  "native_tokens_completion": 11,
+  "native_tokens_reasoning": 0,
+  "native_tokens_cached": 0,
+  "total_cost": "0.00002514",
+  "finish_reason": "stop",
+  "is_byok": false,
+  "generation_hash": "acd81b165fd6706b5f74bcb0fa8597fd051feb7ecaa72b522965476376af58b1",
+  "available_fields": [
+    "provider_name",
+    "model",
+    "service_tier",
+    "native_tokens_prompt",
+    "native_tokens_completion",
+    "native_tokens_reasoning",
+    "native_tokens_cached",
+    "total_cost",
+    "finish_reason",
+    "is_byok"
+  ]
+}

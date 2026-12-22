@@ -1,0 +1,25 @@
+{
+  "authorization": "Stage 6B.3.1 section 4",
+  "original": "route substitution",
+  "original_rule": "literal equality",
+  "corrected_rule": "exact catalog id or exact bound canonical slug",
+  "mapping": {
+    "requested": "qwen/qwen3.5-35b-a3b",
+    "catalog": "qwen/qwen3.5-35b-a3b",
+    "canonical": "qwen/qwen3.5-35b-a3b-20260224",
+    "revision": null,
+    "snapshot_sha256": "11691808eeaf1fb4c1084d60881c2c455da6dd0ef1377168f7b1ca7c0387cd8c",
+    "catalog_captured": "2026-12-18T05:38:13.805487+00:00",
+    "verified_epoch": 1797575672.981868
+  },
+  "original_response_identity": null,
+  "generation_model": "qwen/qwen3.5-35b-a3b-20260224",
+  "evidence_sha256": "be70fbe64449b182296c1a87e51118b83d10ae217592a5b6383ab4cb0d553610",
+  "original_record_sha256": "33acd05152ecb1b574ddbb541c0035be35b0a6e1be73e77ff8777b0ac41ee17d",
+  "resolved_epoch": 1797575673.850094,
+  "uncertainty": "Original response identity unavailable. FP8 not independently reported.",
+  "original_nano": 25140,
+  "additional_nano": 0,
+  "original_state_preserved": true,
+  "decision": "resolved for continuation"
+}

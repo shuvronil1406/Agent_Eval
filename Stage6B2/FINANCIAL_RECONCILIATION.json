@@ -1,0 +1,14 @@
+{
+  "version": "6B.2.0",
+  "status": "preflight_blocked",
+  "requests": 0,
+  "grants": 0,
+  "posted_usd": "0",
+  "reserved_usd": "0",
+  "uncertain_usd": "0",
+  "integration_remaining_usd": "0.50",
+  "project_local_remaining_usd": "9.410937168",
+  "external_balance_refreshed": false,
+  "ledger_initialized": false,
+  "automatic_retries": 0
+}

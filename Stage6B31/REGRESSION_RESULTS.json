@@ -1,0 +1,44 @@
+{
+  "commands": [
+    "python -B Stage6B22/verify.py",
+    "python -B Stage6B3/check.py",
+    "python -B Stage6B3/offline.py",
+    "python -B Stage6B3/http_test.py",
+    "python -B Stage6B31/test631.py"
+  ],
+  "previous": [
+    83,
+    14
+  ],
+  "additional_http_fixture": "pass",
+  "new_tests": [
+    "test_all_models",
+    "test_bill",
+    "test_capture",
+    "test_credential",
+    "test_exposure",
+    "test_history",
+    "test_interrupted",
+    "test_limit",
+    "test_payload",
+    "test_reject",
+    "test_retry",
+    "test_synthetic_truncation"
+  ],
+  "total": 109,
+  "failed": 0,
+  "expected_rejections": "passing assertions",
+  "files": {
+    "continue_live.py": "7fccb2fdcc4731615e219e8ef3e4f73778c7c74a8b1b6dec8ddf3f9247025944",
+    "identity.py": "cfa9777b08749754b0920b49dbb0cd4678694ba74a500dd1511c7b7304f505e9",
+    "control.py": "67935a62c1956fb886ef4645301204bd4b7242a16bb80734df2ed54bd8034aad",
+    "session.py": "8246ae2f0ca900f17594d05d91ab4cd1ebf3a7f89a2e4057cb03e470f6ed024c",
+    "provider.py": "33f283cb80a06dfbefc9b5650826625a8c3d325362fbf2bed4a614e26e1a358a",
+    "wire.py": "bbcc8e95fe7542d77c76aa4b6ee6e4ad8fcc22322e393a0dfce944722b86049a",
+    "observer.py": "b39d05ee6a0132b7936ce0d5222afc0e49cdcdf0a1eb9420d4f7030a5541115f",
+    "port.py": "210a0dc866cdd1d5ef41dce7703875df6db77df5cd6d38565a38e2cf5bc876ea",
+    "plan.json": "e3f7973b1ebf142516723e449193103c98377d70ee5dbcb994004d99d1abbdd5",
+    "test631.py": "2e928290828561cb69b9fae18c2188bd67f6a4b477720f513e92a9008270286b",
+    "METADATA.json": "4d90bd4c9473819be34d868455f965985586cb17288c0395d7ef986d64dfaac5"
+  }
+}

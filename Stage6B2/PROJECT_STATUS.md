@@ -1,0 +1,1 @@
+6B.2.0 stopped before inference at financial preflight. Scheduling disabled. Obtain verified route-specific formatting and token bounds plus complete charge terms before bridge installation, testing and fresh headroom checks. No pilot readiness or Stage 7 activity.

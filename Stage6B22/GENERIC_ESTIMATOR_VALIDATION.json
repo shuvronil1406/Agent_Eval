@@ -1,0 +1,602 @@
+[
+  {
+    "config": "M1",
+    "case": "public",
+    "estimate": {
+      "tier": "C",
+      "bytes": 784,
+      "framing": 192,
+      "input": 976,
+      "output": 256,
+      "payload": "483e46e586c15a82ae37b671937f6592ad7e3eef18d62a2d8f836c50a442bc5e",
+      "route": "0e8b12c73bd69f8d2e6aa90bfa7af2710a66c4a9f66905b1cb14afd2341b11de"
+    },
+    "native": null
+  },
+  {
+    "config": "M1",
+    "case": "history",
+    "estimate": {
+      "tier": "C",
+      "bytes": 51083,
+      "framing": 192,
+      "input": 51275,
+      "output": 256,
+      "payload": "69d3bf5ddcfd8c42a5db087f4eff0e2c9f51cd803adb33cf1ea6e59f29bbc53e",
+      "route": "0e8b12c73bd69f8d2e6aa90bfa7af2710a66c4a9f66905b1cb14afd2341b11de"
+    },
+    "native": null
+  },
+  {
+    "config": "M1",
+    "case": "unicode",
+    "estimate": {
+      "tier": "C",
+      "bytes": 868,
+      "framing": 192,
+      "input": 1060,
+      "output": 256,
+      "payload": "c5030f8ebbcebd6935593279a2c73c260ee6c9a41306518531a29e9f9f97d536",
+      "route": "0e8b12c73bd69f8d2e6aa90bfa7af2710a66c4a9f66905b1cb14afd2341b11de"
+    },
+    "native": null
+  },
+  {
+    "config": "M1",
+    "case": "malformed",
+    "estimate": {
+      "tier": "C",
+      "bytes": 810,
+      "framing": 192,
+      "input": 1002,
+      "output": 256,
+      "payload": "cf5dda52e1c633b5f47db69488a1512c870598ef0b3d5190858d54a45188c5ba",
+      "route": "0e8b12c73bd69f8d2e6aa90bfa7af2710a66c4a9f66905b1cb14afd2341b11de"
+    },
+    "native": null
+  },
+  {
+    "config": "M1",
+    "case": "at context",
+    "estimate": {
+      "tier": "C",
+      "bytes": 130624,
+      "framing": 192,
+      "input": 130816,
+      "output": 256,
+      "payload": "3cad3917b7bd2442dc66b6e54e1c1021c515c3edc957a792fd29c43035913252",
+      "route": "0e8b12c73bd69f8d2e6aa90bfa7af2710a66c4a9f66905b1cb14afd2341b11de"
+    },
+    "native": null
+  },
+  {
+    "config": "M1",
+    "case": "one byte over",
+    "expected_hold": true
+  },
+  {
+    "config": "M2",
+    "case": "public",
+    "estimate": {
+      "tier": "C",
+      "bytes": 790,
+      "framing": 192,
+      "input": 982,
+      "output": 256,
+      "payload": "d97c8d6ed728ff76dc0d09ae7b488acf3cd6c0fd0b74f9adf0b1f17dd24c999c",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M2",
+    "case": "history",
+    "estimate": {
+      "tier": "C",
+      "bytes": 51089,
+      "framing": 192,
+      "input": 51281,
+      "output": 256,
+      "payload": "f49a2601993884186c7ccf385728fb92e878fd619b473135bc7fc2798f5ec028",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M2",
+    "case": "unicode",
+    "estimate": {
+      "tier": "C",
+      "bytes": 874,
+      "framing": 192,
+      "input": 1066,
+      "output": 256,
+      "payload": "c2a164fd7dd9d73e68b49d3be1e731baafe6e3f38fbab0548f550f91b157fa87",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M2",
+    "case": "malformed",
+    "estimate": {
+      "tier": "C",
+      "bytes": 816,
+      "framing": 192,
+      "input": 1008,
+      "output": 256,
+      "payload": "13e7000a51140378d6ac65f822467fda1f792a9fee44a151614a2733843c228a",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M2",
+    "case": "at context",
+    "estimate": {
+      "tier": "C",
+      "bytes": 261696,
+      "framing": 192,
+      "input": 261888,
+      "output": 256,
+      "payload": "cdf7cbdcccd51f6dd6d541032da31bb682c9fbaa34896d5caca595d727df4135",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M2",
+    "case": "one byte over",
+    "expected_hold": true
+  },
+  {
+    "config": "M3",
+    "case": "public",
+    "estimate": {
+      "tier": "C",
+      "bytes": 789,
+      "framing": 192,
+      "input": 981,
+      "output": 256,
+      "payload": "26ad4363bd001ae125452b003b59cd7ef2ad37d41c03816b231d1957057b139f",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M3",
+    "case": "history",
+    "estimate": {
+      "tier": "C",
+      "bytes": 51088,
+      "framing": 192,
+      "input": 51280,
+      "output": 256,
+      "payload": "0c53eb29f3704a60eca9ee3e231b3eec0937378ae324b8e59cabe974b8f92f6e",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M3",
+    "case": "unicode",
+    "estimate": {
+      "tier": "C",
+      "bytes": 873,
+      "framing": 192,
+      "input": 1065,
+      "output": 256,
+      "payload": "e01a10a77821fd48a8fe3deaa5a3abc62ab638722324365516d9922a402fd29f",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M3",
+    "case": "malformed",
+    "estimate": {
+      "tier": "C",
+      "bytes": 815,
+      "framing": 192,
+      "input": 1007,
+      "output": 256,
+      "payload": "7421fd66980fa36558731c268416b9a6eaebbe8566c43c455fcc5acdae462c7c",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M3",
+    "case": "at context",
+    "estimate": {
+      "tier": "C",
+      "bytes": 261696,
+      "framing": 192,
+      "input": 261888,
+      "output": 256,
+      "payload": "64cdbf6557b93bbfe5b7e974863d78366617cf1cc1c7fe6db68df111903f4c15",
+      "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+    },
+    "native": null
+  },
+  {
+    "config": "M3",
+    "case": "one byte over",
+    "expected_hold": true
+  },
+  {
+    "config": "M4",
+    "case": "public",
+    "estimate": {
+      "tier": "C",
+      "bytes": 785,
+      "framing": 192,
+      "input": 977,
+      "output": 256,
+      "payload": "ff20e31ec220d896d5714a9c0c44dc9a66fe2f9027a2d878918a5d5359f822ed",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M4",
+    "case": "history",
+    "estimate": {
+      "tier": "C",
+      "bytes": 51084,
+      "framing": 192,
+      "input": 51276,
+      "output": 256,
+      "payload": "396a8f4362ae7df3c4a950d7c933e555786097702658c1833596f68adb1a1e19",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M4",
+    "case": "unicode",
+    "estimate": {
+      "tier": "C",
+      "bytes": 869,
+      "framing": 192,
+      "input": 1061,
+      "output": 256,
+      "payload": "2aaa05247a7e091a3cc5814f166f5b5c02a656e604fc568d7b4bb37b98c2cb3a",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M4",
+    "case": "malformed",
+    "estimate": {
+      "tier": "C",
+      "bytes": 811,
+      "framing": 192,
+      "input": 1003,
+      "output": 256,
+      "payload": "df8bbadb747167a58e07c134c244d8bad85f379761bde92e2dc4a7e84934e502",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M4",
+    "case": "at context",
+    "estimate": {
+      "tier": "C",
+      "bytes": 261696,
+      "framing": 192,
+      "input": 261888,
+      "output": 256,
+      "payload": "890f078458107cfb313b6e14322a17a868b2dfb845fbfff0e7ada3a2f0ec4d3e",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M4",
+    "case": "one byte over",
+    "expected_hold": true
+  },
+  {
+    "config": "M5",
+    "case": "public",
+    "estimate": {
+      "tier": "C",
+      "bytes": 784,
+      "framing": 192,
+      "input": 976,
+      "output": 256,
+      "payload": "f86351a06535bf1c71e49d7422ba9a5748f14ed8b54a6db33248a86ccbca9433",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M5",
+    "case": "history",
+    "estimate": {
+      "tier": "C",
+      "bytes": 51083,
+      "framing": 192,
+      "input": 51275,
+      "output": 256,
+      "payload": "d05ff667d0045ae474de661af9be390768bf593ee6d83b37a0c6c0c1170fcbee",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M5",
+    "case": "unicode",
+    "estimate": {
+      "tier": "C",
+      "bytes": 868,
+      "framing": 192,
+      "input": 1060,
+      "output": 256,
+      "payload": "5cbcceec0664301cb6aa7a28f93995ae9e177c5d03b1e8a06bdc7037225e036d",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M5",
+    "case": "malformed",
+    "estimate": {
+      "tier": "C",
+      "bytes": 810,
+      "framing": 192,
+      "input": 1002,
+      "output": 256,
+      "payload": "88e6077e82e306c6c8f72784b327e2fa495016defa11e179ee0bcc4b306eb1a5",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M5",
+    "case": "at context",
+    "estimate": {
+      "tier": "C",
+      "bytes": 261696,
+      "framing": 192,
+      "input": 261888,
+      "output": 256,
+      "payload": "6a5a8a551bfd182ecd93541534400d2fadf3b9a8a22d5f741a078651b54f3b37",
+      "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+    },
+    "native": null
+  },
+  {
+    "config": "M5",
+    "case": "one byte over",
+    "expected_hold": true
+  },
+  {
+    "config": "M6",
+    "case": "public",
+    "estimate": {
+      "tier": "C",
+      "bytes": 746,
+      "framing": 192,
+      "input": 938,
+      "output": 256,
+      "payload": "65561cc5d7f113271950e3aa420706c80291119413b0ff539cf77e935679e8af",
+      "route": "3061d8ca81c7036c73bcc236c5987bd75cddf767095f38ac67f4b7e9f6160d18"
+    },
+    "native": null
+  },
+  {
+    "config": "M6",
+    "case": "history",
+    "estimate": {
+      "tier": "C",
+      "bytes": 51045,
+      "framing": 192,
+      "input": 51237,
+      "output": 256,
+      "payload": "696bee41ebdf05d2e293390aa7e50f70ffbc62e127400058357ad6a8543e8f4e",
+      "route": "3061d8ca81c7036c73bcc236c5987bd75cddf767095f38ac67f4b7e9f6160d18"
+    },
+    "native": null
+  },
+  {
+    "config": "M6",
+    "case": "unicode",
+    "estimate": {
+      "tier": "C",
+      "bytes": 830,
+      "framing": 192,
+      "input": 1022,
+      "output": 256,
+      "payload": "2b621edae88a028583b269573eb8f79de74733776b3479fba86849fd3eabe4b3",
+      "route": "3061d8ca81c7036c73bcc236c5987bd75cddf767095f38ac67f4b7e9f6160d18"
+    },
+    "native": null
+  },
+  {
+    "config": "M6",
+    "case": "malformed",
+    "estimate": {
+      "tier": "C",
+      "bytes": 772,
+      "framing": 192,
+      "input": 964,
+      "output": 256,
+      "payload": "444ee8aad9ba239be9cdacf53ee224d27352c5a772a503bbb88c2e74ad121fe3",
+      "route": "3061d8ca81c7036c73bcc236c5987bd75cddf767095f38ac67f4b7e9f6160d18"
+    },
+    "native": null
+  },
+  {
+    "config": "M6",
+    "case": "at context",
+    "estimate": {
+      "tier": "C",
+      "bytes": 261696,
+      "framing": 192,
+      "input": 261888,
+      "output": 256,
+      "payload": "6c2e4e58eeb923cdf0f2372805accd4776e7ff932b9322709f6e630659b70622",
+      "route": "3061d8ca81c7036c73bcc236c5987bd75cddf767095f38ac67f4b7e9f6160d18"
+    },
+    "native": null
+  },
+  {
+    "config": "M6",
+    "case": "one byte over",
+    "expected_hold": true
+  },
+  {
+    "config": "M7",
+    "case": "public",
+    "estimate": {
+      "tier": "C",
+      "bytes": 787,
+      "framing": 192,
+      "input": 979,
+      "output": 256,
+      "payload": "15a1f2a247edb1b490a183091a96723b312a001c981c049e5a4cde8d649ab163",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M7",
+    "case": "history",
+    "estimate": {
+      "tier": "C",
+      "bytes": 51086,
+      "framing": 192,
+      "input": 51278,
+      "output": 256,
+      "payload": "13c3777ab10cabfcefdcb07f78a1ae4cfff188d372e6d3b958f74154cd3ed653",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M7",
+    "case": "unicode",
+    "estimate": {
+      "tier": "C",
+      "bytes": 871,
+      "framing": 192,
+      "input": 1063,
+      "output": 256,
+      "payload": "2beee3d8d9bddc438280daa97ccec1973c764ae376dddcc7d7768e7bac24811a",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M7",
+    "case": "malformed",
+    "estimate": {
+      "tier": "C",
+      "bytes": 813,
+      "framing": 192,
+      "input": 1005,
+      "output": 256,
+      "payload": "1ba98dc341ca42a0652c019c52377a3ac5ef4e7d3ba5b1889e566be03adf7b88",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M7",
+    "case": "at context",
+    "estimate": {
+      "tier": "C",
+      "bytes": 163392,
+      "framing": 192,
+      "input": 163584,
+      "output": 256,
+      "payload": "5372083203bec0b476148914ae737dab7a060615d7f89065062726cf45d4dcfb",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M7",
+    "case": "one byte over",
+    "expected_hold": true
+  },
+  {
+    "config": "M8",
+    "case": "public",
+    "estimate": {
+      "tier": "C",
+      "bytes": 786,
+      "framing": 192,
+      "input": 978,
+      "output": 256,
+      "payload": "b259b6df48680fb893417e252e7b6e3ec89766b88ea044d917e61a0f766a8c1c",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M8",
+    "case": "history",
+    "estimate": {
+      "tier": "C",
+      "bytes": 51085,
+      "framing": 192,
+      "input": 51277,
+      "output": 256,
+      "payload": "6c83993a65d87d37e4a5e0dd398b6bb7c3faa305abb2a9377f9ac34093fb9b8b",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M8",
+    "case": "unicode",
+    "estimate": {
+      "tier": "C",
+      "bytes": 870,
+      "framing": 192,
+      "input": 1062,
+      "output": 256,
+      "payload": "c448d6521d52eeb65ab1328a4038438d82af7f53fddf93ca7d45711e894805dc",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M8",
+    "case": "malformed",
+    "estimate": {
+      "tier": "C",
+      "bytes": 812,
+      "framing": 192,
+      "input": 1004,
+      "output": 256,
+      "payload": "de477e86e70b771d935fbae3130d2ef171f310be69cf0f1cdc961d79664364bb",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M8",
+    "case": "at context",
+    "estimate": {
+      "tier": "C",
+      "bytes": 163392,
+      "framing": 192,
+      "input": 163584,
+      "output": 256,
+      "payload": "3217c4e05c136b2a29dd21eb7a19d837cba0db4f0a1d1cb651fa4e19faa7dac7",
+      "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+    },
+    "native": null
+  },
+  {
+    "config": "M8",
+    "case": "one byte over",
+    "expected_hold": true
+  }
+]

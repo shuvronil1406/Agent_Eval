@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "test_global",
+    "test_lock",
+    "test_overage_route",
+    "test_protected",
+    "test_race",
+    "test_restart",
+    "test_route",
+    "test_single",
+    "test_unknown_expired_caps"
+  ],
+  "mode": "fixture"
+}

@@ -1,0 +1,454 @@
+[
+  {
+    "id": "M1",
+    "body": {
+      "model": "openai/gpt-oss-20b",
+      "provider": {
+        "only": [
+          "deepinfra/bf16"
+        ],
+        "order": [
+          "deepinfra/bf16"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+        },
+        {
+          "role": "user",
+          "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 256,
+      "reasoning": {
+        "exclude": true,
+        "effort": "low"
+      }
+    },
+    "decision": {
+      "configuration": "bf6d8ccd6147b18f7b9257f7ea6dfab7979be729aa2f2365e7192094dfa640e9",
+      "payload": "01e472847eb8a5c02d3d266926b73d665ebfd144d64c83c609f1f7ea85b0667b",
+      "estimate": {
+        "tier": "C",
+        "bytes": 699,
+        "framing": 192,
+        "input": 891,
+        "output": 256,
+        "payload": "01e472847eb8a5c02d3d266926b73d665ebfd144d64c83c609f1f7ea85b0667b",
+        "route": "0e8b12c73bd69f8d2e6aa90bfa7af2710a66c4a9f66905b1cb14afd2341b11de"
+      },
+      "token_subtotal": "0.00006257",
+      "reserved": 0,
+      "authorized": false,
+      "holds": [
+        "no spending authorization",
+        "unverified effective mode and routing",
+        "tier and ancillary fee evidence required",
+        "unresolved pricing",
+        "heuristic only"
+      ]
+    }
+  },
+  {
+    "id": "M2",
+    "body": {
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "order": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+        },
+        {
+          "role": "user",
+          "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 256,
+      "reasoning": {
+        "exclude": true,
+        "enabled": false
+      }
+    },
+    "decision": {
+      "configuration": "e3124eaf5d796aed31e792cf96d6e3c05813955200147e59fc615eb4eb3f54e2",
+      "payload": "45194c8d54327ceacd3c068393e90b3b6f12895655cd920dd890c72f7245b384",
+      "estimate": {
+        "tier": "C",
+        "bytes": 705,
+        "framing": 192,
+        "input": 897,
+        "output": 256,
+        "payload": "45194c8d54327ceacd3c068393e90b3b6f12895655cd920dd890c72f7245b384",
+        "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+      },
+      "token_subtotal": "0.00014983",
+      "reserved": 0,
+      "authorized": false,
+      "holds": [
+        "no spending authorization",
+        "unverified effective mode and routing",
+        "tier and ancillary fee evidence required",
+        "unresolved pricing",
+        "heuristic only"
+      ]
+    }
+  },
+  {
+    "id": "M3",
+    "body": {
+      "model": "google/gemma-4-26b-a4b-it",
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "order": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+        },
+        {
+          "role": "user",
+          "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 256,
+      "reasoning": {
+        "exclude": true,
+        "enabled": true
+      }
+    },
+    "decision": {
+      "configuration": "13a80384052553bedb94a0e80d14639e9b9c0760b7358c05cbd903053ad4c107",
+      "payload": "27012053e9951846f1a80ad787bd5ec234a2726c3613353bb95961f066a526e1",
+      "estimate": {
+        "tier": "C",
+        "bytes": 704,
+        "framing": 192,
+        "input": 896,
+        "output": 256,
+        "payload": "27012053e9951846f1a80ad787bd5ec234a2726c3613353bb95961f066a526e1",
+        "route": "b1698e44625ed77638d7b72451f58de4fefdc5c48da6149162ba83dd13d81826"
+      },
+      "token_subtotal": "0.00014976",
+      "reserved": 0,
+      "authorized": false,
+      "holds": [
+        "no spending authorization",
+        "unverified effective mode and routing",
+        "tier and ancillary fee evidence required",
+        "unresolved pricing",
+        "heuristic only"
+      ]
+    }
+  },
+  {
+    "id": "M4",
+    "body": {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "order": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+        },
+        {
+          "role": "user",
+          "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 256,
+      "reasoning": {
+        "exclude": true,
+        "enabled": false
+      }
+    },
+    "decision": {
+      "configuration": "48e4490869c0c41abfec06cb61b24ee1bb93e160c8f36f571d003afcdff957fb",
+      "payload": "53232b0498e968199ec3d08c0ffb4aefcf43ea09f07e1ffe37f02500fcad97ff",
+      "estimate": {
+        "tier": "C",
+        "bytes": 700,
+        "framing": 192,
+        "input": 892,
+        "output": 256,
+        "payload": "53232b0498e968199ec3d08c0ffb4aefcf43ea09f07e1ffe37f02500fcad97ff",
+        "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+      },
+      "token_subtotal": "0.00038088",
+      "reserved": 0,
+      "authorized": false,
+      "holds": [
+        "no spending authorization",
+        "unverified effective mode and routing",
+        "tier and ancillary fee evidence required",
+        "unresolved pricing",
+        "heuristic only"
+      ]
+    }
+  },
+  {
+    "id": "M5",
+    "body": {
+      "model": "qwen/qwen3.5-35b-a3b",
+      "provider": {
+        "only": [
+          "deepinfra/fp8"
+        ],
+        "order": [
+          "deepinfra/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+        },
+        {
+          "role": "user",
+          "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 256,
+      "reasoning": {
+        "exclude": true,
+        "enabled": true
+      }
+    },
+    "decision": {
+      "configuration": "11350b0f90ae74e10364826b16f48495c9076d94b2a29419d07713a6bd0a04ee",
+      "payload": "593eb7608f65dad52628ef631b0a6bdf598aef2f2361f52f9d3c2e600f4d4227",
+      "estimate": {
+        "tier": "C",
+        "bytes": 699,
+        "framing": 192,
+        "input": 891,
+        "output": 256,
+        "payload": "593eb7608f65dad52628ef631b0a6bdf598aef2f2361f52f9d3c2e600f4d4227",
+        "route": "8ccf6041efb1889ddd1d6016c4b54800e8edb21e47583f4d7f7a210ae6a25b93"
+      },
+      "token_subtotal": "0.00038074",
+      "reserved": 0,
+      "authorized": false,
+      "holds": [
+        "no spending authorization",
+        "unverified effective mode and routing",
+        "tier and ancillary fee evidence required",
+        "unresolved pricing",
+        "heuristic only"
+      ]
+    }
+  },
+  {
+    "id": "M6",
+    "body": {
+      "model": "qwen/qwen3-30b-a3b-instruct-2507",
+      "provider": {
+        "only": [
+          "nebius/fp8"
+        ],
+        "order": [
+          "nebius/fp8"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+        },
+        {
+          "role": "user",
+          "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 256
+    },
+    "decision": {
+      "configuration": "6eae4afddb0c281485e1b10ceef94fb690bc57006d6c19523bc447795a9ee461",
+      "payload": "1f97ed8b7aa594dbae944c4edb3e6e36cba827fbb708cc42cc112a895bf947ce",
+      "estimate": {
+        "tier": "C",
+        "bytes": 661,
+        "framing": 192,
+        "input": 853,
+        "output": 256,
+        "payload": "1f97ed8b7aa594dbae944c4edb3e6e36cba827fbb708cc42cc112a895bf947ce",
+        "route": "3061d8ca81c7036c73bcc236c5987bd75cddf767095f38ac67f4b7e9f6160d18"
+      },
+      "token_subtotal": "0.0001621",
+      "reserved": 0,
+      "authorized": false,
+      "holds": [
+        "no spending authorization",
+        "unverified effective mode and routing",
+        "tier and ancillary fee evidence required",
+        "unresolved pricing",
+        "heuristic only"
+      ]
+    }
+  },
+  {
+    "id": "M7",
+    "body": {
+      "model": "deepseek/deepseek-v3.2",
+      "provider": {
+        "only": [
+          "deepinfra/fp4"
+        ],
+        "order": [
+          "deepinfra/fp4"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+        },
+        {
+          "role": "user",
+          "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 256,
+      "reasoning": {
+        "exclude": true,
+        "enabled": false
+      }
+    },
+    "decision": {
+      "configuration": "ea15901a19416d55a5c6fd4d233046b7981dc1709690aadea7a10db2e22c2f73",
+      "payload": "4bd470b5b605c64b0a74ea49dda46b7c09606945bde0bdf2bb6e405a29f00a1f",
+      "estimate": {
+        "tier": "C",
+        "bytes": 702,
+        "framing": 192,
+        "input": 894,
+        "output": 256,
+        "payload": "4bd470b5b605c64b0a74ea49dda46b7c09606945bde0bdf2bb6e405a29f00a1f",
+        "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+      },
+      "token_subtotal": "0.00032972",
+      "reserved": 0,
+      "authorized": false,
+      "holds": [
+        "no spending authorization",
+        "unverified effective mode and routing",
+        "tier and ancillary fee evidence required",
+        "unresolved pricing",
+        "heuristic only"
+      ]
+    }
+  },
+  {
+    "id": "M8",
+    "body": {
+      "model": "deepseek/deepseek-v3.2",
+      "provider": {
+        "only": [
+          "deepinfra/fp4"
+        ],
+        "order": [
+          "deepinfra/fp4"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+        },
+        {
+          "role": "user",
+          "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+        }
+      ],
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 256,
+      "reasoning": {
+        "exclude": true,
+        "enabled": true
+      }
+    },
+    "decision": {
+      "configuration": "dd727a5b691778b8af44ce81398622468a795542c24c1c1f946048dc9d41b46c",
+      "payload": "646da648fafb7122c66b83c5a887b57716065124b8572f512905e74f3c0acb2b",
+      "estimate": {
+        "tier": "C",
+        "bytes": 701,
+        "framing": 192,
+        "input": 893,
+        "output": 256,
+        "payload": "646da648fafb7122c66b83c5a887b57716065124b8572f512905e74f3c0acb2b",
+        "route": "8d9dc4e1848ddbb8d97adc05d3c22ca52e6c563bf9d306094477e4c4ed5d40ae"
+      },
+      "token_subtotal": "0.00032946",
+      "reserved": 0,
+      "authorized": false,
+      "holds": [
+        "no spending authorization",
+        "unverified effective mode and routing",
+        "tier and ancillary fee evidence required",
+        "unresolved pricing",
+        "heuristic only"
+      ]
+    }
+  }
+]

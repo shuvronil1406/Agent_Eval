@@ -1,0 +1,96 @@
+[
+  {
+    "id": "openai/gpt-oss-20b",
+    "family": "GPT-OSS",
+    "total_B": 20.91,
+    "active_B": 3.61,
+    "experts": 32,
+    "top_k": 4,
+    "shared": 0,
+    "preferred": "deepinfra/bf16",
+    "configs": {
+      "M1": "low"
+    },
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "native_nonthinking": false,
+    "extra_sources": [
+      "https://deploymentsafety.openai.com/gpt-oss/architecture"
+    ]
+  },
+  {
+    "id": "google/gemma-4-26b-a4b-it",
+    "family": "Gemma 4",
+    "total_B": 25.2,
+    "active_B": 3.8,
+    "experts": 128,
+    "top_k": 8,
+    "shared": 1,
+    "preferred": "deepinfra/fp8",
+    "configs": {
+      "M2": "off",
+      "M3": "on"
+    },
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "native_nonthinking": false,
+    "extra_sources": [
+      "https://ai.google.dev/gemma/docs/core/model_card_4"
+    ]
+  },
+  {
+    "id": "qwen/qwen3.5-35b-a3b",
+    "family": "Qwen3.5",
+    "total_B": 35,
+    "active_B": 3,
+    "experts": 256,
+    "top_k": 8,
+    "shared": 1,
+    "preferred": "deepinfra/fp8",
+    "configs": {
+      "M4": "off",
+      "M5": "on"
+    },
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "native_nonthinking": false,
+    "extra_sources": []
+  },
+  {
+    "id": "qwen/qwen3-30b-a3b-instruct-2507",
+    "family": "Qwen3",
+    "total_B": 30.5,
+    "active_B": 3.3,
+    "experts": 128,
+    "top_k": 8,
+    "shared": 0,
+    "preferred": "nebius/fp8",
+    "configs": {
+      "M6": "native"
+    },
+    "license": "Apache-2.0",
+    "architecture": "MoE",
+    "native_nonthinking": true,
+    "extra_sources": []
+  },
+  {
+    "id": "deepseek/deepseek-v3.2",
+    "family": "DeepSeek V3.2",
+    "total_B": 685,
+    "active_B": null,
+    "experts": 256,
+    "top_k": 8,
+    "shared": 1,
+    "preferred": "deepinfra/fp4",
+    "configs": {
+      "M7": "off",
+      "M8": "on"
+    },
+    "license": "MIT",
+    "architecture": "MoE",
+    "native_nonthinking": false,
+    "extra_sources": [
+      "https://api-docs.deepseek.com/news/news251201"
+    ]
+  }
+]

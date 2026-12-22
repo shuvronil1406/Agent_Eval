@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fieldwork · Provider lab</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1300px;background:#f0f5f6;color:#123644;font:15px/1.5 system-ui;padding:3vw}
+header,section{padding:22px;border-radius:16px;margin-bottom:15px;background:white}
+header{background:#123644;color:white}header a{color:#9de8d5;float:right}h1,h2{margin:.2em 0}h2{font-size:18px}
+small{color:#80d7cf;font-weight:700;letter-spacing:2px}button,select{font:inherit;padding:8px;border:1px solid #c4d9de;border-radius:8px;color:inherit;max-width:100%;background:white}
+button{cursor:pointer;margin:4px;background:#096d68;color:white}label{display:inline-grid;gap:5px;margin:5px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:410px;overflow:auto;background:#edf6f6;padding:15px;border-radius:10px}
+main{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}main>*{min-width:0}summary{cursor:pointer;padding:7px}#status{color:#ffda89}@media(max-width:760px){main{display:block}}
+</style>
+<header><a href="/scripted" target="_blank">Scripted lab & historical replay ↗</a><small>FIELDWORK / PROVIDER LAB</small>
+<h1>Transport verification</h1><div id="authority">Offline · Paid transport locked</div><b id="status"></b></header>
+<section>
+<label>Experiment<select id="mode"><option value="mock">Mock provider · single task</option><option disabled>Live · authorization required</option></select></label>
+<label>Model<select id="model"></select></label><label>Reasoning request<select id="reason"></select></label>
+<label>Provider<select id="provider"><option>fixture</option></select></label>
+<label>Level<select id="level"><option>L0</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option></select></label>
+<label>Task<select id="task"></select></label>
+<p>Fixed test sequence · pulse, pulse, finish. Native-shaped usage is synthetic. No model performance inference.</p>
+<button id="start">Start mock</button><button id="pause">Pause</button><button id="resume">Resume</button><button id="stop">Stop safely</button>
+<label>Recorded attempt<select id="attempt"></select></label><button id="replay">Replay</button><button id="watch">Current</button><button id="download">Export JSON</button><button id="csv">CSV</button>
+<div id="notice"></div></section>
+<main><section><h2>Browser state</h2><pre id="scene"></pre><h2>Actions and interventions</h2><pre id="actions"></pre></section>
+<section><h2>Simulated ledger · USD</h2><p>Actual paid spend $0.00 · Integration allocation $0.50 locked</p><pre id="money"></pre><h2>Request and usage</h2><pre id="usage"></pre></section></main>
+<section><h2>Recorded events and outcomes</h2><p id="outcome"></p><div id="events"></div></section>
+<script>
+const el=k=>document.getElementById(k),put=(k,v)=>el(k).textContent=typeof v==='string'?v:JSON.stringify(v,null,2);
+let profiles=[],events=[],watching=true,seen='',lastArchive='';
+function reasons(){el('reason').replaceChildren();for(const p of profiles.filter(x=>x.model===el('model').value))el('reason').add(new Option(p.reason??'unspecified',p.id))}
+async function load(path,options){const r=await fetch(path,options);if(!r.ok)throw Error('Unavailable operation or recording');return r.json()}
+function show(list){
+ events=list;const of=k=>list.filter(x=>x.event_type===k),latest=k=>of(k).at(-1);
+ let frame=latest('state_changed')?.public_delta??latest('observation_generated');
+ put('scene',frame? [frame.goal,frame.visible_state,frame.available_elements.map(x=>x.label).join('  /  '),frame.feedback].join('\n\n'):'No frame yet');
+ put('actions',of('guardrail_decision').map((g,i)=>({proposed:of('action_proposed')[i]?.proposed_action,guard:g.decision_kind,trigger:g.trigger,executed:of('action_executed')[i]?.executed_action,success:of('action_executed')[i]?.dispatch_success})));
+ put('usage',list.filter(x=>['request_started','usage_recorded','error_encountered','recovery_attempted'].includes(x.event_type)).map(e=>e.provider_record||[e.event_type,e.reservation_id,e.code,e.strategy,e.resolved]));
+ let t=latest('task_terminated');put('outcome',t?[t.task_id,t.condition,t.cause,'objective '+(t.objective_success??'unscored')].join(' · '):'Awaiting termination');
+ el('events').replaceChildren();for(const e of list){const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre');s.textContent=e.sequence+' / '+e.event_type;p.textContent=JSON.stringify(e,null,2);d.append(s,p);el('events').append(d)}
+}
+async function poll(){
+ const state=await load('/provider-state');put('authority',state.authority);
+ if(watching){put('status','Mock · '+state.status);put('money',state.budget);let key=state.current+'-'+state.events.length;if(key!==seen){seen=key;show(state.events)}}
+ if(lastArchive!==state.archives.join()){lastArchive=state.archives.join();el('attempt').replaceChildren();for(let a of state.archives)el('attempt').add(new Option(a,a));if(state.archives.includes(state.current))el('attempt').value=state.current}
+}
+for(const cmd of ['start','pause','stop','resume'])el(cmd).onclick=async()=>{
+ const p=profiles.find(x=>x.id===el('reason').value);
+ await load('/provider-control',{method:'POST',headers:{'X-Session':'@SESSION@','Content-Type':'application/json'},body:JSON.stringify({cmd,mode:el('mode').value,model:p.id,reasoning:p.reason,provider:el('provider').value,level:el('level').value,task:el('task').value,attempt:el('attempt').value})});
+ watching=true;put('notice','');await poll()
+};
+el('replay').onclick=async()=>{watching=false;let list=await load('/recording?attempt='+el('attempt').value);show(list);put('status','Recorded mock · no requests');put('money',list.find(x=>x.event_type==='checkpoint_created')||{})};
+el('watch').onclick=()=>{watching=true;seen='';poll()};
+function save(data,ext){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data]));a.download='mock-provider.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+el('download').onclick=()=>save(JSON.stringify(events),'json');
+el('csv').onclick=()=>save(['sequence,task,condition,event,objective,posted_simulated_usd,pending_usd',...events.map(e=>[e.sequence,e.task_id,e.condition,e.event_type,e.objective_success,e.simulated_usd??e.posted_usd,e.pending_usd].join(','))].join('\n'),'csv');
+window.onunhandledrejection=e=>put('notice',e.reason.message);
+(async()=>{let config=await load('/profiles');profiles=config.models;for(const v of new Set(profiles.map(x=>x.model)))el('model').add(new Option(v));el('model').onchange=reasons;reasons();for(const v of config.tasks)el('task').add(new Option(v));el('task').value='F1-1';await poll();setInterval(poll,400)})()
+</script></html>

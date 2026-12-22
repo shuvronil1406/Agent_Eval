@@ -1,0 +1,36 @@
+{
+  "passed": 14,
+  "cases": [
+    "test_cap",
+    "test_concurrent",
+    "test_denied",
+    "test_early",
+    "test_exhaust",
+    "test_expiry",
+    "test_faults",
+    "test_finish",
+    "test_gates",
+    "test_observer",
+    "test_retry",
+    "test_retry_failed",
+    "test_second",
+    "test_tamper"
+  ],
+  "baseline": 83,
+  "expected_holds": "assertions passed",
+  "baseline_command": "python -B Stage6B22/verify.py",
+  "command": "python -B Stage6B3/offline.py",
+  "files": {
+    "control.py": "2ecdc26dd3b40ba2a88ef32c2a23f0c0a1737e4c59a0c7d02652d9f0e40e59ae",
+    "session.py": "a67b945066d851fffa89a30c5ed556fbf78159c77ed14ded2d9e5542ba650161",
+    "wire.py": "bbcc8e95fe7542d77c76aa4b6ee6e4ad8fcc22322e393a0dfce944722b86049a",
+    "provider.py": "9c7b01c813c8a3cb250afa9bef1ea19e2769abf63889e1f74d68f32781d8f398",
+    "port.py": "6e06b1b04941ae14f5d60ee9072db162bce6fa61534be983b2bdf1d799646b05",
+    "observer.py": "b39d05ee6a0132b7936ce0d5222afc0e49cdcdf0a1eb9420d4f7030a5541115f",
+    "test63.py": "5dfbc18c724d6100b43fa7f9431313c0ee64eaf3d5b5dd25588b524d0850d879",
+    "plan.json": "e3f7973b1ebf142516723e449193103c98377d70ee5dbcb994004d99d1abbdd5",
+    "launch.py": "cec8ac4b245e1bce909b0aeb21fb5eee30bd46651509ede75a97d677ffc1dbf9",
+    "offline.py": "381e32fcbc381f7dc947dada4b29e57dbfe83a15ef21ebd8f7e9033642a35862",
+    "METADATA.json": "568eca19dfe6487571f577c5f5f167477f62f7b6ead151f72fe8bb71d6a79192"
+  }
+}

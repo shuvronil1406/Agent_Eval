@@ -1,0 +1,13 @@
+{
+  "authorization": "6B.3.1 sections 4 and 6",
+  "old_consumed": true,
+  "previous_attempts": 1,
+  "previous_reserved_usd": "0.01",
+  "maximum_additional": 9,
+  "additional_attempts": 3,
+  "retries": 0,
+  "unused_slots_retired": 6,
+  "stage": "closed",
+  "live_enabled": false,
+  "authorized_remaining_usd": "0"
+}

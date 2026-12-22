@@ -1,0 +1,20 @@
+{
+  "version": "6B.1.0",
+  "remediation": "b486d944d6d061bf0a54cc1bebb06209ff0c0bff9f73994af072e6886bf3408b",
+  "files": {
+    "authority.py": "3a5ec935b4ea931f3f7891fda35fc4fbf9121bff977553ffb1255a194eec3503",
+    "test_authority.py": "a7e0ceac29dffcbb50874e9a5c8fc417b303b7514544bdf43cdcd1083f918df7",
+    "monitor.py": "39c4ac70423fa6e902271b939c4516ac5aacd0aee5a27710660ab2aa68c68fbc",
+    "verify.py": "fc0551c8ce90aef182abeb69b81ea00bd17ca62466d9b61c58b323fe479cfb93",
+    "discover.py": "9426bfafe94ef340fa3b812f91008fe47f378a94540b3123ebcad7d192ee249f",
+    "PROJECT_STATUS.md": "f580c0c7a740a90f55b1b0c45c0d42822a64a04feee30aa086b15e00a557f1c7",
+    "PROVIDER_DISCOVERY_REPORT.md": "e5e705b46da93369153832da5cd31128110bcf33531cee9fd85ac15c74477960",
+    "VERIFIED_MODEL_REGISTRY.json": "68097014415eb9119d173672bd238c6f63fe67cff65818fa52cf045fd829f433",
+    "LIVE_FINANCIAL_ACCEPTANCE.md": "5c6867bae13c994a69a8ca608d16c5130ac2cce8b90a4df3cb96740a0ad8d93c",
+    "LIVE_REQUEST_AUTHORIZATION_SCHEMA.json": "ef03bf6f743e56bd1c1561286afd4a3c864ce786428cf2dce0b1dc76664ef1a1",
+    "STAGE_6B2_PROPOSED_REQUESTS.json": "e9734696ce9ff481944bd2abadfe2debf2cfd879259c23238d290e343eb11dfc",
+    "STAGE_6B2_COST_ESTIMATE.md": "4f88acb06fa9a0f08104484f5a6f200956470d49f279361aab77ab4bf70fc5f5",
+    "FINANCIAL_TESTS.json": "a9812638cf6a4ad18c02233cd1bd06e804de07e63cb1e9eb6ac2ce3fedff86ff",
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+  }
+}

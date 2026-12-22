@@ -1,0 +1,26 @@
+{
+  "enabled": false,
+  "steps": [
+    {
+      "step": "A",
+      "configuration": "M4",
+      "body_sha256": "53232b0498e968199ec3d08c0ffb4aefcf43ea09f07e1ffe37f02500fcad97ff",
+      "observation": "approved blue button",
+      "status": "stopped after response"
+    },
+    {
+      "step": "B",
+      "configuration": "M5",
+      "body_sha256": "593eb7608f65dad52628ef631b0a6bdf598aef2f2361f52f9d3c2e600f4d4227",
+      "observation": "approved blue button",
+      "status": "skipped"
+    },
+    {
+      "step": "C",
+      "configuration": "M4",
+      "body_sha256": null,
+      "observation": "F1-1 L0 fresh public frames",
+      "status": "skipped"
+    }
+  ]
+}

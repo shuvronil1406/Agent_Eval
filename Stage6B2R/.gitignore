@@ -1,0 +1,5 @@
+.deps/
+.assets/
+__pycache__/
+private/
+.env*

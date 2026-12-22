@@ -1,0 +1,25 @@
+﻿{
+  "stage": "6B.3",
+  "run": "single-6B3",
+  "experiment": "diagnostic",
+  "steps": {
+    "A": "M4",
+    "B": "M5",
+    "C": "M4"
+  },
+  "task": "F1-1",
+  "level": "L0",
+  "provider": "DeepInfra",
+  "tag": "deepinfra/fp8",
+  "quantization": "fp8",
+  "standard": [
+    null,
+    "standard",
+    "default"
+  ],
+  "attempts": 10,
+  "cap": 100000000,
+  "reserve": 10000000,
+  "timeout": 25,
+  "retries": 1
+}

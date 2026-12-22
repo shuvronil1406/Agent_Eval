@@ -1,0 +1,6 @@
+{
+  "stop": "run_completed",
+  "dashboard": true,
+  "replay": true,
+  "outcome": true
+}

@@ -1,0 +1,49 @@
+{
+  "snapshot": "../Stage6B2/endpoint.json",
+  "fresh_for_dispatch": false,
+  "route": "chutes/fp8",
+  "units": "USD per token unless indicated",
+  "input": [
+    "explicitly priced",
+    "0.00000018"
+  ],
+  "output": [
+    "explicitly priced",
+    "0.0000015"
+  ],
+  "cache_read": [
+    "explicitly priced",
+    "0.000000045"
+  ],
+  "reasoning_within_completion": [
+    "documented as included",
+    "count once"
+  ],
+  "additional_reasoning": [
+    "materially unresolved",
+    null
+  ],
+  "cache_write": [
+    "materially unresolved",
+    null
+  ],
+  "fixed_per_request": [
+    "materially unresolved",
+    null
+  ],
+  "optional_web_image_and_tool_charges": [
+    "documented as not applicable",
+    "text-only requests with no plugins or tools"
+  ],
+  "other_surcharges": [
+    "materially unresolved",
+    null
+  ],
+  "contingency": null,
+  "reason": "No Chutes-specific schedule or supported contingency for omitted fields established. Other providers' cache rates are not a transferable bound.",
+  "sources": [
+    "https://openrouter.ai/docs/guides/overview/models",
+    "https://openrouter.ai/docs/guides/best-practices/reasoning-tokens",
+    "https://openrouter.ai/docs/guides/best-practices/prompt-caching"
+  ]
+}

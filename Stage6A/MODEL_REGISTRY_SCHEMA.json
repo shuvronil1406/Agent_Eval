@@ -1,0 +1,143 @@
+{
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "config_id",
+      "family",
+      "model",
+      "hash",
+      "status",
+      "provider",
+      "provider_label",
+      "effective_provider",
+      "pricing_verified_at",
+      "reasoning",
+      "verified_reasoning",
+      "context",
+      "max_completion_tokens",
+      "timeout",
+      "temperature",
+      "top_p",
+      "supported",
+      "pricing"
+    ],
+    "properties": {
+      "config_id": {
+        "type": [
+          "string"
+        ]
+      },
+      "family": {
+        "type": [
+          "string"
+        ]
+      },
+      "model": {
+        "type": [
+          "string"
+        ]
+      },
+      "hash": {
+        "type": [
+          "string"
+        ]
+      },
+      "status": {
+        "type": [
+          "string"
+        ],
+        "enum": [
+          "declared",
+          "verified",
+          "mock"
+        ]
+      },
+      "provider": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "provider_label": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "effective_provider": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "pricing_verified_at": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "reasoning": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          null,
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "verified_reasoning": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "context": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "max_completion_tokens": {
+        "type": [
+          "integer"
+        ]
+      },
+      "timeout": {
+        "type": [
+          "integer"
+        ]
+      },
+      "temperature": {
+        "type": [
+          "integer",
+          "number"
+        ]
+      },
+      "top_p": {
+        "type": [
+          "integer",
+          "number"
+        ]
+      },
+      "supported": {
+        "type": [
+          "array",
+          "null"
+        ]
+      },
+      "pricing": {
+        "type": [
+          "object",
+          "null"
+        ]
+      }
+    },
+    "additionalProperties": false
+  }
+}

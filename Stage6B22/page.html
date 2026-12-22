@@ -1,0 +1,83 @@
+﻿<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Agent Eval · 6B.2.2</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vw;background:#f3f6f8;color:#172e40;font:15px/1.55 system-ui;max-width:1550px}
+header{border-bottom:2px solid #254e57;padding-bottom:18px}small,b{color:#12685f;letter-spacing:.06em}h1{font-size:clamp(28px,4vw,50px);letter-spacing:-.045em;margin:8px 0}h2{letter-spacing:-.03em}
+section{background:white;border:1px solid #d8e0e4;padding:22px;margin:20px 0;border-radius:12px}
+.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end}label{font-size:13px;font-weight:600}select,input,button{display:block;padding:10px;border-radius:6px;border:1px solid #bacbd1;background:white;color:inherit;max-width:100%;font:inherit}button{background:#10675c;color:white;cursor:pointer}button:disabled{background:#6c7881;cursor:default}
+.scroll{overflow:auto}table{border-collapse:collapse;font-size:13px;white-space:nowrap;width:100%;font-variant-numeric:tabular-nums}th,td{padding:10px;text-align:left;border-bottom:1px solid #dce5e7}th{background:#eef4f3}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102c3b;color:#ddf8ee;padding:16px;border-radius:8px;max-height:340px;overflow:auto}em{color:#923f1a;font-style:normal}summary{cursor:pointer}
+</style>
+<header><b>AGENT EVAL &nbsp; / &nbsp; 6B.2.2 &nbsp; / &nbsp; OFFLINE</b><h1 id="title"></h1><em>Simulated data only · No provider responses · No scientific conclusions</em></header>
+<main id="app"></main>
+<script>
+"use strict";
+const data=DATA_HERE, app=document.getElementById('app')
+function el(tag,parent,text='',cls=''){let n=document.createElement(tag);n.className=cls;n.textContent=text;parent.append(n);return n}
+function choose(root,name,items,change){let sel=el('select',el('label',root,name));sel.setAttribute('aria-label',name);fill(sel,items);sel.onchange=change;return sel}
+function fill(sel,items){sel.replaceChildren();for(let i of new Set(items))sel.add(new Option(i,i))}
+function grid(root,rows){let wrap=el('div',root,'','scroll'),t=el('table',wrap)
+if(!rows.length)return el('p',root,'No matching episodes')
+let h=el('tr',t);for(let k of Object.keys(rows[0]))el('th',h,k)
+for(let row of rows){let tr=el('tr',t);for(let x of Object.values(row))el('td',tr,x??'Unknown')}}
+const section=()=>el('section',app)
+if(data.report){
+document.getElementById('title').textContent='Behavior and resource use'
+let filters=el('div',section(),'','controls'),out=section(),controls={}
+for(let k of ['Model','Family','Provider','Mode','Guardrail','Task','Scenario','Dimension','Trial','Source'])
+controls[k]=choose(filters,k,['All',...data.rows.map(r=>r[k])],render)
+function render(){
+out.replaceChildren()
+let rows=data.rows.filter(r=>Object.entries(controls).every(([k,s])=>s.value==='All'||String(r[k])===s.value))
+el('b',out,rows.length+' episodes · grouped by configuration and guardrail')
+let groups=new Map()
+for(let row of rows){let key=[row.Source,row.ID,row.Guardrail].join(' / ');if(!groups.has(key))groups.set(key,[]);groups.get(key).push(row)}
+let summary=[]
+for(let [key,g] of groups){
+let mean=k=>g.some(r=>r[k]==null)?null:(g.reduce((v,r)=>v+r[k],0)/g.length).toFixed(2)
+let times=g.map(r=>r.ms).filter(x=>x!=null).sort((a,b)=>a-b)
+let pct=p=>times[Math.ceil(times.length*p)-1]??null
+summary.push({Group:key,N:g.length,Actions:mean('Actions'),Redundant:mean('Redundant'),Recoveries:mean('Recovery'),Interventions:mean('Interventions'),'Latency p50 ms':pct(.5),'p95 ms':pct(.95),'Token coverage':g.filter(r=>r.Total!=null).length+'/'+g.length})}
+grid(out,summary)
+el('h2',out,'Episode records')
+grid(out,rows)
+el('p',out,'Negative outcomes include failed objectives and interrupted attempts. An interruption leaves success unknown. Token examples are invented for rendering. Genuine native measurements and reconciled charges are unavailable. Latencies are synthetic episode values. Group means are descriptive only. No inference about cognition, architecture effects or equal work per token is supported.')
+}
+render()
+}else{
+document.getElementById('title').textContent='Configuration console'
+let top=section();el('b',top,'Scripted fixtures   /   Simulated provider   /   Recorded replay   /   Authorized live disabled')
+el('p',top,'$0 authorized · $0 outstanding in this session · $0.50 integration allocation unchanged · No live grants')
+let ctr=el('div',top,'','controls'),models=data.models,configs=data.configs
+let family=choose(ctr,'Family',['All',...models.map(m=>m.family)],families)
+let model=choose(ctr,'Model',[],changed),route=choose(ctr,'Route',[],preview),mode=choose(ctr,'Reasoning',[],preview)
+let exp=choose(ctr,'Experiment preview',['Diagnostic','Screening','Pilot','Principal','Repeated'],preview)
+let level=choose(ctr,'Guardrail',['L0','L1','L2','L3','L4'],preview),task=choose(ctr,'Task',data.tasks,preview)
+let batch=choose(ctr,'Batch',['Selected','Model conditions','All conditions'],preview)
+let detail=el('p',top),schedule=el('div',top)
+let panel=section(),buttons=el('div',panel,'','controls'),log=el('pre',panel,'Idle')
+let timer=null,queue=[],pos=0,plan=[]
+function stop(){clearInterval(timer);timer=null;queue=[];pos=0;log.textContent='Stopped'}
+function families(){fill(model,models.filter(m=>family.value==='All'||m.family===family.value).map(m=>m.id));changed()}
+function changed(){let m=models.find(m=>m.id===model.value);fill(route,m.routes.map(r=>r.tag));route.value=m.preferred;fill(mode,configs.filter(c=>c.model===m.id).map(c=>c.mode));preview()}
+function preview(){
+stop();schedule.replaceChildren()
+let m=models.find(m=>m.id===model.value),r=m.routes.find(r=>r.tag===route.value)
+detail.textContent=m.architecture+' · '+r.quantization+' · status '+r.status+' · unverified · $'+(+r.pricing.prompt*1e6).toFixed(4)+' / $'+(+r.pricing.completion*1e6).toFixed(4)+' per million input / output · Unlisted modes unavailable'
+plan=configs.filter(c=>batch.value==='All conditions'||(c.model===m.id&&(batch.value==='Model conditions'||mode.value===c.mode))).map(c=>{
+let rr=batch.value==='All conditions'?models.find(x=>x.id===c.model).routes.find(x=>x.tag===c.route):r
+let ok=rr.status===0&&['max_tokens','temperature','top_p',...(c.params?['reasoning']:[])].every(p=>rr.supported_parameters.includes(p))
+return {ID:c.id,Model:c.model,Route:rr.tag,Mode:c.mode,Parameters:JSON.stringify(c.params),Task:task.value,Level:level.value,Design:exp.value,'USD • 6 calls':(6*(2000*rr.pricing.prompt+(c.think?192:64)*rr.pricing.completion)).toFixed(6),Status:ok?'Preview only':'Blocked'}})
+grid(schedule,plan);el('p',schedule,'Token subtotal per episode with 2,000 input and 64 visible tokens per call, plus 128 reasoning tokens when requested. Fees unresolved. Route edits apply to selected model batches only.')
+}
+function tick(){if(pos>=queue.length){clearInterval(timer);timer=null;log.textContent+='\nComplete';return}
+log.textContent=queue[pos++]+'\n'+pos+' / '+queue.length+' · Native input, output and reasoning unknown · Fixture billing only'}
+function resume(){if(!timer&&pos<queue.length)timer=setInterval(tick,160)}
+function run(){stop();for(let p of plan){if(p.Status==='Blocked'||p.Task!=='F1-1'||p.Level!=='L0'||p.Design!=='Diagnostic'||p.Route!==configs.find(c=>c.id===p.ID).route)continue
+for(let e of data.traces[p.ID]||[])queue.push([p.ID,p.Mode,p.Route,e].join(' · '))}
+if(!queue.length)log.textContent='No matching recording. Select F1-1 / L0 / Diagnostic and a preferred route.';else{tick();resume()}}
+for(let [name,fn] of Object.entries({'Replay matching':run,Pause:()=>{clearInterval(timer);timer=null;log.textContent+='\nPaused'},Resume:resume,Stop:stop})){el('button',buttons,name).onclick=fn}
+el('button',buttons,'Live disabled').disabled=true
+families();task.value='F1-1';preview()
+}
+</script></html>

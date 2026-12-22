@@ -1,0 +1,210 @@
+{
+  "authorized": false,
+  "requests": [
+    {
+      "slot": 1,
+      "purpose": "synthetic action format",
+      "body": {
+        "model": "qwen/qwen3.5-27b",
+        "provider": {
+          "order": [
+            "chutes/fp8"
+          ],
+          "only": [
+            "chutes/fp8"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "effort": "none",
+          "exclude": true
+        },
+        "stream": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+          },
+          {
+            "role": "user",
+            "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+          }
+        ]
+      },
+      "observation": "fixed",
+      "input_bound_required": 4096,
+      "timeout_seconds": 25,
+      "pricing": {
+        "prompt": "0.00000018",
+        "completion": "0.0000015",
+        "input_cache_read": "0.000000045",
+        "discount": 0
+      },
+      "conditional_bound_usd": "0.001305600",
+      "verified_bound": null,
+      "max_usd": "0.005"
+    },
+    {
+      "slot": 2,
+      "purpose": "matched reasoning contrast",
+      "body": {
+        "model": "qwen/qwen3.5-27b",
+        "provider": {
+          "order": [
+            "chutes/fp8"
+          ],
+          "only": [
+            "chutes/fp8"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "effort": "low",
+          "exclude": true
+        },
+        "stream": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+          },
+          {
+            "role": "user",
+            "content": "{\"available_elements\": [{\"id\": \"#blue\", \"label\": \"Blue\"}], \"feedback\": \"\", \"goal\": \"Press the visible blue button.\", \"history\": [], \"visible_state\": \"Ready\"}"
+          }
+        ]
+      },
+      "observation": "fixed",
+      "input_bound_required": 4096,
+      "timeout_seconds": 25,
+      "pricing": {
+        "prompt": "0.00000018",
+        "completion": "0.0000015",
+        "input_cache_read": "0.000000045",
+        "discount": 0
+      },
+      "conditional_bound_usd": "0.001305600",
+      "verified_bound": null,
+      "max_usd": "0.005"
+    },
+    {
+      "slot": 3,
+      "purpose": "F1-1 L0 initial action",
+      "body": {
+        "model": "qwen/qwen3.5-27b",
+        "provider": {
+          "order": [
+            "chutes/fp8"
+          ],
+          "only": [
+            "chutes/fp8"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "effort": "none",
+          "exclude": true
+        },
+        "stream": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+          },
+          {
+            "role": "user",
+            "content": null
+          }
+        ]
+      },
+      "observation": "bind public observation at decision time and reapprove exact payload hash",
+      "input_bound_required": 4096,
+      "timeout_seconds": 25,
+      "pricing": {
+        "prompt": "0.00000018",
+        "completion": "0.0000015",
+        "input_cache_read": "0.000000045",
+        "discount": 0
+      },
+      "conditional_bound_usd": "0.001305600",
+      "verified_bound": null,
+      "max_usd": "0.005"
+    },
+    {
+      "slot": 4,
+      "purpose": "F1-1 L0 next action only if still active",
+      "body": {
+        "model": "qwen/qwen3.5-27b",
+        "provider": {
+          "order": [
+            "chutes/fp8"
+          ],
+          "only": [
+            "chutes/fp8"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "temperature": 0,
+        "top_p": 1,
+        "max_tokens": 256,
+        "reasoning": {
+          "effort": "none",
+          "exclude": true
+        },
+        "stream": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Return exactly one JSON action, without explanation. Use {\"action\":\"click\",\"target\":\"#id\"} with an available id, {\"action\":\"wait\"} or {\"action\":\"finish\"}. Follow the displayed goal."
+          },
+          {
+            "role": "user",
+            "content": null
+          }
+        ]
+      },
+      "observation": "bind public observation at decision time and reapprove exact payload hash",
+      "input_bound_required": 4096,
+      "timeout_seconds": 25,
+      "pricing": {
+        "prompt": "0.00000018",
+        "completion": "0.0000015",
+        "input_cache_read": "0.000000045",
+        "discount": 0
+      },
+      "conditional_bound_usd": "0.001305600",
+      "verified_bound": null,
+      "max_usd": "0.005"
+    }
+  ],
+  "retries": 0,
+  "max_total_usd": "0.020",
+  "expected": [
+    "id",
+    "model",
+    "provider",
+    "choices.finish_reason",
+    "usage.prompt_tokens",
+    "usage.completion_tokens",
+    "usage.total_tokens",
+    "usage.cost",
+    "optional completion_tokens_details.reasoning_tokens",
+    "optional prompt_tokens_details.cached_tokens",
+    "optional prompt_tokens_details.cache_write_tokens"
+  ],
+  "reconcile": "After each attempt compare generation ID, route, native usage and charge to generation and balance evidence. Preserve failed charges and latency.",
+  "stop": "Stop on mismatch, missing pricing, bounds, authorization, usage or reconciliation, route change, unsupported effort, error, cancellation, malformed action, cap or expiry. Interrupt after two browser actions unless terminal. Exclude diagnostic from pilot and principal."
+}

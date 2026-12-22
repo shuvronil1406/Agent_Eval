@@ -1,0 +1,52 @@
+{
+  "snapshot": {
+    "at": "2026-12-17T19:20:42.127329+00:00",
+    "model": "qwen/qwen3.5-27b",
+    "endpoint": {
+      "tag": "chutes/fp8",
+      "provider_name": "Chutes",
+      "quantization": "fp8",
+      "pricing": {
+        "prompt": "0.00000018",
+        "completion": "0.0000015",
+        "input_cache_read": "0.000000045",
+        "discount": 0
+      },
+      "status": 0,
+      "context_length": 262144,
+      "max_prompt_tokens": null,
+      "max_completion_tokens": 235929,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "top_k",
+        "repetition_penalty",
+        "response_format",
+        "structured_outputs",
+        "tools",
+        "tool_choice"
+      ],
+      "supported_reasoning_efforts": null
+    }
+  },
+  "unit": "USD per token",
+  "verified_full_contract": false,
+  "request_fee": null,
+  "cache_write": null,
+  "additional_reasoning": null,
+  "other_surcharges": null,
+  "provider_formatted_input_bound": null,
+  "completion_budget": 256,
+  "reasoning": "within completion counted once; route-specific behavior unverified",
+  "context_scenario_prompt_tokens": 261888,
+  "context_scenario_prompt_and_completion_usd": "0.047523840",
+  "max_inputs_if_no_other_fees_and_additive_cache_read": 20515,
+  "admission": false
+}

@@ -1,0 +1,9 @@
+.env*
+!.env.example
+__pycache__/
+.private/
+*.sqlite*
+*.pem
+*.key
+VERIFIED_MODEL_REGISTRY.json
+PROVIDER_DISCOVERY_REPORT.md

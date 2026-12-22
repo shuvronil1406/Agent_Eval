@@ -1,0 +1,96 @@
+{
+  "utc_epoch": 1797575515.8528955,
+  "models/qwen/qwen3.5-35b-a3b/endpoints": 200,
+  "routes": [
+    {
+      "model_id": "qwen/qwen3.5-35b-a3b",
+      "provider_name": "DeepInfra",
+      "tag": "deepinfra/fp8/flex",
+      "quantization": "fp8",
+      "service_tier": "flex",
+      "pricing": {
+        "prompt": "0.000000112",
+        "completion": "0.0000008",
+        "input_cache_read": "0.00000004",
+        "discount": 0
+      },
+      "status": 0,
+      "uptime_last_30m": null,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "repetition_penalty",
+        "top_k",
+        "seed",
+        "min_p",
+        "logit_bias",
+        "response_format",
+        "structured_outputs",
+        "tools",
+        "tool_choice"
+      ],
+      "context_length": 262144,
+      "max_completion_tokens": 81920,
+      "max_prompt_tokens": null,
+      "supports_implicit_caching": true
+    },
+    {
+      "model_id": "qwen/qwen3.5-35b-a3b",
+      "provider_name": "DeepInfra",
+      "tag": "deepinfra/fp8",
+      "quantization": "fp8",
+      "service_tier": null,
+      "pricing": {
+        "prompt": "0.00000014",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000005",
+        "discount": 0
+      },
+      "status": 0,
+      "uptime_last_30m": 100,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "repetition_penalty",
+        "top_k",
+        "seed",
+        "min_p",
+        "structured_outputs",
+        "logit_bias",
+        "response_format"
+      ],
+      "context_length": 262144,
+      "max_completion_tokens": 81920,
+      "max_prompt_tokens": null,
+      "supports_implicit_caching": true
+    }
+  ],
+  "models": 200,
+  "reasoning": {
+    "mandatory": false
+  },
+  "catalog": {
+    "id": "qwen/qwen3.5-35b-a3b",
+    "canonical_slug": "qwen/qwen3.5-35b-a3b-20260224",
+    "verified_epoch": 1797575517.3025484
+  },
+  "key": 200,
+  "key_checked": true,
+  "usage_checked": true,
+  "effective_checked": true,
+  "key_sufficient": true,
+  "credits": 200,
+  "credit_sufficient": true
+}

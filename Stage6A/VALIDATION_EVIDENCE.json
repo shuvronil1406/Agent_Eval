@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "archives": {
+      "command": [
+        "audit_runs.py"
+      ],
+      "output_sha256": "b1f6c8fa2a0db8c5d698c1b032d1e51b9059a81fc5269134d4b9adfb25ce374e",
+      "passed": true
+    },
+    "freeze": {
+      "command": [
+        "-O",
+        "qa5b/resolution/freeze.py"
+      ],
+      "output_sha256": "ad0dae1ae6a64eba4017ca386d4e01c432af1b1dd8f0e4ed8f54331218c939a8",
+      "passed": true
+    },
+    "historical": {
+      "command": [
+        "reproducibility/restore.py",
+        "--exact"
+      ],
+      "output_sha256": "1171488f64761f5d823d4debf3c45dffd7fce95b6abd701b1d2554a80110fab5",
+      "passed": true
+    },
+    "integration": {
+      "command": [
+        "-m",
+        "unittest",
+        "-v",
+        "test_offline",
+        "test_boundary"
+      ],
+      "passed": true
+    }
+  },
+  "freeze_sha256": "18af777301ba4c9b9075a60c20054de3ce6cb0483af8cb4e6c8bbb80e3f8216b",
+  "mode": "offline",
+  "paid_requests": 0,
+  "tests": [
+    "test_browser_compatibility",
+    "test_dashboard",
+    "test_duplicate",
+    "test_errors",
+    "test_excess",
+    "test_interruption",
+    "test_invalid_response",
+    "test_live_lock_and_cancellation",
+    "test_malformed_unsupported_and_interrupted",
+    "test_missing_usage",
+    "test_pending_cost",
+    "test_private_boundary",
+    "test_registry",
+    "test_request",
+    "test_reservation_and_budget",
+    "test_retry_accounting",
+    "test_route_and_model",
+    "test_secret",
+    "test_secret_recording",
+    "test_stream",
+    "test_timeout",
+    "test_unknown_pricing",
+    "test_unsupported_reasoning",
+    "test_usage",
+    "test_wire_fixture",
+    "test_capabilities",
+    "test_http_sse",
+    "test_snapshot"
+  ]
+}

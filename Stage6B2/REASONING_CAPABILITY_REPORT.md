@@ -1,0 +1,1 @@
+The route lists reasoning. No per-effort guarantee was returned. Neither none nor low was attempted. Reasoning tokens are unknown. Count any reasoning included in completion once per the [reasoning contract](https://openrouter.ai/docs/guides/best-practices/reasoning-tokens).

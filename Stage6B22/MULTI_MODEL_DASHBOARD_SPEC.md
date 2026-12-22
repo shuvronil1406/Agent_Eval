@@ -1,0 +1,7 @@
+﻿# Offline configuration console
+
+Open DASHBOARD.html locally. Family narrows the model list. Select a model, route, reasoning condition, design, guardrail, task and batch. Selected and model batches use the displayed route. All conditions uses each preferred route and changes reasoning automatically. Only configured modes appear. A nonzero route status or missing parameter blocks the preview. The cost column illustrates token subtotals, excluding unresolved fees. The allocation panel is a frozen offline view.
+
+Replay matching walks the recorded event types for F1-1 L0 in the diagnostic design. Pause, resume and stop control the local playback cursor. Editing a selection cancels playback. Unsupported recordings are skipped. Scripted actions and simulated provider transactions are labeled. No live start or control endpoint exists. Historical observer code remains independent. The page has no credentials, ledger write capability, persistence or external resources.
+
+MULTI_MODEL_REPORT.html includes synthetic display examples and budget-interrupted diagnostics. Source filters separate the two. Diagnostic native counts and actual charges are unknown. No live records exist. Use the horizontal episode table for objective outcomes, negative cases and termination. Every filter operates offline. The presentation is a rendering test, not the accepted paired estimator. Future scientific work must apply the frozen blocking, exposure and uncertainty rules separately.

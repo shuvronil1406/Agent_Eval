@@ -1,0 +1,23 @@
+{
+  "actual_usd": "0.000025140",
+  "independent_usd": "0.00002514",
+  "money_agrees": true,
+  "ledger_state": "discrepancy",
+  "identity_review": "canonical matches accepted snapshot, quantization absent, original stop retained",
+  "pending_usd": "0",
+  "uncertain_usd": "0",
+  "attempts": 1,
+  "retries": 0,
+  "admitted_usd": "0.01",
+  "remaining_admission_at_stop": "0.09",
+  "live_enabled": false,
+  "available_authorization_usd": "0",
+  "project_remaining": "9.410912028",
+  "integration_remaining": "0.499974860",
+  "tranche_unspent": "0.099974860",
+  "pilot": "1",
+  "principal": "5",
+  "repeats": "1.50",
+  "protected": "1.41",
+  "unallocated": "0.000937168"
+}

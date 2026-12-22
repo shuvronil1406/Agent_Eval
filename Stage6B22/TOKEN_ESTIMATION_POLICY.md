@@ -1,0 +1,10 @@
+﻿# Input estimation | 6B.2.2
+
+Use A then B then C within the selected route. D is a local hold. The engine has no automatic downloads or mandatory tokenizer imports.
+
+* A accepts a separately approved non-billable counter bound to a route digest. No verified native endpoint was configured. No network counter runs here.
+* B accepts an already-installed counter over the complete body and matching chat template. Require identity, revision, template, compatibility and limitations. A missing optional file or import allows the next tier. The plugin interface accepts trusted code only. The test counters are stubs.
+* C counts UTF-8 bytes of compact sorted JSON including the prompt, structured public history, escaped fields and request settings. Add 128 units for global framing and 32 per message for role and boundary markers. Count one unit per byte and reserve full combined output. This deliberately ignores likely subword merges, cache discounts and family-specific compression. The allowances are explicit engineering assumptions, uncalibrated for these templates. They cannot cover arbitrary normalization, hidden prompts, tool expansion or server retokenization. Only plain text is eligible. Neither a guaranteed upper bound nor a scientific measurement.
+* D holds requests with no estimator, excess context or unresolved financial exposure. The rest of the registry remains usable.
+
+GENERIC_ESTIMATOR_VALIDATION.json has 48 checks from the F1-1 public frame, 200-frame history, malformed feedback, multilingual text, exact heuristic boundary and one byte beyond it. These establish arithmetic and rejection behavior only. No measured error distribution exists. Recover native prompt, completion, total, reasoning, cache read/write and other numeric detail counts separately. Never fill missing values from estimates. Record native total over route context. A discrepancy beyond the envelope freezes further grants pending investigation. Calibrate separately by route, template, history length and script before considering future use. A model without a tokenizer may qualify through validated conservative exposure and independent containment.

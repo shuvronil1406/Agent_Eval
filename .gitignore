@@ -1,0 +1,4 @@
+/.env
+/.env.*
+!/.env.example
+/Benchmark_V2/results_5b/project.sqlite*
